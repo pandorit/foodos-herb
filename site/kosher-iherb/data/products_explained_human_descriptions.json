@@ -8621,7 +8621,20 @@
     "img": "https://s3.images-iherb.com/thk/thk71097/d/71.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/think-snack-protein-bar-salted-caramel-10-bars-1-41-oz-40-g-each/80330?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 75.52
+    "priceILS": 75.52,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://www.iherb.com/pr/think-snack-protein-bar-salted-caramel-10-bars-1-41-oz-40-g-each/80330",
+        "affiliateUrl": "https://il.iherb.com/pr/think-snack-protein-bar-salted-caramel-10-bars-1-41-oz-40-g-each/80330?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://www.iherb.com/pr/think-snack-protein-bar-salted-caramel-5-bars-1-41-oz-40-g-each/95860",
+        "affiliateUrl": "https://il.iherb.com/pr/think-snack-protein-bar-salted-caramel-5-bars-1-41-oz-40-g-each/95860?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪38.10, יוצא זול יותר ליחידה מאריזת ה-10"
+      }
+    ]
   },
   {
     "id": 569,
@@ -8665,7 +8678,20 @@
     "img": "https://s3.images-iherb.com/thk/thk70146/d/106.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-brownie-crunch-10-bars-2-1-oz-60-g-each/23398?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 108.87
+    "priceILS": 108.87,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-brownie-crunch-10-bars-2-1-oz-60-g-each/23398",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-brownie-crunch-10-bars-2-1-oz-60-g-each/23398?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-brownie-crunch-5-bars-2-1-oz-60-g-each/95864",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-brownie-crunch-5-bars-2-1-oz-60-g-each/95864?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪55.16, יוצא זול יותר ליחידה מאריזת ה-10"
+      }
+    ]
   },
   {
     "id": 571,
@@ -8709,7 +8735,20 @@
     "img": "https://s3.images-iherb.com/thk/thk70140/d/82.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-creamy-peanut-butter-10-bars-2-1-oz-60-g-each/23403?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 108.87
+    "priceILS": 108.87,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-creamy-peanut-butter-10-bars-2-1-oz-60-g-each/23403",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-creamy-peanut-butter-10-bars-2-1-oz-60-g-each/23403?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-creamy-peanut-butter-5-bars-2-1-oz-60-g-each/95861",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-creamy-peanut-butter-5-bars-2-1-oz-60-g-each/95861?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪56.67, יוצא זול יותר ליחידה מאריזת ה-10"
+      }
+    ]
   },
   {
     "id": 573,
@@ -8731,7 +8770,20 @@
     "img": "https://s3.images-iherb.com/thk/thk70148/d/71.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-chunky-peanut-butter-10-bars-2-1-oz-60-g-each/23399?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 108.87
+    "priceILS": 108.87,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-chunky-peanut-butter-10-bars-2-1-oz-60-g-each/23399",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-chunky-peanut-butter-10-bars-2-1-oz-60-g-each/23399?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-chunky-peanut-butter-5-bars-2-1-oz-60-g-each/95863",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-chunky-peanut-butter-5-bars-2-1-oz-60-g-each/95863?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪56.86, יוצא זול יותר ליחידה מאריזת ה-10"
+      }
+    ]
   },
   {
     "id": 574,
@@ -8753,7 +8805,20 @@
     "img": "https://s3.images-iherb.com/thk/thk71203/d/61.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-lemon-delight-10-bars-2-1-oz-60-g-each/95862?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 108.87
+    "priceILS": 108.87,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-lemon-delight-10-bars-2-1-oz-60-g-each/95862",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-lemon-delight-10-bars-2-1-oz-60-g-each/95862?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-lemon-delight-5-bars-2-1-oz-60-g-each/80326",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-lemon-delight-5-bars-2-1-oz-60-g-each/80326?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪56.86, יוצא זול יותר ליחידה מאריזת ה-10"
+      }
+    ]
   },
   {
     "id": 575,
@@ -8797,7 +8862,20 @@
     "img": "https://s3.images-iherb.com/thk/thk71957/d/36.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-girl-scouts-thin-mints-10-bars-2-1-oz-60-g-each/120612?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 108.87
+    "priceILS": 108.87,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-girl-scouts-thin-mints-10-bars-2-1-oz-60-g-each/120612",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-girl-scouts-thin-mints-10-bars-2-1-oz-60-g-each/120612?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://www.iherb.com/pr/think-high-protein-bars-thin-mints-5-bars-2-1-oz-60-g-each/120613",
+        "affiliateUrl": "https://il.iherb.com/pr/think-high-protein-bars-thin-mints-5-bars-2-1-oz-60-g-each/120613?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪54.91, יוצא זול יותר ליחידה מאריזת ה-10"
+      }
+    ]
   },
   {
     "id": 577,
