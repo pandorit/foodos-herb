@@ -6244,7 +6244,8 @@
     "cert": "KOF-K",
     "cat": [
       "רטבים",
-      "ממרחים"
+      "ממרחים",
+      "דבש"
     ],
     "url": "https://il.iherb.com/pr/mike-s-hot-honey-infused-with-chilies-12-oz-340-g/83676",
     "affiliateUrl": "https://il.iherb.com/pr/mike-s-hot-honey-infused-with-chilies-12-oz-340-g/83676?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
@@ -6861,7 +6862,8 @@
     "_certVerified": true,
     "cat": [
       "רטבים",
-      "ממרחים"
+      "ממרחים",
+      "דבש"
     ],
     "url": "https://il.iherb.com/pr/nate-s-honey-hot-honey-infused-with-chili-pepper-16-oz-454-g/162072",
     "affiliateUrl": "https://il.iherb.com/pr/nate-s-honey-hot-honey-infused-with-chili-pepper-16-oz-454-g/162072?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
@@ -9590,5 +9592,28 @@
     "priceILS": 62.24,
     "available": true,
     "seeAlso": [553]
+  },
+  {
+    "id": 794,
+    "name": "Teeccino, Instant Prebiotic Chicory Herbal Coffee Alternative, French Roast, Dark, Caffeine Free, 3.53 oz (100 g)",
+    "url": "https://il.iherb.com/pr/teeccino-instant-prebiotic-chicory-herbal-coffee-alternative-french-roast-dark-caffeine-free-3-53-oz-100-g/155118",
+    "desc": "קפה צמחי נמס (אינסטנט) מבוסס עולש, קלייה כהה (French Roast), ללא קפאין, מבית Teeccino. כשרות Star-K, פרווה.",
+    "cert": "Star-K",
+    "cat": ["תה ושתייה חמה", "שתייה חמה", "קפה"],
+    "conf": "גבוהה",
+    "brand": "Teeccino",
+    "dairy": false,
+    "tags": ["ללא גלוטן"],
+    "longDesc": "תחליף קפה נמס (אינסטנט) מבוסס על עולש קלוי, עם סיבים פרה-ביוטיים (אינולין) התומכים בבריאות המעי, ללא קפאין וללא חומציות. קלייה כהה (French Roast) עם טעם עשיר וחזק המזכיר קפה אמיתי. חלק ממשפחת מוצרי ה-Instant של Teeccino, בשונה מהגרסאות הרגילות (לא-נמסות) של המותג.\n\nכדאי לדעת: בניגוד לגרסה הרגילה, זו גרסה נמסה (אינסטנט) שמתמוססת ישירות במים או בחלב חם, בלי צורך בחליטה או סינון.",
+    "descNew": "קפה צמחי נמס מעולש, קלייה כהה, ללא קפאין. Teeccino. כשרות Star-K.",
+    "nameHe": "קפה עולש נמס, קלייה כהה",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tee/tee30008/k/6.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/teeccino-instant-prebiotic-chicory-herbal-coffee-alternative-french-roast-dark-caffeine-free-3-53-oz-100-g/155118?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 49.27,
+    "available": true,
+    "seeAlso": [267, 268, 602]
   }
 ]
