@@ -9615,5 +9615,28 @@
     "priceILS": 49.27,
     "available": true,
     "seeAlso": [267, 268, 602]
+  },
+  {
+    "id": 795,
+    "name": "Xlear, Spry, Cinnamon Mints, 240 Pieces",
+    "url": "https://il.iherb.com/pr/xlear-spry-cinnamon-mints-240-pieces/49339",
+    "desc": "מנטות קינמון ללא סוכר עם קסיליטול של Xlear, 240 יחידות, לתמיכה בבריאות השיניים. כשרות KLBD (London Beis Din), פרווה.",
+    "cert": "KLBD",
+    "cat": ["ממתקים", "חטיפים"],
+    "conf": "גבוהה",
+    "brand": "Xlear",
+    "dairy": false,
+    "tags": ["ללא גלוטן", "טבעוני"],
+    "longDesc": "מנטות קינמון ללא סוכר על בסיס קסיליטול של Xlear, מסדרת Spry, 240 יחידות באריזה. בדומה לסוכריות Zollipops, הקסיליטול תומך בבריאות השיניים במקום לפגוע בהן כמו סוכר רגיל, ומומלץ לעיתים ע\"י רופאי שיניים.\n\nכדאי לדעת: הכשרות כאן היא KLBD (London Beis Din), בית הדין הרבני האשכנזי המרכזי של בריטניה, גוף כשרות שמופיע ברשימת הסוכנויות המומלצות של ה-cRc, אבל שונה מהכשרויות האמריקאיות המוכרות יותר (OU, KOF-K וכו') שרוב המוצרים באתר נושאים.",
+    "descNew": "מנטות קינמון ללא סוכר עם קסיליטול, 240 יחידות. Xlear. כשרות KLBD.",
+    "nameHe": "מנטות קינמון ללא סוכר עם קסיליטול",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/xlr/xlr00010/k/37.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/xlear-spry-cinnamon-mints-240-pieces/49339?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 42.97,
+    "available": true,
+    "seeAlso": [726, 727, 728, 729, 730]
   }
 ]
