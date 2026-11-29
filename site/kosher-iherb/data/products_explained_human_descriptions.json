@@ -9638,5 +9638,28 @@
     "priceILS": 42.97,
     "available": true,
     "seeAlso": [726, 727, 728, 729, 730]
+  },
+  {
+    "id": 796,
+    "name": "Navitas Organics, Organic Superfood+ Adaptogen Blend, 6.3 oz (180 g)",
+    "url": "https://il.iherb.com/pr/navitas-organics-organic-superfood-adaptogen-blend-6-3-oz-180-g/102463",
+    "desc": "תערובת אבקה אורגנית של שלושה אדפטוגנים: ריישי, מאקה ואשווגנדה, מבית Navitas Organics. כשרות EarthKosher, פרווה.",
+    "cert": "EarthKosher",
+    "cat": ["סופר פוד", "תוספי תזונה", "פטריות פונקציונליות"],
+    "conf": "גבוהה",
+    "brand": "Navitas Organics",
+    "dairy": false,
+    "tags": ["ללא גלוטן", "טבעוני"],
+    "longDesc": "תערובת אבקה אורגנית ובצבע כהה-אדמתי המשלבת שלושה רכיבים בלבד, ללא שום תוסף או ממלא: אבקת פטריית ריישי (Ganoderma lucidum), אבקת שורש מאקה פרואני ואבקת אשווגנדה. שלושתם שייכים למשפחת ה'אדפטוגנים', צמחים ופטריות שבמסורות רפואה עתיקות (סינית, אינדית ואנדית) מיוחסת להם יכולת לעזור לגוף להתמודד עם עומס ומתח. ריישי נחקרת בעיקר בהקשר חיסוני, מאקה מסורתית מהאנדים הפרואניים ומשווקת לתמיכה באנרגיה וחיוניות, ואשווגנדה היא מצמחי המרפא המרכזיים ברפואה האיורוודית, המוכרת היטב גם כאן בקטלוג דרך גומי האשווגנדה של Goli ו-Lifeable.\n\nדרך שימוש: כפית אחת (כ-6 גרם) מתערבבת בקלות בשייק, בקפה, בדייסת בוקר או בכדורי אנרגיה ביתיים. לטעם אדמתי ומעט מריר, מומלץ להתחיל בכמות קטנה ולראות איך מתרגלים.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. אשווגנדה אינה מומלצת בהריון והנקה, ומי שנוטל תרופות באופן קבוע (בפרט לבלוטת התריס, לחץ דם או תרופות הרגעה) צריך להתייעץ עם רופא/ה לפני תחילת שימוש.",
+    "descNew": "תערובת אבקה אורגנית של ריישי, מאקה ואשווגנדה. Navitas Organics. כשרות EarthKosher.",
+    "nameHe": "תערובת אדפטוגנים: ריישי, מאקה ואשווגנדה",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav02238/k/9.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-superfood-adaptogen-blend-6-3-oz-180-g/102463?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 60.53,
+    "available": true,
+    "seeAlso": [705, 706, 746, 791]
   }
 ]
