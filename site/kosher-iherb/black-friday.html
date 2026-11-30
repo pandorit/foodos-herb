@@ -119,11 +119,11 @@
     .breadcrumb-sep { opacity: .4; }
 
     /* ── CATEGORY HERO ── */
-    .cat-hero { background: var(--teal-light); border-bottom: 1px solid var(--border); padding: 3.5rem 0; position: relative; overflow: hidden; }
+    .cat-hero { background: linear-gradient(135deg, var(--teal) 0%, var(--teal-xdark) 100%); border-bottom: 1px solid var(--border); padding: 3.5rem 0; position: relative; overflow: hidden; }
     .cat-hero::before {
       content: '';
       position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 15% 50%, rgba(71,58,94,.18) 0%, transparent 65%);
+      background: radial-gradient(ellipse at 15% 50%, rgba(150,134,190,.25) 0%, transparent 65%);
     }
     .cat-hero-inner { position: relative; z-index: 1; max-width: 1160px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
     .cat-hero-text { min-width: 0; }
@@ -140,6 +140,11 @@
     .cat-hero.dark-bg .cat-stat-num { color: #fff; }
     .cat-hero.dark-bg .cat-subtitle,
     .cat-hero.dark-bg .cat-stat-label { color: rgba(255,255,255,.82); }
+    .cat-hero.dark-bg .breadcrumb,
+    .cat-hero.dark-bg .share-label { color: rgba(255,255,255,.7); }
+    .cat-hero.dark-bg .breadcrumb a { color: #fff; }
+    .cat-hero.dark-bg .share-btn { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.3); color: #fff; }
+    .cat-hero.dark-bg .share-btn:hover { background: rgba(255,255,255,.22); border-color: rgba(255,255,255,.5); color: #fff; }
     .cat-hero-emoji { font-size: 8rem; opacity: .18; filter: drop-shadow(0 8px 24px rgba(71,58,94,.3)); }
 
     /* ── SHARE ROW ── */
@@ -467,7 +472,7 @@
 
 
 <!-- ── HERO ── -->
-<section class="cat-hero">
+<section class="cat-hero dark-bg">
   <div class="cat-hero-inner">
     <div class="cat-hero-text">
       <div class="cat-breadcrumb-wrap">
