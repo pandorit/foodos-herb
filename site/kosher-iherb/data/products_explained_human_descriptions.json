@@ -9661,5 +9661,41 @@
     "priceILS": 60.53,
     "available": true,
     "seeAlso": [705, 706, 746, 791]
+  },
+  {
+    "id": 797,
+    "name": "Think!, Delight Protein Bar, Chocolate Peanut Butter Pie, 10 Bars, 1.41 oz (40 g) Each",
+    "url": "https://il.iherb.com/pr/think-delight-protein-bar-chocolate-peanut-butter-pie-10-bars-1-41-oz-40-g-each/120617",
+    "desc": "חטיף חלבון קטן בטעם עוגת חמאת בוטנים ושוקולד, 10 גרם חלבון לחטיף, 40 גרם ליחידה, מבית Think!. חלבי. כשרות OU-D.",
+    "cert": "OU-D",
+    "cat": "מוצרי חלבון",
+    "conf": "גבוהה",
+    "brand": "Think!",
+    "dairy": true,
+    "tags": [],
+    "longDesc": "חטיף חלבון קטן מסדרת ה-Delight של Think!, בטעם עוגת חמאת בוטנים ושוקולד, 10 גרם חלבון ליחידה (פחות מהסדרה הרגילה של Think! עם 20 גרם, אבל גם יחידה קטנה יותר, 40 גרם). מתאים לנשנוש קל יותר בין ארוחות.\n\nכדאי לדעת: המוצר מיוצר במתקן שמעבד גם בוטנים, אגוזי עץ, חיטה, ביצים וסויה, חשוב לשימת לב לרגישויות ואלרגיות.",
+    "descNew": "חטיף חלבון קטן, עוגת חמאת בוטנים ושוקולד, 10 גרם חלבון. Think!. חלבי. כשרות OU-D.",
+    "nameHe": "חטיף חלבון עוגת חמאת בוטנים ושוקולד",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/thk/thk71840/k/65.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/think-delight-protein-bar-chocolate-peanut-butter-pie-10-bars-1-41-oz-40-g-each/120617?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 117.96,
+    "available": true,
+    "sizes": [
+      {
+        "label": "10 יחידות",
+        "url": "https://il.iherb.com/pr/think-delight-protein-bar-chocolate-peanut-butter-pie-10-bars-1-41-oz-40-g-each/120617",
+        "affiliateUrl": "https://il.iherb.com/pr/think-delight-protein-bar-chocolate-peanut-butter-pie-10-bars-1-41-oz-40-g-each/120617?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS"
+      },
+      {
+        "label": "5 יחידות",
+        "url": "https://il.iherb.com/pr/think-delight-protein-bar-chocolate-peanut-butter-pie-5-bars-1-41-oz-40-g-each/120618",
+        "affiliateUrl": "https://il.iherb.com/pr/think-delight-protein-bar-chocolate-peanut-butter-pie-5-bars-1-41-oz-40-g-each/120618?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+        "desc": "₪53.40"
+      }
+    ],
+    "seeAlso": [569, 570, 571, 572, 573]
   }
 ]
