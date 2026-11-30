@@ -37,6 +37,7 @@
   <title id="page-title">קטגוריה, Foodos Online</title>
   <meta id="meta-description" name="description" content="מוצרים כשרים מאומתים מ-iHerb עם משלוח ישיר לישראל, נבדקו ידנית על ידי קהילת פודוס.">
   <meta name="robots" content="index, follow">
+  <link id="canonical" rel="canonical" href="https://online.foodos.co.il/kosher-iherb/category">
   <meta id="og-title" property="og:title" content="קטגוריה, Foodos Online">
   <meta id="og-description" property="og:description" content="מוצרים כשרים מאומתים מ-iHerb עם משלוח ישיר לישראל.">
   <meta property="og:type" content="website">
@@ -875,6 +876,7 @@
       document.getElementById('meta-description').setAttribute('content', earlyDesc);
       document.getElementById('og-description').setAttribute('content', earlyDesc);
       document.getElementById('cat-title').textContent = catName;
+      document.getElementById('canonical').setAttribute('href', 'https://online.foodos.co.il/kosher-iherb/category?cat=' + encodeURIComponent(rawCat));
     }
 
     // טעינת תוכן מ-content.json (לא חיונית — fallback לברירות מחדל מקומיות, כבר הוצגו למעלה)
