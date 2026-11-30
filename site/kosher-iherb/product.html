@@ -42,6 +42,8 @@
   <meta id="og-image" property="og:image" content="">
   <meta property="og:type" content="product">
   <meta property="og:locale" content="he_IL">
+  <script type="application/ld+json" id="product-schema"></script>
+  <script type="application/ld+json" id="breadcrumb-schema"></script>
   <!-- Embedded data — loaded first so init() can use window.FOODOS_PRODUCTS even via file:// -->
   <script src="data/products-data.js?v=20261129"></script>
   <script src="data/brands-data.js"></script>
@@ -1161,6 +1163,35 @@
       catLink.textContent = catStr;
       catLink.href = 'category.html?cat=' + catSlug(product.cat);
       document.getElementById('breadcrumb-product').textContent = product.nameHe || product.name;
+
+      // ── Structured data (Schema.org)
+      const productName = product.nameHe || product.name;
+      const productUrl = 'https://online.foodos.co.il/kosher-iherb/product?id=' + product.id;
+      document.getElementById('product-schema').textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": productName,
+        "description": productDesc,
+        "image": product.img || undefined,
+        "brand": product.brand ? { "@type": "Brand", "name": product.brand } : undefined,
+        "url": productUrl,
+        "offers": (product.affiliateUrl || product.url) ? {
+          "@type": "Offer",
+          "url": product.affiliateUrl || product.url,
+          "priceCurrency": "ILS",
+          "price": product.priceILS ? parseFloat(product.priceILS).toFixed(2) : undefined,
+          "availability": "https://schema.org/InStock"
+        } : undefined
+      });
+      document.getElementById('breadcrumb-schema').textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "FOODOS Online", "item": "https://online.foodos.co.il/kosher-iherb/" },
+          { "@type": "ListItem", "position": 2, "name": catStr, "item": "https://online.foodos.co.il/kosher-iherb/category?cat=" + catSlug(product.cat) },
+          { "@type": "ListItem", "position": 3, "name": productName, "item": productUrl }
+        ]
+      });
 
       // ── Cert badge (hero top)
       const certText = certLabel(product.cert);

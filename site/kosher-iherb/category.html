@@ -38,6 +38,7 @@
   <meta id="meta-description" name="description" content="מוצרים כשרים מאומתים מ-iHerb עם משלוח ישיר לישראל, נבדקו ידנית על ידי קהילת פודוס.">
   <meta name="robots" content="index, follow">
   <link id="canonical" rel="canonical" href="https://online.foodos.co.il/kosher-iherb/category">
+  <script type="application/ld+json" id="breadcrumb-schema"></script>
   <meta id="og-title" property="og:title" content="קטגוריה, Foodos Online">
   <meta id="og-description" property="og:description" content="מוצרים כשרים מאומתים מ-iHerb עם משלוח ישיר לישראל.">
   <meta property="og:type" content="website">
@@ -877,6 +878,14 @@
       document.getElementById('og-description').setAttribute('content', earlyDesc);
       document.getElementById('cat-title').textContent = catName;
       document.getElementById('canonical').setAttribute('href', 'https://online.foodos.co.il/kosher-iherb/category?cat=' + encodeURIComponent(rawCat));
+      document.getElementById('breadcrumb-schema').textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "FOODOS Online", "item": "https://online.foodos.co.il/kosher-iherb/" },
+          { "@type": "ListItem", "position": 2, "name": catName, "item": "https://online.foodos.co.il/kosher-iherb/category?cat=" + encodeURIComponent(rawCat) }
+        ]
+      });
     }
 
     // טעינת תוכן מ-content.json (לא חיונית — fallback לברירות מחדל מקומיות, כבר הוצגו למעלה)
