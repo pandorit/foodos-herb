@@ -796,11 +796,17 @@
     { key: 'שינה',           test: p => /melatonin|מלטונין|\bsleep\b|שינה/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'אנרגיה',         test: p => /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'קשב וריכוז',     test: p => /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'הרגעה והפחתת מתח', test: p => /destress|de-stress|stress relief|הרגעה|הפחתת מתח|\bgaba\b|l-theanine|תיאנין|lemon balm|מליסה/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'תמיכה חיסונית',  test: p => /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה/i.test(p.name + ' ' + (p.desc||'')) },
     // "עיכול" בלי גבול-מילה תופס גם "מערכת העיכול" כאזכור אגבי (לדוגמה "עדין על מערכת
     // העיכול" בתיאור ספיגה), לכן מוחרג כשמופיע ככה ולא כנושא המוצר עצמו
     { key: 'עיכול',          test: p => /digest|(?<!מערכת ה)עיכול/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'בריאות מפרקים',  test: p => /\bjoint\b|מפרק/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'עור, שיער וציפורניים', test: p => /\bskin\b.*\bnails?\b|hair.*skin|עור.*שיער|שיער.*ציפורניים|\bcollagen\b|קולגן|\bmsm\b|hyaluronic|היאלורונית|\bbiotin\b|ביוטין/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'הרפיית שרירים', test: p => /הרפיית שרירים|שיקום שרירים|muscle relax/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'בריאות ראייה', test: p => /lutein|לוטאין|zeaxanthin|זאקסנטין|\beye\b|ראייה/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'בריאות כבד', test: p => /milk thistle|כרכום הבר|\bliver\b|\bכבד\b/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'בריאות עצמות', test: p => /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i.test(p.name + ' ' + (p.desc||'')) },
   ];
   function supplementGoals(p) {
     return SUPPLEMENT_GOALS.filter(t => t.test(p)).map(t => t.key);

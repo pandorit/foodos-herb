@@ -9828,5 +9828,26 @@
     "priceILS": 55.45,
     "available": true,
     "seeAlso": [801, 802]
+  },
+  {
+    "id": 804,
+    "name": "YumVs, DeStress Gummies, Melatonin Free, Mixed Berry, 42 Gummies",
+    "url": "https://il.iherb.com/pr/yumvs-destress-gummies-melatonin-free-mixed-berry-42-gummies/153258",
+    "desc": "סוכריות גומי להרגעה ללא מלטונין, בטעם פירות יער, מבית YumVs. שילוב GABA, L-theanine ותמצית מליסת לימון. טבעוני, ללא גלוטן. כשרות OU.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "YumVs",
+    "dairy": false,
+    "tags": [],
+    "longDesc": "שילוב של שלושה רכיבים מוכרים בהקשר של הרגעה: GABA (100 מ\"ג, נוירוטרנסמיטר מעכב), L-theanine (50 מ\"ג, חומצת אמינו מתה ירוקה שקשורה לרגיעה ללא נמנום) ותמצית מליסת לימון (75 מ\"ג). בניגוד לגומי שינה קלאסי, אין כאן מלטונין כלל, ולכן זה מיועד להרגעה כללית/יומיומית ולא ספציפית לשינה.\n\nכדאי לדעת: ההוכחות לשילוב הספציפי הזה (ולא לכל רכיב בנפרד) מוגבלות, וכמו כל תוסף הרגעה, ההשפעה משתנה בין אנשים. זהו תוסף תזונה, לא תחליף לטיפול רפואי במצבי חרדה משמעותיים.",
+    "nameHe": "גומי הרגעה ללא מלטונין",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/yuv/yuv61463/v/8.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/yumvs-destress-gummies-melatonin-free-mixed-berry-42-gummies/153258?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 42.70,
+    "available": true
   }
 ]
