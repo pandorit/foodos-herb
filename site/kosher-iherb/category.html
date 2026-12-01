@@ -769,6 +769,7 @@
     { key: 'ויטמין C',          test: p => /\bvitamin c\b|ויטמין c\b|ascorbic acid/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'ויטמין D',          test: p => /\bvitamin d\b|ויטמין d\b/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'מתחם B / B12',      test: p => /vitamin b|ויטמין b|b-?12|b-?complex|מתחם בי|פולאט|folate|methylfolate|מתילפולאט/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'ביוטין',            test: p => /\bbiotin\b|ביוטין/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'מולטי-ויטמין',      test: p => /multivitamin|מולטי.?ויטמין/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'מגנזיום',           test: p => /magnesium|מגנזיום/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'אבץ',               test: p => /\bzinc\b|אבץ/i.test(p.name + ' ' + (p.desc||'')) },
@@ -809,7 +810,7 @@
   // גם מוצרים לילדים וגם למבוגרים (ראו שימוש ב-audienceType למטה)
   const AUDIENCE_KIDS_RE = /\b(kids?|children'?s?|baby|babies|toddler)\b|לילדים|ילדים|פעוטות|תינוקות/i;
   function audienceType(p) {
-    return AUDIENCE_KIDS_RE.test(p.name) ? 'ילדים' : 'מבוגרים';
+    return AUDIENCE_KIDS_RE.test(p.name + ' ' + (p.desc||'')) ? 'ילדים' : 'מבוגרים';
   }
 
   // צורת נטילה - רלוונטי רק לקטגוריית "תוספי תזונה", עצמאי מסוג התוסף (ויטמין/מינרל/וכו')
