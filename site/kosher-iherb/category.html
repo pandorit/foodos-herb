@@ -539,11 +539,26 @@
       <select class="sort-select" id="subtype-select" onchange="setSubtype(this.value)"></select>
     </div>
     <div class="filter-divider" id="subtype-filter-divider" style="display:none;"></div>
+    <div class="filter-group" id="supptype-filter-group" style="display:none;">
+      <span class="filter-group-label">סוג תוסף:</span>
+      <select class="sort-select" id="supptype-select" onchange="setSuppType(this.value)"></select>
+    </div>
+    <div class="filter-divider" id="supptype-filter-divider" style="display:none;"></div>
+    <div class="filter-group" id="suppgoal-filter-group" style="display:none;">
+      <span class="filter-group-label">מה ברצונכם לחזק:</span>
+      <select class="sort-select" id="suppgoal-select" onchange="setSuppGoal(this.value)"></select>
+    </div>
+    <div class="filter-divider" id="suppgoal-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="capsule-filter-group" style="display:none;">
       <span class="filter-group-label">סוג קפסולה:</span>
       <select class="sort-select" id="capsule-select" onchange="setCapsuleType(this.value)"></select>
     </div>
     <div class="filter-divider" id="capsule-filter-divider" style="display:none;"></div>
+    <div class="filter-group" id="audience-filter-group" style="display:none;">
+      <span class="filter-group-label">קהל יעד:</span>
+      <select class="sort-select" id="audience-select" onchange="setAudience(this.value)"></select>
+    </div>
+    <div class="filter-divider" id="audience-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="cert-filter-group">
       <span class="filter-group-label">כשרות:</span>
       <select class="sort-select" id="cert-select" onchange="setCert(this.value)"></select>
@@ -739,37 +754,62 @@
   let activeBrand   = 'הכל';
   let activeSubtype = 'הכל';
   let activeCapsuleType = 'הכל';
+  let activeSuppType = 'הכל';
+  let activeSuppGoal = 'הכל';
+  let activeAudience = 'הכל';
   let activeCatSearch = '';
   let activeSort  = 'default';
   let currentPage = 0;
   let resolvedCatName = ''; // שם הקטגוריה בעברית, אחרי תרגום מ-slug אנגלי אם צריך
 
-  // תת-קטגוריות לפי סוג תוסף - רלוונטי רק לקטגוריית "תוספי תזונה"
-  // כל מוצר מסווג לסוג הראשון שמתאים (לפי סדר העדיפות הזה), לא רב-ברירה
-  const SUPPLEMENT_SUBTYPES = [
-    { key: 'שינה',              test: p => /melatonin|מלטונין|sleep|שינה/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'אנרגיה',            test: p => /energy|אנרגיה|NAD\+|nicotinamide riboside/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'קשב וריכוז',        test: p => /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'חומץ תפוחים',       test: p => /apple cider vinegar|חומץ תפוחים/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'פטריות פונקציונליות', test: p => /mushroom|פטריי?ת|lion.?s mane/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'ירוקים וסופרפוד',    test: p => /greens blend|superfood|ירוקים|סופר.?פוד/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'אומגה 3',           test: p => /omega.?3|אומגה.?3|fish oil|שמן דגים/i.test(p.name + ' ' + (p.desc||'')) },
-    // ויטמינים/מינרלים נבדקים לפני "תוספת" כמו פרוביוטיקה/אדפטוגנים/סיבים, כי מוצר בשם
-    // "Magnesium with Probiotics" או "Magnesium + Ashwagandha" הוא בעיקרו מוצר מינרל,
-    // לא פרוביוטיקה/אדפטוגן עם קצת מגנזיום
-    { key: 'ויטמינים',          test: p => /vitamin|ויטמין|multivitamin|מולטי.?ויטמין|methylfolate|מתילפולאט/i.test(p.name + ' ' + (p.desc||'')) },
+  // סוג תוסף (מרכיב) - רלוונטי רק לקטגוריית "תוספי תזונה", עצמאי לגמרי מהמטרה (SUPPLEMENT_GOALS למטה).
+  // מוצר יכול להתאים לכמה סוגים בו-זמנית (למשל "מגנזיום + אשווגנדה") - מחזיר מערך, לא ערך יחיד,
+  // בדיוק כמו מנגנון הפטריות/ממתיקים הקיים.
+  const SUPPLEMENT_TYPES = [
+    { key: 'ויטמין C',          test: p => /\bvitamin c\b|ויטמין c\b|ascorbic acid/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'ויטמין D',          test: p => /\bvitamin d\b|ויטמין d\b/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'מתחם B / B12',      test: p => /vitamin b|ויטמין b|b-?12|b-?complex|מתחם בי|פולאט|folate|methylfolate|מתילפולאט/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'מולטי-ויטמין',      test: p => /multivitamin|מולטי.?ויטמין/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'מגנזיום',           test: p => /magnesium|מגנזיום/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'מינרלים',           test: p => /zinc|אבץ|iron|ברזל|calcium|סידן/i.test(p.name + ' ' + (p.desc||'')) },
-    // "עיכול" בלי גבול-מילה תופס גם "מערכת העיכול" כאזכור אגבי (לדוגמה "עדין על מערכת
-    // העיכול" בתיאור ספיגה), לכן מוחרג כשמופיע ככה ולא כנושא המוצר עצמו
-    { key: 'עיכול וסיבים',      test: p => /fiber|סיבים|digest|(?<!מערכת ה)עיכול/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'אבץ',               test: p => /\bzinc\b|אבץ/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'ברזל',              test: p => /\biron\b|ברזל/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'סידן',              test: p => /calcium|סידן/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'אומגה 3',           test: p => /omega.?3|אומגה.?3|fish oil|שמן דגים/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'קולגן',             test: p => /collagen|קולגן/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'פרוביוטיקה',        test: p => /probiotic|פרוביוטיק/i.test(p.name + ' ' + (p.desc||'')) },
     { key: 'צמחים ואדפטוגנים',  test: p => /ashwagandha|אשווגנדה|turmeric|כורכום|berberine|ברברין|nattokinase|נאטוקינאז|colostrum|קולוסטרום|quercetin/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'פטריות פונקציונליות', test: p => /mushroom|פטריי?ת|lion.?s mane/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'ירוקים וסופרפוד',    test: p => /greens blend|superfood|ירוקים|סופר.?פוד/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'סיבים',             test: p => /fiber|סיבים/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'חומץ תפוחים',       test: p => /apple cider vinegar|חומץ תפוחים/i.test(p.name + ' ' + (p.desc||'')) },
   ];
-  function supplementSubtype(p) {
-    const match = SUPPLEMENT_SUBTYPES.find(t => t.test(p));
-    return match ? match.key : 'אחר';
+  function supplementTypes(p) {
+    const matches = SUPPLEMENT_TYPES.filter(t => t.test(p)).map(t => t.key);
+    return matches.length ? matches : ['אחר'];
+  }
+
+  // מטרה ("מה ברצונכם לחזק") - רלוונטי רק לקטגוריית "תוספי תזונה", עצמאי לגמרי מסוג התוסף.
+  // גם כאן מערך, לא ערך יחיד; מוצר בלי מטרה ספציפית מוצהרת פשוט לא מופיע תחת אף מטרה
+  // (לא נכנס ל"אחר" - לא כל תוסף נועד "לפתור" משהו ספציפי)
+  const SUPPLEMENT_GOALS = [
+    { key: 'שינה',           test: p => /melatonin|מלטונין|\bsleep\b|שינה/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'אנרגיה',         test: p => /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'קשב וריכוז',     test: p => /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'תמיכה חיסונית',  test: p => /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה/i.test(p.name + ' ' + (p.desc||'')) },
+    // "עיכול" בלי גבול-מילה תופס גם "מערכת העיכול" כאזכור אגבי (לדוגמה "עדין על מערכת
+    // העיכול" בתיאור ספיגה), לכן מוחרג כשמופיע ככה ולא כנושא המוצר עצמו
+    { key: 'עיכול',          test: p => /digest|(?<!מערכת ה)עיכול/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'בריאות מפרקים',  test: p => /\bjoint\b|מפרק/i.test(p.name + ' ' + (p.desc||'')) },
+  ];
+  function supplementGoals(p) {
+    return SUPPLEMENT_GOALS.filter(t => t.test(p)).map(t => t.key);
+  }
+
+  // קהל יעד (ילדים/מבוגרים) - כללי, לא רק לתוספי תזונה; מוצג בכל קטגוריה שבה יש בפועל
+  // גם מוצרים לילדים וגם למבוגרים (ראו שימוש ב-audienceType למטה)
+  const AUDIENCE_KIDS_RE = /\b(kids?|children'?s?|baby|babies|toddler)\b|לילדים|ילדים|פעוטות|תינוקות/i;
+  function audienceType(p) {
+    return AUDIENCE_KIDS_RE.test(p.name) ? 'ילדים' : 'מבוגרים';
   }
 
   // צורת נטילה - רלוונטי רק לקטגוריית "תוספי תזונה", עצמאי מסוג התוסף (ויטמין/מינרל/וכו')
@@ -838,7 +878,6 @@
 
   // מחזיר את פונקציית הסיווג הנכונה לפי הקטגוריה הפעילה, תמיד כמערך התאמות (null אם אין תת-סינון לקטגוריה הזו)
   function activeSubtypeFn() {
-    if (resolvedCatName === 'תוספי תזונה') return p => [supplementSubtype(p)];
     if (resolvedCatName === 'ממתיקים ומוצרים ללא סוכר') return sweetenerSubtypes;
     if (resolvedCatName === 'ממתיקים טבעיים') return naturalSweetenerSubtypes;
     if (resolvedCatName === 'פטריות פונקציונליות') return mushroomSubtypes;
@@ -904,6 +943,12 @@
     if (rawSubtype) activeSubtype = decodeURIComponent(rawSubtype);
     const rawCapsule = params.get('capsule');
     if (rawCapsule) activeCapsuleType = decodeURIComponent(rawCapsule);
+    const rawSuppType = params.get('supptype');
+    if (rawSuppType) activeSuppType = decodeURIComponent(rawSuppType);
+    const rawSuppGoal = params.get('goal');
+    if (rawSuppGoal) activeSuppGoal = decodeURIComponent(rawSuppGoal);
+    const rawAudience = params.get('audience');
+    if (rawAudience) activeAudience = decodeURIComponent(rawAudience);
 
     if (!catName) {
       
@@ -1001,6 +1046,15 @@
     const capsuleGroup = document.getElementById('capsule-filter-group');
     const capsuleDivider = document.getElementById('capsule-filter-divider');
     const capsuleSelect = document.getElementById('capsule-select');
+    const supptypeGroup = document.getElementById('supptype-filter-group');
+    const supptypeDivider = document.getElementById('supptype-filter-divider');
+    const supptypeSelect = document.getElementById('supptype-select');
+    const suppgoalGroup = document.getElementById('suppgoal-filter-group');
+    const suppgoalDivider = document.getElementById('suppgoal-filter-divider');
+    const suppgoalSelect = document.getElementById('suppgoal-select');
+    const audienceGroup = document.getElementById('audience-filter-group');
+    const audienceDivider = document.getElementById('audience-filter-divider');
+    const audienceSelect = document.getElementById('audience-select');
 
     brandSelect.innerHTML = brands.map(b =>
       `<option value="${b.replace(/"/g,'&quot;')}"${b===activeBrand?' selected':''}>${b==='הכל'?'כל המותגים':b}</option>`
@@ -1039,6 +1093,47 @@
       activeCapsuleType = 'הכל';
     }
 
+    // סוג תוסף (מרכיב) + מטרה - שני פילטרים עצמאיים זה מזה, רק בקטגוריית "תוספי תזונה"
+    if (catName === 'תוספי תזונה') {
+      const typeSet = new Set(catProducts.flatMap(supplementTypes));
+      const types = ['הכל', ...[...typeSet].sort((a,b) => a.localeCompare(b,'he'))];
+      supptypeSelect.innerHTML = types.map(s =>
+        `<option value="${s.replace(/"/g,'&quot;')}"${s===activeSuppType?' selected':''}>${s==='הכל'?'כל הסוגים':s}</option>`
+      ).join('');
+      supptypeGroup.style.display = 'flex';
+      supptypeDivider.style.display = 'block';
+
+      const goalSet = new Set(catProducts.flatMap(supplementGoals));
+      const goals = ['הכל', ...[...goalSet].sort((a,b) => a.localeCompare(b,'he'))];
+      suppgoalSelect.innerHTML = goals.map(s =>
+        `<option value="${s.replace(/"/g,'&quot;')}"${s===activeSuppGoal?' selected':''}>${s==='הכל'?'כל המטרות':s}</option>`
+      ).join('');
+      suppgoalGroup.style.display = 'flex';
+      suppgoalDivider.style.display = 'block';
+    } else {
+      supptypeGroup.style.display = 'none';
+      supptypeDivider.style.display = 'none';
+      activeSuppType = 'הכל';
+      suppgoalGroup.style.display = 'none';
+      suppgoalDivider.style.display = 'none';
+      activeSuppGoal = 'הכל';
+    }
+
+    // קהל יעד (ילדים/מבוגרים) - כללי, מוצג רק כשבקטגוריה יש בפועל גם מוצרים לילדים וגם למבוגרים
+    const audienceSet = new Set(catProducts.map(audienceType));
+    if (audienceSet.size > 1) {
+      const audiences = ['הכל', ...[...audienceSet].sort((a,b) => a.localeCompare(b,'he'))];
+      audienceSelect.innerHTML = audiences.map(s =>
+        `<option value="${s.replace(/"/g,'&quot;')}"${s===activeAudience?' selected':''}>${s==='הכל'?'כל הקהלים':s}</option>`
+      ).join('');
+      audienceGroup.style.display = 'flex';
+      audienceDivider.style.display = 'block';
+    } else {
+      audienceGroup.style.display = 'none';
+      audienceDivider.style.display = 'none';
+      activeAudience = 'הכל';
+    }
+
     // Other categories — also use parseCats so comma-strings are extracted correctly
     const allCats = [...new Set(allProducts.flatMap(p => parseCats(p)))].sort((a,b)=>a.localeCompare(b,'he'));
     document.getElementById('other-cats').innerHTML = allCats
@@ -1057,6 +1152,9 @@
     if (rawCat) params.set('cat', rawCat);
     if (activeSubtype !== 'הכל') params.set('subtype', activeSubtype);
     if (activeCapsuleType !== 'הכל') params.set('capsule', activeCapsuleType);
+    if (activeSuppType !== 'הכל') params.set('supptype', activeSuppType);
+    if (activeSuppGoal !== 'הכל') params.set('goal', activeSuppGoal);
+    if (activeAudience !== 'הכל') params.set('audience', activeAudience);
     if (activeCert !== 'הכל') params.set('cert', activeCert);
     if (activeBrand !== 'הכל') params.set('brand', activeBrand);
     history.replaceState(null, '', location.pathname + '?' + params.toString());
@@ -1094,6 +1192,30 @@
     applyFilter();
   }
 
+  function setSuppType(val) {
+    activeSuppType = val;
+    const sel = document.getElementById('supptype-select');
+    if (sel) sel.value = val;
+    syncUrlWithFilters();
+    applyFilter();
+  }
+
+  function setSuppGoal(val) {
+    activeSuppGoal = val;
+    const sel = document.getElementById('suppgoal-select');
+    if (sel) sel.value = val;
+    syncUrlWithFilters();
+    applyFilter();
+  }
+
+  function setAudience(val) {
+    activeAudience = val;
+    const sel = document.getElementById('audience-select');
+    if (sel) sel.value = val;
+    syncUrlWithFilters();
+    applyFilter();
+  }
+
   function setCatSearch(q) {
     activeCatSearch = (q || '').toLowerCase().trim();
     currentPage = 0;
@@ -1107,6 +1229,9 @@
       if (activeBrand !== 'הכל' && p.brand !== activeBrand) return false;
       if (activeSubtype !== 'הכל' && subtypeFn && !subtypeFn(p).includes(activeSubtype)) return false;
       if (activeCapsuleType !== 'הכל' && capsuleType(p) !== activeCapsuleType) return false;
+      if (activeSuppType !== 'הכל' && !supplementTypes(p).includes(activeSuppType)) return false;
+      if (activeSuppGoal !== 'הכל' && !supplementGoals(p).includes(activeSuppGoal)) return false;
+      if (activeAudience !== 'הכל' && audienceType(p) !== activeAudience) return false;
       if (activeCatSearch) {
         const hay = [p.name, p.nameHe, p.desc, p.longDesc, p.descNew, p.brand].filter(Boolean).join(' ').toLowerCase();
         if (!hay.includes(activeCatSearch)) return false;
@@ -1141,10 +1266,10 @@
     });
     currentPage = 0;
     renderProducts(true);
-    const hasF = activeCert !== 'הכל' || activeBrand !== 'הכל' || activeSubtype !== 'הכל' || activeCapsuleType !== 'הכל' || !!activeCatSearch;
+    const hasF = activeCert !== 'הכל' || activeBrand !== 'הכל' || activeSubtype !== 'הכל' || activeCapsuleType !== 'הכל' || activeSuppType !== 'הכל' || activeSuppGoal !== 'הכל' || activeAudience !== 'הכל' || !!activeCatSearch;
     document.getElementById('reset-btn').style.display = hasF ? 'inline-block' : 'none';
     const shareBtn = document.getElementById('share-filter-btn');
-    if (shareBtn) shareBtn.style.display = activeSubtype !== 'הכל' ? 'inline-block' : 'none';
+    if (shareBtn) shareBtn.style.display = (activeSubtype !== 'הכל' || activeSuppType !== 'הכל' || activeSuppGoal !== 'הכל' || activeAudience !== 'הכל') ? 'inline-block' : 'none';
   }
 
   function setSort(val) {
@@ -1196,7 +1321,9 @@
   // ────────────────────────────────────────────────────────────
 
   function resetFilters() {
-    activeCert = 'הכל'; activeBrand = 'הכל'; activeSubtype = 'הכל'; activeCapsuleType = 'הכל'; activeSort = 'default'; activeCatSearch = '';
+    activeCert = 'הכל'; activeBrand = 'הכל'; activeSubtype = 'הכל'; activeCapsuleType = 'הכל';
+    activeSuppType = 'הכל'; activeSuppGoal = 'הכל'; activeAudience = 'הכל';
+    activeSort = 'default'; activeCatSearch = '';
     const sortSel = document.getElementById('sort-select');
     if (sortSel) sortSel.value = 'default';
     const certSel = document.getElementById('cert-select');
@@ -1207,6 +1334,12 @@
     if (subtypeSel) subtypeSel.value = 'הכל';
     const capsuleSel = document.getElementById('capsule-select');
     if (capsuleSel) capsuleSel.value = 'הכל';
+    const supptypeSel = document.getElementById('supptype-select');
+    if (supptypeSel) supptypeSel.value = 'הכל';
+    const suppgoalSel = document.getElementById('suppgoal-select');
+    if (suppgoalSel) suppgoalSel.value = 'הכל';
+    const audienceSel = document.getElementById('audience-select');
+    if (audienceSel) audienceSel.value = 'הכל';
     const searchInput = document.getElementById('cat-search-input');
     if (searchInput) searchInput.value = '';
     applyFilter();
@@ -1217,6 +1350,9 @@
   function shareFilteredView() {
     const parts = [resolvedCatName];
     if (activeSubtype !== 'הכל') parts.push(activeSubtype);
+    if (activeSuppType !== 'הכל') parts.push(activeSuppType);
+    if (activeSuppGoal !== 'הכל') parts.push(activeSuppGoal);
+    if (activeAudience !== 'הכל') parts.push(activeAudience);
     if (activeBrand !== 'הכל') parts.push(activeBrand);
     if (activeCert !== 'הכל') parts.push(activeCert);
     const msg = `${parts.join(' - ')} ב-FOODOS Online\n${window.location.href}`;

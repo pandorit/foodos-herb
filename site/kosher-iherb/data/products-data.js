@@ -12393,7 +12393,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gol/gol12027/k/68.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-organics-kids-multi-gummies-organic-fruit-vitamins-fruit-120-vegan-gummy-bears/73823?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 32.36,
+    "priceILS": 119.87,
     "available": true,
     "seeAlso": [766]
   },
