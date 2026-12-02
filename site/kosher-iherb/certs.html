@@ -1073,6 +1073,7 @@
     'Kosher Check': 'images/certs/Kosher Check.png',
     'KA':           'images/certs/Kosher%20Authority%20of%20Australia%20and%20NZ.jpg',
     'KLBD':         'images/certs/KLBD - London Beis Din.png',
+    'הרב שלמה צבי שטרן': 'images/certs/Rabbi Shlomo Zvi Stern.png',
   };
   const certFallback = {
     'OU':'OU','OK':'OK','KOF-K':'K','Star-K':'★K','KSA':'KSA','EarthKosher':'🌍',
@@ -1094,7 +1095,7 @@
     'KA':           'Kosher Australia, אוסטרליה',
     'KCK':          'Vaad HaKashruth of Kansas City, קנזס סיטי',
     'KLBD':         'London Beth Din, לונדון',
-    'בד"ץ שטרן':    'הרב שלמה צבי שטרן (דברצינר רב), ברוקלין, ניו יורק',
+    'הרב שלמה צבי שטרן': 'הרב שלמה צבי שטרן (דברצינר רב), ברוקלין, ניו יורק',
   };
 
   let CATEGORY_SLUGS = {};
@@ -1151,6 +1152,12 @@
       prodCount[p.cert]  = (prodCount[p.cert]  || 0) + 1;
       if (!brandCount[p.cert]) brandCount[p.cert] = new Set();
       if (p.brand) brandCount[p.cert].add(p.brand);
+      // השגחה נוספת/כפולה (לצד ה-cert הראשי) - למשל בד"ץ נוסף שמוזכר על חלק ממוצרי Zahler
+      if (p.cert2) {
+        prodCount[p.cert2] = (prodCount[p.cert2] || 0) + 1;
+        if (!brandCount[p.cert2]) brandCount[p.cert2] = new Set();
+        if (p.brand) brandCount[p.cert2].add(p.brand);
+      }
     });
 
     // Update hero stat

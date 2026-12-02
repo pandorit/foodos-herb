@@ -659,7 +659,7 @@
     }
 
     // Filter products for this cert
-    certProducts = allProducts.filter(p => p.cert === certName);
+    certProducts = allProducts.filter(p => p.cert === certName || p.cert2 === certName);
 
     // Stats
     const brandSet = new Set(certProducts.map(p => p.brand).filter(Boolean));
