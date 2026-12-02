@@ -25,6 +25,19 @@ function buildProductDesc(product) {
   return `${product.nameHe || product.name}, מוצר כשר מ-iHerb, כשרות ${product.cert}, משלוח ישיר לישראל.`;
 }
 
+// HTMLRewriter's setInnerContent() HTML-escapes &/</> when not in {html:true} mode, but
+// <script> is a "raw text" element so browsers never decode those escapes back out of
+// a script tag's content — leaving literal "&amp;" etc. inside the JSON. Unicode-escaping
+// those three characters inside the JSON string itself (valid JSON, decodes back to the
+// original character via JSON.parse) sidesteps the whole escaping layer: there is nothing
+// left for setInnerContent to mangle.
+function safeJsonForScript(obj) {
+  return JSON.stringify(obj)
+    .replace(/</g, '\\u003c')
+    .replace(/>/g, '\\u003e')
+    .replace(/&/g, '\\u0026');
+}
+
 export async function injectProductMeta(context) {
   const { request, env } = context;
   const originResponse = await context.next();
@@ -56,6 +69,24 @@ export async function injectProductMeta(context) {
     const title = buildProductTitle(product);
     const desc = buildProductDesc(product);
     const imageUrl = product.img ? new URL(product.img, url).href : '';
+    const productUrl = new URL('/kosher-iherb/product?id=' + id, url).href;
+
+    const productSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: product.nameHe || product.name,
+      description: desc,
+      image: product.img || undefined,
+      brand: product.brand ? { '@type': 'Brand', name: product.brand } : undefined,
+      url: productUrl,
+      offers: (product.affiliateUrl || product.url) ? {
+        '@type': 'Offer',
+        url: product.affiliateUrl || product.url,
+        priceCurrency: 'ILS',
+        price: product.priceILS ? parseFloat(product.priceILS).toFixed(2) : undefined,
+        availability: 'https://schema.org/InStock',
+      } : undefined,
+    };
 
     return new HTMLRewriter()
       .on('title#page-title', { element(el) { el.setInnerContent(title); } })
@@ -63,6 +94,7 @@ export async function injectProductMeta(context) {
       .on('meta#og-title', { element(el) { el.setAttribute('content', title); } })
       .on('meta#og-description', { element(el) { el.setAttribute('content', desc); } })
       .on('meta#og-image', { element(el) { if (imageUrl) el.setAttribute('content', imageUrl); } })
+      .on('#product-schema', { element(el) { el.setInnerContent(safeJsonForScript(productSchema)); } })
       .transform(originResponse);
   } catch (err) {
     console.error('product-meta injection failed:', err && err.stack || err);
