@@ -1117,7 +1117,7 @@
 
     const [productsRes, certsRes, contentRes] = await Promise.all([
       fetch('data/products_explained_human_descriptions.json?v=' + Date.now()),
-      fetch('data/certs_with_descriptions.json'),
+      fetch('data/certs_with_descriptions.json?v=' + Date.now()),
       fetch('data/content.json?v=' + Date.now())
     ]);
     // Load products — start with embedded JS (products-data.js), then merge JSON overrides on top
