@@ -9877,5 +9877,27 @@
     "affiliateUrl": "https://il.iherb.com/pr/om-mushrooms-master-blend-plant-protein-creamy-vanilla-1-14-lb-518-g/140180?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 141.24,
     "available": true
+  },
+  {
+    "id": 806,
+    "name": "Real Mushrooms, Cordyceps-M, Mushroom Extract Powder, 2.12 oz (60 g)",
+    "url": "https://il.iherb.com/pr/real-mushrooms-cordyceps-m-mushroom-extract-powder-2-12-oz-60-g/113973",
+    "desc": "אבקת תמצית פטריית קורדיספס אורגנית, 1,000 מ\"ג למנה, מבית Real Mushrooms. אבקה נוחה לערבוב בקפה, תה או שייק, נחקרת בהקשר של תמיכה באנרגיה וסיבולת. כשרות Kosher Check.",
+    "cert": "Kosher Check",
+    "cat": ["תוספי תזונה", "פטריות פונקציונליות"],
+    "conf": "גבוהה",
+    "brand": "Real Mushrooms",
+    "dairy": false,
+    "tags": [],
+    "longDesc": "כמו שאר קו המוצרים של Real Mushrooms, זו תמצית מרוכזת מגוף הפרי של הפטרייה (לא מיצליום בלבד), 1,000 מ\"ג קורדיספס למנה עם 80 מ\"ג בטא-גלוקנים. קורדיספס מזוהה בעיקר עם תמיכה באנרגיה, סיבולת גופנית וביצועי אימון.\n\nכדאי לדעת: זהו תוסף תזונה, לא תרופה. ללא טעם בולט, קל לערבוב בקפה, תה או שייק.",
+    "nameHe": "אבקת תמצית קורדיספס אורגנית",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/rms/rms43874/v/12.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/real-mushrooms-cordyceps-m-mushroom-extract-powder-2-12-oz-60-g/113973?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 112.02,
+    "available": true,
+    "seeAlso": [557]
   }
 ]
