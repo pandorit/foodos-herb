@@ -679,7 +679,7 @@
     "tags": [],
     "img": "https://s3.images-iherb.com/nav/nav02131/d/9.jpg",
     "available": true,
-    "priceILS": 68.70,
+    "priceILS": 68.7,
     "seeAlso": [
       66
     ],
@@ -3794,7 +3794,7 @@
     "tags": [],
     "img": "https://s3.images-iherb.com/fro/fro02326/d/16.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-nutritional-yeast-mini-flakes-16-oz-453-g/30690?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 86.00,
+    "priceILS": 86,
     "available": true,
     "seeAlso": [
       338,
@@ -9043,7 +9043,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/yumvs-iron-with-vitamin-c-gummies-grape-60-gummies/102075?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 37.62,
     "available": true,
-    "seeAlso": [542]
+    "seeAlso": [
+      542
+    ]
   },
   {
     "id": 746,
@@ -9077,7 +9079,10 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תמצית נוזלית של פטריית Lion's Mane (הֶריקיום, Hericium erinaceus), 1,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). פטריית Lion's Mane מוכרת בעיקר בזכות תחום המחקר סביב תמיכה בתפקוד קוגניטיבי וזיכרון. מופקת בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "תמצית פטריית Lion's Mane (הֶריקיום) ללא אלכוהול של Nature's Answer, 1,000 מ\"ג למנה.",
     "nameHe": "תמצית פטריית Lion's Mane (הֶריקיום) ללא אלכוהול",
@@ -9086,7 +9091,7 @@
     "_certVerified": true,
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta01196/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-lion-s-mane-mushroom-extract-alcohol-free-1-fl-oz-30-ml/153592?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 79.00,
+    "priceILS": 79,
     "available": true
   },
   {
@@ -9099,7 +9104,10 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תמצית נוזלית של פטריית ריישי (Ganoderma lucidum), 1,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). ריישי מוכרת ברפואה המסורתית הסינית ומכונה לעיתים \"פטריית האלמוות\", ונחשבת לאחת מצמחי המרפא הנחקרים ביותר בהקשר של תמיכה חיסונית ורגיעה. מופקת בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "תמצית פטריית ריישי ללא אלכוהול של Nature's Answer, 1,000 מ\"ג למנה.",
     "nameHe": "תמצית פטריית ריישי ללא אלכוהול",
@@ -9121,7 +9129,10 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תמצית נוזלית של פטריית צ'אגה (Inonotus obliquus), פטרייה הגדלה על גזעי עצי ליבנה באזורים קרים, 1,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). צ'אגה ידועה בתכולת נוגדי חמצון גבוהה ונחשבת פופולרית בתמיכה חיסונית. מופקת בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "תמצית פטריית צ'אגה ללא אלכוהול של Nature's Answer, 1,000 מ\"ג למנה.",
     "nameHe": "תמצית פטריית צ'אגה ללא אלכוהול",
@@ -9143,7 +9154,10 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תמצית נוזלית של פטריית זנב הודו (Turkey Tail, Trametes versicolor), 1,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). זנב הודו היא אחת הפטריות הפונקציונליות הנחקרות ביותר בהקשר של תמיכה חיסונית, בזכות תכולת פוליסכרידים ייחודית. מופקת בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, ובפרט למי שנמצא תחת טיפול רפואי.",
     "descNew": "תמצית פטריית זנב הודו ללא אלכוהול של Nature's Answer, 1,000 מ\"ג למנה.",
     "nameHe": "תמצית פטריית זנב הודו (Turkey Tail) ללא אלכוהול",
@@ -9165,7 +9179,10 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תמצית נוזלית של פטריית מייטייק (Grifola frondosa), 1,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). מייטייק היא פטרייה יפנית מסורתית הנחקרת בעיקר בהקשר של תמיכה חיסונית ומטבולית. מופקת בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, ובפרט למי שנוטל תרופות לוויסות סוכר בדם.",
     "descNew": "תמצית פטריית מייטייק ללא אלכוהול של Nature's Answer, 1,000 מ\"ג למנה.",
     "nameHe": "תמצית פטריית מייטייק ללא אלכוהול",
@@ -9187,7 +9204,10 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תמצית נוזלית של פטריית קורדיספס (Cordyceps), 1,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). קורדיספס מוכרת ברפואה המסורתית הטיבטית והסינית, ופופולרית במיוחד בקרב ספורטאים כתוסף לתמיכה באנרגיה וסיבולת. מופקת בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "תמצית פטריית קורדיספס ללא אלכוהול של Nature's Answer, 1,000 מ\"ג למנה.",
     "nameHe": "תמצית פטריית קורדיספס ללא אלכוהול",
@@ -9209,7 +9229,9 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן"],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "longDesc": "תמצית נוזלית של שורש ליקריץ (Licorice Root), 2,000 מ\"ג למנה, על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). ליקריץ מוכר ברפואה הצמחית המסורתית לתמיכה במערכת העיכול. מופק בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. שימוש ממושך בליקריץ עלול להשפיע על לחץ דם, מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, בפרט למי שסובל מיתר לחץ דם.",
     "descNew": "תמצית שורש ליקריץ ללא אלכוהול של Nature's Answer, 2,000 מ\"ג למנה.",
     "nameHe": "תמצית שורש ליקריץ ללא אלכוהול",
@@ -9231,7 +9253,9 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן"],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "longDesc": "תמצית נוזלית משולבת של אגוז שחור (Black Walnut) ולענה (Wormwood), על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). שילוב מוכר ברפואה הצמחית המסורתית. מופק בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. לענה אינה מתאימה לשימוש ממושך ללא הנחיה רפואית. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, ובפרט בהריון והנקה.",
     "descNew": "תמצית אגוז שחור ולענה ללא אלכוהול של Nature's Answer.",
     "nameHe": "תמצית אגוז שחור ולענה ללא אלכוהול",
@@ -9253,7 +9277,9 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן"],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "longDesc": "תמצית נוזלית של זרעי כרכום הבר (Milk Thistle, Silybum marianum), על בסיס גליצרין צמחי ומים בלבד (ללא אלכוהול). כרכום הבר הוא מהצמחים הנחקרים ביותר בהקשר של תמיכה בתפקוד הכבד, בזכות תכולת הסילימרין שבו. מופק בתהליך מיצוי קר (Bio-Chelated Cold Extraction).\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, בפרט למי שנוטל תרופות באופן קבוע.",
     "descNew": "תמצית זרעי כרכום הבר (Milk Thistle) ללא אלכוהול של Nature's Answer, לתמיכה בכבד.",
     "nameHe": "תמצית כרכום הבר (Milk Thistle) ללא אלכוהול",
@@ -9275,7 +9301,9 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן"],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "longDesc": "ויטמין D3 (כולקלציפרול) בטיפות, מומס בשמן זית כתית מעולה ושמן MCT, 100 מק\"ג (4,000 יחב\"ל) למנה של 2 טיפות. ויטמין D3 במוצר זה ממקור לנולין (שומן צמר כבשים), מקור נפוץ ומקובל בתעשיית התוספים, עם אישור כשרות מפורש (KOF-K, פרווה) וגם תו Halal על גבי האריזה.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. לא מיועד לילדים מתחת לגיל 4. מומלץ להתייעץ עם רופא/ה לגבי המינון המתאים, בפרט לפני נטילת מינונים גבוהים של ויטמין D באופן קבוע.",
     "descNew": "טיפות ויטמין D3 בשמן זית של Nature's Answer, 100 מק\"ג (4,000 יחב\"ל) ל-2 טיפות.",
     "nameHe": "טיפות ויטמין D3 בשמן זית",
@@ -9297,7 +9325,9 @@
     "conf": "גבוהה",
     "brand": "Nature's Answer",
     "dairy": false,
-    "tags": ["ללא גלוטן"],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "longDesc": "ספריי תמצית סמבוקוס (Black Elderberry) בתערובת עם שורש בוצין חלק (Slippery Elm), אכינצאה, אסטרגלוס, מרווה ופרופוליס, על בסיס גליצרין צמחי ומים (ללא אלכוהול). מרוסס ישירות לגרון. חלק ממשפחת מוצרי הסמבוקוס של Nature's Answer, אפשר לשלב עם מוצרי סמבוקוס נוספים שלהם.\n\nכדאי לדעת: מכיל פרופוליס (מוצר דבורים), אינו מתאים לטבעונים ולרגישים למוצרי דבורים. זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "ספריי לריסוס ישיר על הגרון, עם תמצית סמבוקוס ועשבי מרפא נוספים של Nature's Answer, להרגעת תחושת גירוי ולתמיכה חיסונית.",
     "nameHe": "ספריי תמצית סמבוקוס ועשבי מרפא",
@@ -9319,7 +9349,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי מגנזיום ציטראט לילדים בטעם פטל, 85 מ\"ג מגנזיום למנה, מבית Lifeable. מגנזיום ציטראט נספג היטב ומשווק לתמיכה בהרפיית שרירים.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי מגנזיום ציטראט לילדים, 85 מ\"ג למנה, טעם פטל. OU כשר.",
     "nameHe": "גומי מגנזיום ציטראט לילדים",
@@ -9341,7 +9374,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי אבץ לילדים בטעם פירות יער, 15 מ\"ג אבץ למנה, מבית Lifeable, לתמיכה במערכת החיסון.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי אבץ לילדים, 15 מ\"ג למנה, טעם פירות יער. OU כשר.",
     "nameHe": "גומי אבץ לילדים",
@@ -9363,7 +9399,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי משולב סידן, מגנזיום, אבץ וויטמין D3 לילדים בטעם פטל, מבית Lifeable, לתמיכה בבריאות העצם.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי סידן, מגנזיום ואבץ + ויטמין D3 לילדים, טעם פטל. OU כשר.",
     "nameHe": "גומי סידן, מגנזיום ואבץ + ויטמין D3 לילדים",
@@ -9385,7 +9424,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי משולב סידן, מגנזיום וויטמין D3 לילדים בטעם פטל, אריזת חיסכון של 90 יחידות, מבית Lifeable, לתמיכה בבריאות העצם.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי סידן ומגנזיום + ויטמין D3 לילדים, 90 יחידות. OU כשר.",
     "nameHe": "גומי סידן ומגנזיום + ויטמין D3 לילדים (90 יח')",
@@ -9407,7 +9449,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי סיבים פרה-ביוטיים לילדים בטעם פירות יער, מבית Lifeable, לתמיכה בעיכול תקין.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי סיבים פרה-ביוטיים לילדים, טעם פירות יער. OU כשר.",
     "nameHe": "גומי סיבים פרה-ביוטיים לילדים",
@@ -9429,7 +9474,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי תמצית פטריית Lion's Mane (הֶריקיום) בטעם פירות יער, 100 מ\"ג למנה, מבית Lifeable. אלטרנטיבה בפורמט גומי לתמצית הנוזלית של Lion's Mane.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "גומי תמצית פטריית Lion's Mane, 100 מ\"ג למנה, טעם פירות יער. OU כשר.",
     "nameHe": "גומי פטריית Lion's Mane (הֶריקיום)",
@@ -9440,7 +9488,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-lion-s-mane-mushroom-gummies-berry-60-gummies-100-mg-per-gummy/156709?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 61.87,
     "available": true,
-    "seeAlso": [770]
+    "seeAlso": [
+      770
+    ]
   },
   {
     "id": 787,
@@ -9452,7 +9502,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי כורכום (כורכומין) בשילוב ג'ינג'ר ותמצית פלפל שחור (לשיפור ספיגת הכורכומין), טעם אפרסק, מבית Lifeable. משווק כתוסף אנטיאוקסידנט.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, בפרט למי שנוטל מדללי דם.",
     "descNew": "גומי כורכום עם ג'ינג'ר ופלפל שחור, טעם אפרסק. OU כשר.",
     "nameHe": "גומי כורכום עם ג'ינג'ר ופלפל שחור",
@@ -9474,7 +9527,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי מולטי-ויטמין לגברים בטעם פירות יער, מבית Lifeable, המשלב מגוון ויטמינים ומינרלים יומיים בפורמט גומי.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, בפרט למי שנוטל תרופות באופן קבוע.",
     "descNew": "גומי מולטי-ויטמין לגברים, טעם פירות יער. OU כשר.",
     "nameHe": "גומי מולטי-ויטמין לגברים",
@@ -9496,7 +9552,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי לוטאין וזאקסנטין בטעם פירות יער, מבית Lifeable. לוטאין וזאקסנטין הם קרוטנואידים הנמצאים באופן טבעי ברשתית העין ומשווקים לתמיכה בבריאות הראייה.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "גומי לוטאין וזאקסנטין, טעם פירות יער. OU כשר.",
     "nameHe": "גומי לוטאין וזאקסנטין לתמיכה בראייה",
@@ -9518,7 +9577,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי תמצית פטריית Lion's Mane (הֶריקיום) לילדים בטעם פירות יער, 100 מ\"ג למנה, מבית Lifeable.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי תמצית פטריית Lion's Mane לילדים, 100 מ\"ג למנה. OU כשר.",
     "nameHe": "גומי פטריית Lion's Mane (הֶריקיום) לילדים",
@@ -9529,7 +9591,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-lion-s-mane-mushroom-gummies-berry-60-gummies-100-mg-per-gummy/156707?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 64.74,
     "available": true,
-    "seeAlso": [786]
+    "seeAlso": [
+      786
+    ]
   },
   {
     "id": 791,
@@ -9541,7 +9605,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי אשווגנדה בשילוב מליסת לימון (Lemon Balm) וג'ינסנג, טעם תות, מבית Lifeable. שילוב המשווק לתמיכה בהתמודדות עם מתח ולהרגשת רוגע.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. לא מומלץ בהריון והנקה. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש, בפרט למי שנוטל תרופות באופן קבוע.",
     "descNew": "גומי אשווגנדה עם מליסת לימון וג'ינסנג, טעם תות. OU כשר.",
     "nameHe": "גומי אשווגנדה עם מליסת לימון וג'ינסנג",
@@ -9552,7 +9619,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-ashwagandha-gummies-with-lemon-balm-ginseng-strawberry-60-gummies/155372?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 63.76,
     "available": true,
-    "seeAlso": [746]
+    "seeAlso": [
+      746
+    ]
   },
   {
     "id": 792,
@@ -9564,7 +9633,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי ברזל בשילוב ויטמין C (לשיפור ספיגת הברזל), 20 מ\"ג ברזל למנה, טעם ענבים, מבית Lifeable. זו גרסה כללית/למבוגרים, לא מיועדת לילדים.\n\nכדאי לדעת: ברזל במינון יתר מסוכן, ובפרט עלול להיות קטלני לילדים קטנים שנחשפים למספר רב של גומיות בטעות. יש לשמור הרחק לחלוטין מהישג יד ילדים, גם אם הבקבוק לא מיועד להם. זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. מומלץ להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "גומי ברזל עם ויטמין C, 20 מ\"ג ברזל למנה, טעם ענבים. OU כשר. יש לשמור הרחק מהישג יד ילדים.",
     "nameHe": "גומי ברזל עם ויטמין C",
@@ -9575,7 +9647,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-iron-vitamin-c-gummies-grape-60-gummies/124770?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 52.28,
     "available": true,
-    "seeAlso": [745]
+    "seeAlso": [
+      745
+    ]
   },
   {
     "id": 793,
@@ -9587,7 +9661,10 @@
     "conf": "גבוהה",
     "brand": "Lifeable",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "גומי חומץ תפוחים עם 'האם' (Apple Cider Vinegar With the Mother) לילדים, 500 מ\"ג למנה, טעם תפוח, מבית Lifeable, גרסת גומי נוחה לילדים לחומץ התפוחים הפופולרי.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי. יש להקפיד על מינון היצרן ולשמור הרחק מהישג יד ילדים צעירים יותר מהקבוצה המיועדת. מומלץ להתייעץ עם רופא/ת ילדים לפני תחילת שימוש.",
     "descNew": "גומי חומץ תפוחים עם 'האם' לילדים, 500 מ\"ג למנה, טעם תפוח. OU כשר.",
     "nameHe": "גומי חומץ תפוחים עם 'האם' לילדים",
@@ -9598,7 +9675,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-apple-cider-vinegar-with-the-mother-gummies-apple-60-gummies/149274?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 62.24,
     "available": true,
-    "seeAlso": [553]
+    "seeAlso": [
+      553
+    ]
   },
   {
     "id": 794,
@@ -9606,11 +9685,17 @@
     "url": "https://il.iherb.com/pr/teeccino-instant-prebiotic-chicory-herbal-coffee-alternative-french-roast-dark-caffeine-free-3-53-oz-100-g/155118",
     "desc": "קפה צמחי נמס (אינסטנט) מבוסס עולש, קלייה כהה (French Roast), ללא קפאין, מבית Teeccino. כשרות Star-K, פרווה.",
     "cert": "Star-K",
-    "cat": ["תה ושתייה חמה", "שתייה חמה", "קפה"],
+    "cat": [
+      "תה ושתייה חמה",
+      "שתייה חמה",
+      "קפה"
+    ],
     "conf": "גבוהה",
     "brand": "Teeccino",
     "dairy": false,
-    "tags": ["ללא גלוטן"],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "longDesc": "תחליף קפה נמס (אינסטנט) מבוסס על עולש קלוי, עם סיבים פרה-ביוטיים (אינולין) התומכים בבריאות המעי, ללא קפאין וללא חומציות. קלייה כהה (French Roast) עם טעם עשיר וחזק המזכיר קפה אמיתי. חלק ממשפחת מוצרי ה-Instant של Teeccino, בשונה מהגרסאות הרגילות (לא-נמסות) של המותג.\n\nכדאי לדעת: בניגוד לגרסה הרגילה, זו גרסה נמסה (אינסטנט) שמתמוססת ישירות במים או בחלב חם, בלי צורך בחליטה או סינון.",
     "descNew": "קפה צמחי נמס מעולש, קלייה כהה, ללא קפאין. Teeccino. כשרות Star-K.",
     "nameHe": "קפה עולש נמס, קלייה כהה",
@@ -9621,7 +9706,11 @@
     "affiliateUrl": "https://il.iherb.com/pr/teeccino-instant-prebiotic-chicory-herbal-coffee-alternative-french-roast-dark-caffeine-free-3-53-oz-100-g/155118?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 49.27,
     "available": true,
-    "seeAlso": [267, 268, 602]
+    "seeAlso": [
+      267,
+      268,
+      602
+    ]
   },
   {
     "id": 795,
@@ -9629,11 +9718,17 @@
     "url": "https://il.iherb.com/pr/xlear-spry-cinnamon-mints-240-pieces/49339",
     "desc": "מנטות קינמון ללא סוכר עם קסיליטול של Xlear, 240 יחידות, לתמיכה בבריאות השיניים. כשרות KLBD (London Beis Din), פרווה.",
     "cert": "KLBD",
-    "cat": ["ממתקים", "חטיפים"],
+    "cat": [
+      "ממתקים",
+      "חטיפים"
+    ],
     "conf": "גבוהה",
     "brand": "Xlear",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "מנטות קינמון ללא סוכר על בסיס קסיליטול של Xlear, מסדרת Spry, 240 יחידות באריזה. בדומה לסוכריות Zollipops, הקסיליטול תומך בבריאות השיניים במקום לפגוע בהן כמו סוכר רגיל, ומומלץ לעיתים ע\"י רופאי שיניים.\n\nכדאי לדעת: הכשרות כאן היא KLBD (London Beis Din), בית הדין הרבני האשכנזי המרכזי של בריטניה, גוף כשרות שמופיע ברשימת הסוכנויות המומלצות של ה-cRc, אבל שונה מהכשרויות האמריקאיות המוכרות יותר (OU, KOF-K וכו') שרוב המוצרים באתר נושאים.",
     "descNew": "מנטות קינמון ללא סוכר עם קסיליטול, 240 יחידות. Xlear. כשרות KLBD.",
     "nameHe": "מנטות קינמון ללא סוכר עם קסיליטול",
@@ -9644,7 +9739,13 @@
     "affiliateUrl": "https://il.iherb.com/pr/xlear-spry-cinnamon-mints-240-pieces/49339?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 42.97,
     "available": true,
-    "seeAlso": [726, 727, 728, 729, 730]
+    "seeAlso": [
+      726,
+      727,
+      728,
+      729,
+      730
+    ]
   },
   {
     "id": 796,
@@ -9652,11 +9753,18 @@
     "url": "https://il.iherb.com/pr/navitas-organics-organic-superfood-adaptogen-blend-6-3-oz-180-g/102463",
     "desc": "תערובת אבקה אורגנית של שלושה אדפטוגנים: ריישי, מאקה ואשווגנדה, מבית Navitas Organics. כשרות EarthKosher, פרווה.",
     "cert": "EarthKosher",
-    "cat": ["סופר פוד", "תוספי תזונה", "פטריות פונקציונליות"],
+    "cat": [
+      "סופר פוד",
+      "תוספי תזונה",
+      "פטריות פונקציונליות"
+    ],
     "conf": "גבוהה",
     "brand": "Navitas Organics",
     "dairy": false,
-    "tags": ["ללא גלוטן", "טבעוני"],
+    "tags": [
+      "ללא גלוטן",
+      "טבעוני"
+    ],
     "longDesc": "תערובת אבקה אורגנית ובצבע כהה-אדמתי המשלבת שלושה רכיבים בלבד, ללא שום תוסף או ממלא: אבקת פטריית ריישי (Ganoderma lucidum), אבקת שורש מאקה פרואני ואבקת אשווגנדה. שלושתם שייכים למשפחת ה'אדפטוגנים', צמחים ופטריות שבמסורות רפואה עתיקות (סינית, אינדית ואנדית) מיוחסת להם יכולת לעזור לגוף להתמודד עם עומס ומתח. ריישי נחקרת בעיקר בהקשר חיסוני, מאקה מסורתית מהאנדים הפרואניים ומשווקת לתמיכה באנרגיה וחיוניות, ואשווגנדה היא מצמחי המרפא המרכזיים ברפואה האיורוודית, המוכרת היטב גם כאן בקטלוג דרך גומי האשווגנדה של Goli ו-Lifeable.\n\nדרך שימוש: כפית אחת (כ-6 גרם) מתערבבת בקלות בשייק, בקפה, בדייסת בוקר או בכדורי אנרגיה ביתיים. לטעם אדמתי ומעט מריר, מומלץ להתחיל בכמות קטנה ולראות איך מתרגלים.\n\nכדאי לדעת: זהו תוסף תזונה, לא תחליף לתזונה מאוזנת ולא לטיפול רפואי, ואינו מיועד לאבחון, טיפול או ריפוי של כל מחלה. אשווגנדה אינה מומלצת בהריון והנקה, ומי שנוטל תרופות באופן קבוע (בפרט לבלוטת התריס, לחץ דם או תרופות הרגעה) צריך להתייעץ עם רופא/ה לפני תחילת שימוש.",
     "descNew": "תערובת אבקה אורגנית של ריישי, מאקה ואשווגנדה. Navitas Organics. כשרות EarthKosher.",
     "nameHe": "תערובת אדפטוגנים: ריישי, מאקה ואשווגנדה",
@@ -9667,7 +9775,12 @@
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-superfood-adaptogen-blend-6-3-oz-180-g/102463?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 60.53,
     "available": true,
-    "seeAlso": [705, 706, 746, 791]
+    "seeAlso": [
+      705,
+      706,
+      746,
+      791
+    ]
   },
   {
     "id": 797,
@@ -9703,7 +9816,13 @@
         "desc": "₪53.40"
       }
     ],
-    "seeAlso": [569, 570, 571, 572, 573]
+    "seeAlso": [
+      569,
+      570,
+      571,
+      572,
+      573
+    ]
   },
   {
     "id": 798,
@@ -9736,7 +9855,9 @@
     "conf": "גבוהה",
     "brand": "Pillsbury",
     "dairy": false,
-    "tags": ["ללא סוכר"],
+    "tags": [
+      "ללא סוכר"
+    ],
     "longDesc": "הציפוי הקרמי הזה מבוסס על שמן דקלים ושמן קנולה עם ממתיקים כמו מלטיטול, סורביטול ואיזומלט במקום סוכר, ולכן הוא עם אפס סוכר (אך לא דל קלוריות, בגלל שמני הבסיס). אין בו שום מרכיב חלבי, ולכן הוא כשר OU פרווה, ומתאים למריחה על עוגות וקאפקייקס גם אחרי ארוחה בשרית.\n\nכדאי לדעת: בגלל תכולת מלטיטול, סורביטול ואיזומלט, האזהרה על גבי האריזה מציינת שצריכה מוגזמת עלולה לגרום לאפקט משלשל.",
     "nameHe": "ציפוי לעוגות וניל ללא סוכר",
     "_descStatus": "approved",
@@ -9746,7 +9867,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/pillsbury-zero-sugar-premium-frosting-vanilla-15-oz-425-g/119877?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 24.55,
     "available": true,
-    "seeAlso": [800]
+    "seeAlso": [
+      800
+    ]
   },
   {
     "id": 800,
@@ -9758,7 +9881,9 @@
     "conf": "גבוהה",
     "brand": "Pillsbury",
     "dairy": false,
-    "tags": ["ללא סוכר"],
+    "tags": [
+      "ללא סוכר"
+    ],
     "longDesc": "הציפוי בטעם שוקולד פאדג' מבוסס על קקאו מעובד באלקלי, שמן דקלים ושמן קנולה, עם ממתיקים כמו מלטיטול וסוכרלוז במקום סוכר. למרות השוקולד, אין בו שום מרכיב חלבי, מה שהופך אותו לכשר OU פרווה בדיוק כמו גרסת הוניל. מכיל לציטין סויה (2% או פחות).\n\nכדאי לדעת: בגלל תכולת מלטיטול, סורביטול ואיזומלט, האזהרה על גבי האריזה מציינת שצריכה מוגזמת עלולה לגרום לאפקט משלשל.",
     "nameHe": "ציפוי לעוגות שוקולד פאדג' ללא סוכר",
     "_descStatus": "approved",
@@ -9768,7 +9893,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/pillsbury-creamy-supreme-premium-frosting-chocolate-fudge-15-oz-425-g/119876?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 24.38,
     "available": true,
-    "seeAlso": [799]
+    "seeAlso": [
+      799
+    ]
   },
   {
     "id": 801,
@@ -9790,7 +9917,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/yumvs-biotin-gummies-high-potency-raspberry-2-500-mcg-60-gummies/162156?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 51.53,
     "available": true,
-    "seeAlso": [802, 803]
+    "seeAlso": [
+      802,
+      803
+    ]
   },
   {
     "id": 802,
@@ -9812,7 +9942,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-biotin-gummies-raspberry-60-gummies-2-500-mcg-per-gummy/124753?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 51.43,
     "available": true,
-    "seeAlso": [801, 803]
+    "seeAlso": [
+      801,
+      803
+    ]
   },
   {
     "id": 803,
@@ -9834,7 +9967,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-biotin-gummies-raspberry-60-gummies-5-000-mcg-per-gummy/124750?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 55.45,
     "available": true,
-    "seeAlso": [801, 802]
+    "seeAlso": [
+      801,
+      802
+    ]
   },
   {
     "id": 804,
@@ -9854,7 +9990,7 @@
     "_certVerified": true,
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/yuv/yuv61463/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/yumvs-destress-gummies-melatonin-free-mixed-berry-42-gummies/153258?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 42.70,
+    "priceILS": 42.7,
     "available": true
   },
   {
@@ -9863,7 +9999,11 @@
     "url": "https://il.iherb.com/pr/om-mushrooms-master-blend-plant-protein-creamy-vanilla-1-14-lb-518-g/140180",
     "desc": "אבקת חלבון צמחי (אפונה ואורז מלא) בשילוב תערובת 10 פטריות פונקציונליות ו-250% מהערך היומי של B12, טעם וניל, מבית Om Mushrooms. 21 גרם חלבון למנה. כשרות EarthKosher, טבעוני.",
     "cert": "EarthKosher",
-    "cat": ["תוספי תזונה", "מוצרי חלבון", "פטריות פונקציונליות"],
+    "cat": [
+      "תוספי תזונה",
+      "מוצרי חלבון",
+      "פטריות פונקציונליות"
+    ],
     "conf": "גבוהה",
     "brand": "Om Mushrooms",
     "dairy": false,
@@ -9884,7 +10024,10 @@
     "url": "https://il.iherb.com/pr/real-mushrooms-cordyceps-m-mushroom-extract-powder-2-12-oz-60-g/113973",
     "desc": "אבקת תמצית פטריית קורדיספס אורגנית, 1,000 מ\"ג למנה, מבית Real Mushrooms. אבקה נוחה לערבוב בקפה, תה או שייק, נחקרת בהקשר של תמיכה באנרגיה וסיבולת. כשרות Kosher Check.",
     "cert": "Kosher Check",
-    "cat": ["תוספי תזונה", "פטריות פונקציונליות"],
+    "cat": [
+      "תוספי תזונה",
+      "פטריות פונקציונליות"
+    ],
     "conf": "גבוהה",
     "brand": "Real Mushrooms",
     "dairy": false,
@@ -9898,7 +10041,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/real-mushrooms-cordyceps-m-mushroom-extract-powder-2-12-oz-60-g/113973?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 112.02,
     "available": true,
-    "seeAlso": [557]
+    "seeAlso": [
+      557
+    ]
   },
   {
     "id": 807,
@@ -9906,7 +10051,10 @@
     "url": "https://il.iherb.com/pr/made-in-nature-organic-dried-banana-4-oz-113-g/48080",
     "desc": "בננות מיובשות אורגניות של Made in Nature, הבשילו על העץ לפני הייבוש, ללא גופרית וללא תוספת סוכר. כשרות OU.",
     "cert": "OU",
-    "cat": ["חטיפים", "פירות יבשים"],
+    "cat": [
+      "חטיפים",
+      "פירות יבשים"
+    ],
     "conf": "גבוהה",
     "brand": "Made in Nature",
     "dairy": false,
@@ -9941,7 +10089,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/once-upon-a-farm-organic-coconut-melts-toddler-mango-ba-nilla-1-oz-28-g/148243?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 24.63,
     "available": true,
-    "seeAlso": [809, 810]
+    "seeAlso": [
+      809,
+      810
+    ]
   },
   {
     "id": 809,
@@ -9963,7 +10114,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/once-upon-a-farm-organic-coconut-melts-toddler-strawberry-banana-1-oz-28-g/148244?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 24.23,
     "available": true,
-    "seeAlso": [808, 810]
+    "seeAlso": [
+      808,
+      810
+    ]
   },
   {
     "id": 810,
@@ -9985,7 +10139,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/once-upon-a-farm-organic-coconut-melts-toddler-mixed-berry-1-oz-28-g/148245?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 24.69,
     "available": true,
-    "seeAlso": [808, 809]
+    "seeAlso": [
+      808,
+      809
+    ]
   },
   {
     "id": 811,
@@ -9993,7 +10150,10 @@
     "url": "https://il.iherb.com/pr/jennies-macaroons-very-vanilla-coconut-bites-with-marshmallows-tender-coconut-5-25-oz-149-g/156111",
     "desc": "ביסי קוקוס בטעם וניל עם פיסות מרשמלו וקוקוס רך, מבית Jennies Macaroons. טבעוני, ללא גלוטן, ללא חלב, עטוף בנפרד ליחידה. כשרות OU, פרווה.",
     "cert": "OU",
-    "cat": ["חטיפים", "ביסקוויטים"],
+    "cat": [
+      "חטיפים",
+      "ביסקוויטים"
+    ],
     "conf": "גבוהה",
     "brand": "Jennies Macaroons",
     "dairy": false,
@@ -10007,7 +10167,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/jennies-macaroons-very-vanilla-coconut-bites-with-marshmallows-tender-coconut-5-25-oz-149-g/156111?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 25.82,
     "available": true,
-    "seeAlso": [295]
+    "seeAlso": [
+      295
+    ]
   },
   {
     "id": 812,
@@ -10015,7 +10177,10 @@
     "url": "https://il.iherb.com/pr/emmy-s-organic-cookies-soft-chewy-coconut-cookies-chocolate-chip-4-oz-113-g/156012",
     "desc": "עוגיות קוקוס רכות עם שבבי שוקולד, מבית Emmy's, על בסיס קמח שקדים (ללא קמח חיטה). טבעוני, ללא גלוטן, אורגני. כשרות EarthKosher.",
     "cert": "EarthKosher",
-    "cat": ["חטיפים", "ביסקוויטים"],
+    "cat": [
+      "חטיפים",
+      "ביסקוויטים"
+    ],
     "conf": "גבוהה",
     "brand": "Emmy's Organic Cookies",
     "dairy": false,
@@ -10029,7 +10194,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/emmy-s-organic-cookies-soft-chewy-coconut-cookies-chocolate-chip-4-oz-113-g/156012?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 22.22,
     "available": true,
-    "seeAlso": [813]
+    "seeAlso": [
+      813
+    ]
   },
   {
     "id": 813,
@@ -10037,7 +10204,10 @@
     "url": "https://il.iherb.com/pr/emmy-s-organic-cookies-soft-chewy-coconut-cookies-dark-cacao-4-oz-113-g/156009",
     "desc": "עוגיות קוקוס רכות בטעם קקאו כהה, מבית Emmy's, על בסיס קמח שקדים (ללא קמח חיטה). טבעוני, ללא גלוטן, אורגני. כשרות EarthKosher.",
     "cert": "EarthKosher",
-    "cat": ["חטיפים", "ביסקוויטים"],
+    "cat": [
+      "חטיפים",
+      "ביסקוויטים"
+    ],
     "conf": "גבוהה",
     "brand": "Emmy's Organic Cookies",
     "dairy": false,
@@ -10049,8 +10219,346 @@
     "_certVerified": true,
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mys/mys00632/v/2.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/emmy-s-organic-cookies-soft-chewy-coconut-cookies-dark-cacao-4-oz-113-g/156009?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 24.60,
+    "priceILS": 24.6,
     "available": true,
-    "seeAlso": [812]
+    "seeAlso": [
+      812
+    ]
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 814,
+    "name": "JonnyPops, Organic Freezer Pops, Cherry, Grape, Fruit Punch, 24 Pops, 1.4 fl oz (41 ml) Each",
+    "url": "https://il.iherb.com/pr/jonnypops-organic-freezer-pops-cherry-grape-fruit-punch-24-pops-1-4-fl-oz-41-ml-each/155660",
+    "desc": "ארטיקים אורגניים קפואים בטעמי דובדבן, ענבים ופאנץ' פירות, מבית JonnyPops. 24 יחידות קטנות (41 מ\"ל כל אחת) במארז אחד, מושלמים כקינוח קל לילדים בחום הקיץ. כשרות KSA.",
+    "cert": "KSA",
+    "cat": "חטיפים",
+    "brand": "JonnyPops",
+    "dairy": false,
+    "longDesc": "מארז משפחתי של 24 ארטיקים אורגניים קטנים מבית JonnyPops, בשלושה טעמי פירות: דובדבן, ענבים ופאנץ' פירות. עשויים ממיץ פירות אמיתי ומים, ללא צבעי מאכל מלאכותיים וללא סוכר מוסף מעבר למתיקות הטבעית של הפרי. הגודל הקטן (41 מ\"ל ליחידה) מתאים לילדים כקינוח קל ולא מכביד.\n\nכדאי לדעת: זו גרסת ה-\"Organic\" של JonnyPops, בהבדל מגרסת ה-20 ארטיקים הלא-אורגנית שכבר נמצאת אצלנו בקטלוג. (כשרות KSA).",
+    "nameHe": "ארטיקים אורגניים, דובדבן/ענבים/פאנץ' פירות",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/jyp/jyp05111/v/28.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/jonnypops-organic-freezer-pops-cherry-grape-fruit-punch-24-pops-1-4-fl-oz-41-ml-each/155660?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 82,
+    "available": false
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 815,
+    "name": "Tru Fru, Freeze-Dried Raspberries, Dark + White Chocolate, 3.4 oz (96 g)",
+    "url": "https://il.iherb.com/pr/tru-fru-freeze-dried-raspberries-dark-white-chocolate-3-4-oz-96-g/154699",
+    "desc": "פטל טרי מיובש בהקפאה (freeze-dried), טבול בשילוב של שוקולד מריר ושוקולד לבן של Tru Fru. מרקם פריך בחוץ ופירותי בפנים. מכיל חלב וסויה. כשרות OU-D, חלבי.",
+    "cert": "OU-D",
+    "cat": [
+      "ממתקים",
+      "שוקולד"
+    ],
+    "brand": "Tru Fru",
+    "dairy": true,
+    "longDesc": "חטיף פטל של Tru Fru: פרי טרי שעבר הקפאה-ייבוש (freeze-dried) ונשמר פריך ושלם, טבול בשילוב של שוקולד מריר ושוקולד לבן. התוצאה היא שילוב של מרקם פריך-פירותי עם ציפוי שוקולד כפול, עם חמיצות הפטל המאזנת את המתיקות.\n\nכדאי לדעת: מכיל חלב וסויה, ועלול להכיל עקבות בוטנים ואגוזי עץ. ללא גלוטן. (כשרות OU-D, חלבי).",
+    "nameHe": "פטל מיובש בשוקולד מריר ולבן Tru Fru",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tfr/tfr35826/v/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/tru-fru-freeze-dried-raspberries-dark-white-chocolate-3-4-oz-96-g/154699?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 30.35,
+    "available": false
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 816,
+    "name": "Dr. John's Healthy Sweets, Gummy Squares, Sugar Free, Green Apple, Blue Raspberry, & Strawberry, 1.8 oz (50 g)",
+    "url": "https://il.iherb.com/pr/dr-john-s-healthy-sweets-gummy-squares-sugar-free-green-apple-blue-raspberry-strawberry-1-8-oz-50-g/146199",
+    "desc": "סוכריות גומי ללא סוכר בטעמי תפוח ירוק, פטל כחול ותות, מבית Dr. John's Healthy Sweets. ממותקות בקסיליטול וסטיביה, דיאטטיות, טבעוניות, ללא גלוטן. כשרות CRC, פרווה (#695).",
+    "cert": "CRC",
+    "cat": "ממתקים",
+    "brand": "Dr. John's Healthy Sweets",
+    "dairy": false,
+    "longDesc": "סוכריות גומי מרובעות ללא סוכר בשלושה טעמי פירות: תפוח ירוק, פטל כחול ותות. הממתיקים (קסיליטול וסטיביה) טבעיים, דלי קלוריות ולא גורמים לעששת. טבעוני, ללא גלוטן, ו\"ידידותי לסוכרתיים\" (Diabetic Friendly) לפי היצרן.\n\nכדאי לדעת: מכיל שמן קוקוס. כמות גדולה של סוכריות גומי עם קסיליטול עלולה לגרום לאי-נוחות עיכולית. (כשרות CRC, פרווה, #695).",
+    "nameHe": "סוכריות גומי ללא סוכר, תפוח ירוק/פטל כחול/תות",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/djh/djh01056/u/3.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/dr-john-s-healthy-sweets-gummy-squares-sugar-free-green-apple-blue-raspberry-strawberry-1-8-oz-50-g/146199?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 14.72,
+    "available": false
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 817,
+    "name": "Dr. John's Healthy Sweets, Gummy Squares, Sugar Free, Lemon, Mango & Orange, 1.8 oz (50 g)",
+    "url": "https://il.iherb.com/pr/dr-john-s-healthy-sweets-gummy-squares-sugar-free-lemon-mango-orange-1-8-oz-50-g/146200",
+    "desc": "סוכריות גומי ללא סוכר בטעמי לימון, מנגו ותפוז, מבית Dr. John's Healthy Sweets. ממותקות בקסיליטול וסטיביה, דיאטטיות, טבעוניות, ללא גלוטן. כשרות CRC, פרווה (#695).",
+    "cert": "CRC",
+    "cat": "ממתקים",
+    "brand": "Dr. John's Healthy Sweets",
+    "dairy": false,
+    "longDesc": "סוכריות גומי מרובעות ללא סוכר בשלושה טעמי פירות הדר: לימון, מנגו ותפוז. הממתיקים (קסיליטול וסטיביה) טבעיים, דלי קלוריות ולא גורמים לעששת. טבעוני, ללא גלוטן, ו\"ידידותי לסוכרתיים\" (Diabetic Friendly) לפי היצרן.\n\nכדאי לדעת: מכיל שמן קוקוס. כמות גדולה של סוכריות גומי עם קסיליטול עלולה לגרום לאי-נוחות עיכולית. (כשרות CRC, פרווה, #695).",
+    "nameHe": "סוכריות גומי ללא סוכר, לימון/מנגו/תפוז",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/djh/djh01057/u/3.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/dr-john-s-healthy-sweets-gummy-squares-sugar-free-lemon-mango-orange-1-8-oz-50-g/146200?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 15.07,
+    "available": false,
+    "seeAlso": [
+      816
+    ]
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 818,
+    "name": "JUNP Hydration, Electrolyte Powder Mix, 20 Stick Packs, 0.13 oz (3.6 g) Each",
+    "url": "https://il.iherb.com/pr/junp-hydration-electrolyte-powder-mix-grape-20-stick-packs-0-13-oz-3-6-g-each/154148",
+    "desc": "תערובת אבקת אלקטרוליטים בשקיות סטיק נוחות לנסיעה, מבית JUNP Hydration. ללא סוכר, ללא קלוריות, מועשרת בוויטמין C, B6, B12 ומינרלים. בתמונה: טעם ענבים, אך הקו כולל עוד טעמים רבים (לימונדה, אפרסק, תות, אננס-קוקוס ועוד). כשרות OU.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "brand": "JUNP Hydration",
+    "dairy": false,
+    "longDesc": "אבקת אלקטרוליטים בשקיקי סטיק חד-פעמיים (20 יחידות באריזה), כל אחד מתמוסס ב-16 אונקיות (כ-470 מ\"ל) מים. התערובת כוללת ויטמין C, ניאצין, B6 ו-B12, חומצה פנטותנית, סידן, מגנזיום, אבץ, מנגן ומלחי אלקטרוליטים (כלוריד, נתרן, אשלגן), ללא סוכר, ללא קלוריות וללא קרבוהידרטים. טבעוני, ללא גלוטן וללא סויה.\n\nכדאי לדעת: קיים במגוון רחב של טעמים (ענבים, לימון, אפרסק, תות ועוד) ובאריזת מארז טעמים (Variety Pack); כל הטעמים שנבדקו נושאים כשרות OU. פורמט הסטיק נוח לנסיעות ולתיק הספורט, בניגוד לקופסה הגדולה שמתאימה יותר לשימוש ביתי קבוע. (כשרות OU).",
+    "nameHe": "אבקת אלקטרוליטים, שקיקי סטיק",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/jnp/jnp06263/v/3.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/junp-hydration-electrolyte-powder-mix-grape-20-stick-packs-0-13-oz-3-6-g-each/154148?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 88.27,
+    "available": true
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 819,
+    "name": "JUNP Hydration, Electrolyte Powder Mix, Large Tub, 13-14.9 oz (369-423 g)",
+    "url": "https://il.iherb.com/pr/junp-hydration-electrolyte-powder-mix-grape-14-9-oz-423-g/130748",
+    "desc": "תערובת אבקת אלקטרוליטים בקופסה גדולה (כ-90 מנות), מבית JUNP Hydration. ללא סוכר, ללא קלוריות, מועשרת בוויטמין C, B6, B12 ומינרלים. בתמונה: טעם ענבים, אך הקו כולל עוד טעמים רבים. כשרות OU.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "brand": "JUNP Hydration",
+    "dairy": false,
+    "longDesc": "אבקת אלקטרוליטים בקופסה/צנצנת גדולה (כ-90 מנות באריזה, מנה = כף אחת ל-16 אונקיות מים). התערובת כוללת ויטמין C, ניאצין, B6 ו-B12, חומצה פנטותנית, סידן, מגנזיום, אבץ, מנגן ומלחי אלקטרוליטים (כלוריד, נתרן, אשלגן), ללא סוכר, ללא קלוריות וללא קרבוהידרטים. טבעוני, ללא גלוטן וללא סויה.\n\nכדאי לדעת: הפורמט הזה משתלם יותר לשימוש יומיומי בבית (יחס מחיר-למנה טוב יותר מהסטיקים), בעוד שהסטיקים נוחים יותר לנסיעה ולתיק הספורט. קיים במגוון רחב של טעמים, כולם נבדקו ונושאים כשרות OU. (כשרות OU).",
+    "nameHe": "אבקת אלקטרוליטים, קופסה גדולה",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/jnp/jnp06231/v/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/junp-hydration-electrolyte-powder-mix-grape-14-9-oz-423-g/130748?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 134.19,
+    "available": true,
+    "seeAlso": [
+      818
+    ]
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 820,
+    "name": "Happy Family Organics, Happy Baby, Organic Greek Yogis, Crawling Baby, Strawberry Banana, 1 oz (28 g)",
+    "url": "https://il.iherb.com/pr/happy-family-organics-happy-baby-organic-greek-yogis-crawling-baby-strawberry-banana-1-oz-28-g/64107",
+    "desc": "חטיף יוגורט יווני מיובש בהקפאה (freeze-dried) בטעם תות-בננה, לתינוקות זחלנים (Crawling Baby), מבית Happy Baby. אורגני, נמס בפה, ללא ג'לטין או טעמים מלאכותיים. כשרות OU-D, חלבי.",
+    "cert": "OU-D",
+    "cat": "חטיפים",
+    "brand": "Happy Family Organics",
+    "dairy": true,
+    "longDesc": "חטיף יוגורט יווני אורגני שעבר ייבוש-בהקפאה, בטעם תות-בננה, מיועד לתינוקות בשלב הזחילה שיודעים להרים חפץ בין אגודל ואצבע ולהביא לפה (מתפתחות אצלם מיומנויות מוטוריקה עדינה). נמס מיידית בפה ללא צורך בלעיסה חזקה. עשוי מיוגורט יווני אורגני אמיתי, עם חלבון לתמיכה בהתפתחות.\n\nכדאי לדעת: מכיל חלב. היצרן ממליץ להאכיל רק תינוק יושב ומפוקח, הרגיל ללעיסת מזון מוצק. (כשרות OU-D, חלבי).",
+    "nameHe": "חטיף יוגורט יווני מיובש לתינוקות, תות-בננה",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hap/hap01178/u/21.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/happy-family-organics-happy-baby-organic-greek-yogis-crawling-baby-strawberry-banana-1-oz-28-g/64107?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 28.03,
+    "available": true
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "id": 821,
+    "name": "Happy Family Organics, Happy Baby, Organic Yogis, Freeze Dried Yogurt & Fruit Snacks, Crawling Baby, Variety Pack, 8 Pouches, 0.25 oz (7 g) Each",
+    "url": "https://il.iherb.com/pr/happy-family-organics-happy-baby-organic-yogis-freeze-dried-yogurt-fruit-snacks-crawling-baby-variety-pack-8-pouches-0-25-oz-7-g-each/159393",
+    "desc": "חטיפי יוגורט ופרי מיובשים בהקפאה, במארז 8 שקיקים חד-פעמיים (0.25 אונקיה כל אחד), לתינוקות זחלנים (Crawling Baby), מבית Happy Baby. אורגני, נמס בפה. כשרות OU-D, חלבי.",
+    "cert": "OU-D",
+    "cat": "חטיפים",
+    "brand": "Happy Family Organics",
+    "dairy": true,
+    "longDesc": "מארז של 8 שקיקים חד-פעמיים של חטיפי יוגורט ופרי אורגניים, מיובשים בהקפאה, בטעמי פרי מעורב ובננה-מנגו. הגודל האישי של כל שקיק (7 גרם) נוח לתיק החיתולים ולנשנוש מחוץ לבית, ללא צורך לפתוח אריזה גדולה. מיועד לתינוקות בשלב הזחילה, שיודעים להרים חתיכת מזון קטנה בין אגודל לאצבע ולהביא לפה.\n\nכדאי לדעת: מכיל חלב. היצרן ממליץ להאכיל רק תינוק יושב ומפוקח, הרגיל ללעיסת מזון מוצק. (כשרות OU-D, חלבי).",
+    "nameHe": "חטיפי יוגורט ופרי מיובשים לתינוקות, מארז שקיקים",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hap/hap01849/v/20.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/happy-family-organics-happy-baby-organic-yogis-freeze-dried-yogurt-fruit-snacks-crawling-baby-variety-pack-8-pouches-0-25-oz-7-g-each/159393?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 72.64,
+    "available": false,
+    "seeAlso": [
+      820
+    ]
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "cert": "OU-D",
+    "cat": [
+      "ממתקים",
+      "שוקולד"
+    ],
+    "brand": "Tru Fru",
+    "dairy": true,
+    "id": 822,
+    "name": "Tru Fru, Freeze-Dried Strawberries, Dark + White Chocolate, 3.4 oz (96 g)",
+    "url": "https://il.iherb.com/pr/tru-fru-freeze-dried-strawberries-dark-white-chocolate-3-4-oz-96-g/154698",
+    "desc": "תות שדה טרי מיובש בהקפאה (freeze-dried), טבול בשילוב של שוקולד מריר ושוקולד לבן של Tru Fru. מרקם פריך בחוץ ופירותי בפנים. מכיל חלב וסויה. כשרות OU-D, חלבי.",
+    "longDesc": "חטיף תות שדה של Tru Fru: פרי טרי שעבר הקפאה-ייבוש (freeze-dried) ונשמר פריך ושלם, טבול בשילוב של שוקולד מריר ושוקולד לבן. גרסה מעודכנת עם יותר פרי מהמתכון הקודם, לפי היצרן.\n\nכדאי לדעת: מכיל חלב וסויה, ועלול להכיל עקבות בוטנים ואגוזי עץ. ללא גלוטן. בשל רגישות לחום, המוצר נמכר רק בחודשי החורף (אמצע אוקטובר עד אמצע יוני). (כשרות OU-D, חלבי).",
+    "nameHe": "תות שדה מיובש בשוקולד מריר ולבן Tru Fru",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tfr/tfr35827/v/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/tru-fru-freeze-dried-strawberries-dark-white-chocolate-3-4-oz-96-g/154698?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 29.75,
+    "available": true
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "cert": "OU-D",
+    "cat": [
+      "ממתקים",
+      "שוקולד"
+    ],
+    "brand": "Tru Fru",
+    "dairy": true,
+    "id": 823,
+    "name": "Tru Fru, Freeze-Dried Fresh Strawberries + Creme, 3.4 oz (96 g)",
+    "url": "https://il.iherb.com/pr/tru-fru-freeze-dried-fresh-strawberries-creme-3-4-oz-96-g/154701",
+    "desc": "תות שדה טרי מיובש בהקפאה (freeze-dried), טבול בציפוי קרם (לא שוקולד) של Tru Fru. מרקם פריך בחוץ ופירותי בפנים. מכיל חלב וסויה. כשרות OU-D, חלבי.",
+    "longDesc": "חטיף תות שדה של Tru Fru, מאותה משפחת מוצרים כמו האוכמניות-בקרם: פרי טרי שעבר הקפאה-ייבוש (freeze-dried) ונשמר פריך ושלם, טבול בציפוי קרם המבוסס על שוקולד לבן (לא שוקולד מריר כמו בגרסה האחרת של Tru Fru תות שדה). התוצאה פריכה-פירותית עם ציפוי מתוק וקרמי.\n\nכדאי לדעת: מכיל חלב וסויה, ועלול להכיל עקבות בוטנים ואגוזי עץ. ללא גלוטן. (כשרות OU-D, חלבי).",
+    "nameHe": "תות שדה מיובש בקרם Tru Fru",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tfr/tfr35824/v/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/tru-fru-freeze-dried-fresh-strawberries-creme-3-4-oz-96-g/154701?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 30.6,
+    "available": false
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "cert": "OU-D",
+    "cat": [
+      "ממתקים",
+      "שוקולד"
+    ],
+    "brand": "Tru Fru",
+    "dairy": true,
+    "id": 824,
+    "name": "Tru Fru, Nature's Raspberries, Hyper-Dried Fresh in Creme, 3.4 oz (96 g)",
+    "url": "https://il.iherb.com/pr/tru-fru-nature-s-raspberries-hyper-dried-fresh-in-creme-3-4-oz-96-g/154706",
+    "desc": "פטל טרי מיובש (Hyper-Dried) בטכנולוגיה חדשה של Tru Fru, טבול בציפוי קרם (לא שוקולד). מרקם פריך בחוץ ופירותי בפנים. מכיל חלב וסויה. כשרות OU-D, חלבי.",
+    "longDesc": "חטיף פטל מסדרת \"Nature's\" החדשה של Tru Fru, המשתמשת בטכנולוגיית ייבוש \"Hyper-Dried\" (גרסה מתקדמת של freeze-dried) לשימור הפרי הטרי, טבול בציפוי קרם (לא שוקולד). התוצאה פריכה-פירותית עם ציפוי מתוק וקרמי, בדומה למוצרי ה\"+ Creme\" האחרים של המותג.\n\nכדאי לדעת: מכיל חלב וסויה, ועלול להכיל עקבות בוטנים ואגוזי עץ. ללא גלוטן. (כשרות OU-D, חלבי).",
+    "nameHe": "פטל מיובש בקרם Tru Fru (סדרת Nature's)",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tfr/tfr35816/v/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/tru-fru-nature-s-raspberries-hyper-dried-fresh-in-creme-3-4-oz-96-g/154706?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 30.05,
+    "available": false
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "id": 825,
+    "name": "Frontier Co-op, Organic Cacao Nibs, 16 oz (453 g)",
+    "url": "https://il.iherb.com/pr/frontier-co-op-organic-cacao-nibs-16-oz-453-g/146053",
+    "desc": "גרגירי קקאו (cacao nibs) אורגניים, חתיכות גרעיני קקאו כתושות למחצה, מבית Frontier Co-op. מרקם פריך וטעם מריר-אגוזי-שוקולדי עז, ללא תוספות. כשרות KSA.",
+    "cert": "KSA",
+    "cat": "סופר פוד",
+    "brand": "Frontier Co-op",
+    "longDesc": "גרגירי קקאו הם פולי הקקאו הטבעיים לאחר קלייה וכתישה גסה, עוד לפני שהם הופכים לשוקולד. טעמם עז, מריר ואגוזי, עם מרקם פריך, ומכילים נוגדי חמצון באופן טבעי ללא סוכר נוסף.\n\nכדאי לדעת: אפשר לפזר על יוגורט, גרנולה או שייקים, או להוסיף לאפייה כתחליף פריך לשוקולד צ'יפס. (כשרות KSA).",
+    "nameHe": "גרגירי קקאו אורגניים",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro04457/v/4.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-organic-cacao-nibs-16-oz-453-g/146053?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 106.18
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "id": 826,
+    "name": "Zint, Raw Organic Cacao Nibs, 16 oz (454 g)",
+    "url": "https://il.iherb.com/pr/zint-raw-organic-cacao-nibs-16-oz-454-g/99008",
+    "desc": "גרגירי קקאו (cacao nibs) אורגניים גולמיים (raw), חתיכות גרעיני קקאו כתושות למחצה, מבית Zint. מרקם פריך וטעם מריר-אגוזי-שוקולדי עז, Fair Trade. כשרות OU.",
+    "cert": "OU",
+    "cat": "סופר פוד",
+    "brand": "Zint",
+    "longDesc": "גרגירי קקאו גולמיים (raw) של Zint, ממקור Fair Trade, שעברו תסיסה וייבוש בשמש בלבד (ללא קלייה בחום גבוה כמו מוצרים אחרים), כדי לשמר את מירב הנוגדי חמצון והרזברטרול הטבעיים בפול הקקאו.\n\nכדאי לדעת: טעם עז ומריר יותר ממוצרי קקאו קלויים; מתאים לשייקים, גרנולה, אפייה או נשנוש ישיר. (כשרות OU).",
+    "nameHe": "גרגירי קקאו אורגניים גולמיים",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/znt/znt02052/v/10.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zint-raw-organic-cacao-nibs-16-oz-454-g/99008?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 144.89
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "id": 827,
+    "name": "Frontier Co-op, Whole Juniper Berries, 16 oz (453 g)",
+    "url": "https://il.iherb.com/pr/frontier-co-op-whole-juniper-berries-16-oz-453-g/30835",
+    "desc": "גרגירי ערער (juniper berries) שלמים ומיובשים, מבית Frontier Co-op, ממקור בולגריה. טעם שרפי-מתובל עם נגיעת הדר, הידוע בעיקר כתבלין המרכזי בג'ין. כשרות KSA.",
+    "cert": "KSA",
+    "cat": "תבלינים",
+    "brand": "Frontier Co-op",
+    "longDesc": "גרגירי ערער שלמים הם החרוטים הבשלים והמיובשים של שיח הערער, עם טעם שרפי-מתובל ונגיעת הדר. הם ידועים בעיקר כתבלין המרכזי בטעם של ג'ין וליקרים נוספים, אך משמשים גם בבישול: בתבשילי בשר (ברווז, חזיר, בקר), במרינדות ובתבשילי קדרה.\n\nכדאי לדעת: לפי היצרן אפשר גם להכין מהם חליטה (1/2 כפית לכוס מים רותחים, 15-30 דקות). לא מיועד לשימוש ממושך (מעל 4-6 שבועות ברציפות) ולא בהריון. (כשרות KSA).",
+    "nameHe": "גרגירי ערער שלמים",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro00587/v/12.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-whole-juniper-berries-16-oz-453-g/30835?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 84.63
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "id": 828,
+    "name": "Starwest Botanicals, Organic Angelica Root C/S, 1 lb (453.6 g)",
+    "url": "https://il.iherb.com/pr/starwest-botanicals-organic-angelica-root-c-s-1-lb-453-6-g/123683",
+    "desc": "שורש אנג'ליקה אורגני, חתוך ומנופה (C/S) לחליטה, מבית Starwest Botanicals. טעם עשבוני-מתקתק, בשימוש מסורתי כתה צמחים לתמיכה בעיכול. כשרות KSA.",
+    "cert": "KSA",
+    "cat": "תה ושתייה חמה",
+    "brand": "Starwest Botanicals",
+    "longDesc": "שורש אנג'ליקה (Angelica archangelica) הוא צמח אירופי ששורשו מיובש וחתוך לצורך הכנת חליטת תה צמחים, עם טעם עשבוני, מעט מתוק ואדמתי. בשימוש מסורתי נהוג להיעזר בו לתמיכה בעיכול (גזים, נפיחות). השורש הוא גם אחד הרכיבים הקלאסיים בתמציות ליקרים אירופיים כמו ג'ין וחרטריז.\n\nכדאי לדעת: אופן ההכנה המומלץ הוא 1-2 כפיות ל-8-12 אונקיות מים רותחים, להשרות 5-10 דקות. אסור בהריון. (כשרות KSA).",
+    "nameHe": "שורש אנג'ליקה אורגני לחליטה",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/str/str07299/v/11.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/starwest-botanicals-organic-angelica-root-c-s-1-lb-453-6-g/123683?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 184.45
   }
 ]
