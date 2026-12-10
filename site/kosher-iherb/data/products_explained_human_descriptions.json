@@ -10459,7 +10459,7 @@
     "_descStatus": "approved",
     "certVerified": true,
     "_certVerified": true,
-    "cert": "OU-D",
+    "cert": "CRC-D",
     "cat": [
       "ממתקים",
       "שוקולד"
@@ -10469,8 +10469,8 @@
     "id": 824,
     "name": "Tru Fru, Nature's Raspberries, Hyper-Dried Fresh in Creme, 3.4 oz (96 g)",
     "url": "https://il.iherb.com/pr/tru-fru-nature-s-raspberries-hyper-dried-fresh-in-creme-3-4-oz-96-g/154706",
-    "desc": "פטל טרי מיובש (Hyper-Dried) בטכנולוגיה חדשה של Tru Fru, טבול בציפוי קרם (לא שוקולד). מרקם פריך בחוץ ופירותי בפנים. מכיל חלב וסויה. כשרות OU-D, חלבי.",
-    "longDesc": "חטיף פטל מסדרת \"Nature's\" החדשה של Tru Fru, המשתמשת בטכנולוגיית ייבוש \"Hyper-Dried\" (גרסה מתקדמת של freeze-dried) לשימור הפרי הטרי, טבול בציפוי קרם (לא שוקולד). התוצאה פריכה-פירותית עם ציפוי מתוק וקרמי, בדומה למוצרי ה\"+ Creme\" האחרים של המותג.\n\nכדאי לדעת: מכיל חלב וסויה, ועלול להכיל עקבות בוטנים ואגוזי עץ. ללא גלוטן. (כשרות OU-D, חלבי).",
+    "desc": "פטל טרי מיובש (Hyper-Dried) בטכנולוגיה חדשה של Tru Fru, טבול בציפוי קרם (לא שוקולד). מרקם פריך בחוץ ופירותי בפנים. מכיל חלב וסויה. כשרות CRC-D, חלבי (#430).",
+    "longDesc": "חטיף פטל מסדרת \"Nature's\" החדשה של Tru Fru, המשתמשת בטכנולוגיית ייבוש \"Hyper-Dried\" (גרסה מתקדמת של freeze-dried) לשימור הפרי הטרי, טבול בציפוי קרם (לא שוקולד). התוצאה פריכה-פירותית עם ציפוי מתוק וקרמי, בדומה למוצרי ה\"+ Creme\" האחרים של המותג.\n\nכדאי לדעת: מכיל חלב וסויה, ועלול להכיל עקבות בוטנים ואגוזי עץ. ללא גלוטן. (כשרות CRC-D, חלבי (#430)).",
     "nameHe": "פטל מיובש בקרם Tru Fru (סדרת Nature's)",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tfr/tfr35816/v/2.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/tru-fru-nature-s-raspberries-hyper-dried-fresh-in-creme-3-4-oz-96-g/154706?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
@@ -10752,5 +10752,15 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tra/tra00247/v/21.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/traditional-medicinals-organic-stress-ease-tension-relief-lemon-verbena-mint-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/63895?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 26.66
+  },
+  {
+    "id": 531,
+    "suspended": false,
+    "available": false,
+    "priceILS": 29.92,
+    "conf": "גבוהה",
+    "certVerified": true,
+    "_certVerified": true,
+    "_descStatus": "approved"
   }
 ]
