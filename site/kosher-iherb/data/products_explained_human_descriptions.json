@@ -1924,7 +1924,7 @@
     "tags": [],
     "img": "https://s3.images-iherb.com/fro/fro02348/d/7.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-organic-tequila-lime-seasoning-16-oz-453-g/146049?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 49.01,
+    "priceILS": 47.98,
     "available": true
   },
   {
@@ -1971,7 +1971,7 @@
     "tags": [],
     "img": "https://s3.images-iherb.com/fro/fro02745/d/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-organic-stir-fry-seasoning-16-oz-453-g/152788?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 83.44,
+    "priceILS": 81.97,
     "available": true
   },
   {
@@ -6187,7 +6187,7 @@
     "certVerified": true,
     "img": "https://s3.images-iherb.com/ogt/ogt00114/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/organic-traditions-superfoods-mind-fuel-herbal-mushroom-beverage-caffeine-free-5-oz-140-g/151001?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 47.05,
+    "priceILS": 46.06,
     "available": true,
     "longDesc": "Mind Fuel הוא משקה אינסטנט בסגנון קפה המבוסס על עולש קלוי, חלב קוקוס ותמציות פטריות כגון רעמת האריה, לצד מאקה ופרה-ביוטיקה. למרות האופי הקלוי, זו אינה בהכרח כוס קפה רגילה: גרסאות מסוימות הן נטולות קפאין, והטעם עשוי להיות מתוק וקרמי יותר מקפה שחור (כשרות OU).\n\nלעומת קפה, הוא מתאים למי שמחפש טעם קלוי עם פחות או ללא קפאין, אך אינו מחליף את טעם פולי הקפה או את השפעת הקפאין. לעומת אבקת פטריות טהורה, זהו משקה מוכן עם חלב קוקוס וממתיקים או טעמים נוספים; לא כדאי לייחס לו השפעות קוגניטיביות מובטחות.\n\nרעיונות לשימוש:\n• לערבב את הכמות המצוינת על האריזה במים חמים או בחלב צמחי\n• להתחיל בחצי מנה אם אינך רגיל/ה לאינולין או לפרה-ביוטיקה, שעשויים לגרום גזים אצל חלק מהאנשים\n• לשלב עם קרח וחלב צמחי למשקה קר בסגנון לאטה\n• לבדוק על התווית אם מדובר בגרסה נטולת קפאין או בגרסה עם קפה אינסטנט"
   },
@@ -7611,7 +7611,7 @@
     ],
     "img": "https://s3.images-iherb.com/cgn/cgn02177/d/74.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/california-gold-nutrition-foods-organic-pumpkin-spice-5-oz-142-g/112144?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.15,
+    "priceILS": 19.95,
     "available": true
   },
   {
@@ -9617,7 +9617,7 @@
     "_certVerified": true,
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73138/k/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-ashwagandha-gummies-with-lemon-balm-ginseng-strawberry-60-gummies/155372?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.34,
+    "priceILS": 40.48,
     "available": true,
     "seeAlso": [
       746
@@ -9673,7 +9673,7 @@
     "_certVerified": true,
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73136/k/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-apple-cider-vinegar-with-the-mother-gummies-apple-60-gummies/149274?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 62.24,
+    "priceILS": 40.15,
     "available": true,
     "seeAlso": [
       553
@@ -10496,7 +10496,7 @@
     "nameHe": "גרגירי קקאו אורגניים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro04457/v/4.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-organic-cacao-nibs-16-oz-453-g/146053?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 106.18
+    "priceILS": 103.94
   },
   {
     "conf": "גבוהה",
@@ -10766,7 +10766,7 @@
   },
   {
     "id": 524,
-    "priceILS": 10.84
+    "priceILS": 9.25
   },
   {
     "id": 601,
@@ -10778,7 +10778,7 @@
   },
   {
     "id": 721,
-    "priceILS": 18.84
+    "priceILS": 18.45
   },
   {
     "id": 768,
@@ -11018,5 +11018,13 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lat/lat69512/s/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/la-tourangelle-infused-white-truffle-oil-8-45-fl-oz-250-ml/96586?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 95.69
+  },
+  {
+    "id": 648,
+    "priceILS": 9.24
+  },
+  {
+    "id": 722,
+    "priceILS": 19.11
   }
 ]

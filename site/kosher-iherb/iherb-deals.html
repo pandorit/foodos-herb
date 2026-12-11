@@ -98,11 +98,11 @@
     .breadcrumb-sep { opacity: .4; }
 
     /* ── HERO ── */
-    .cat-hero { background: linear-gradient(135deg, #8a3c1a 0%, #4a1f0e 100%); border-bottom: 1px solid var(--border); padding: 3.5rem 0; position: relative; overflow: hidden; }
+    .cat-hero { background: linear-gradient(135deg, var(--teal) 0%, var(--teal-xdark) 100%); border-bottom: 1px solid var(--border); padding: 3.5rem 0; position: relative; overflow: hidden; }
     .cat-hero::before {
       content: '';
       position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 15% 50%, rgba(232,93,4,.25) 0%, transparent 65%);
+      background: radial-gradient(ellipse at 15% 50%, rgba(150,134,190,.25) 0%, transparent 65%);
     }
     .cat-hero-inner { position: relative; z-index: 1; max-width: 1160px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2rem; }
     .cat-hero-text { min-width: 0; }
@@ -117,7 +117,7 @@
     .cat-stat-label { font-size: 0.72rem; color: rgba(255,255,255,.7); margin-top: 3px; }
     .cat-hero .breadcrumb { color: rgba(255,255,255,.7); }
     .cat-hero .breadcrumb a { color: #fff; }
-    .cat-hero-emoji { font-size: 8rem; opacity: .18; filter: drop-shadow(0 8px 24px rgba(0,0,0,.3)); }
+    .cat-hero-emoji { font-size: 8rem; opacity: .18; filter: drop-shadow(0 8px 24px rgba(71,58,94,.3)); }
 
     /* ── SHARE ROW ── */
     .share-row { display: flex; align-items: center; gap: 0.6rem; margin-top: 1.4rem; flex-wrap: wrap; }
@@ -154,6 +154,9 @@
     .card-emoji { font-size: 4rem; filter: drop-shadow(0 4px 8px rgba(0,0,0,.08)); }
     .card-product-img { width: 100%; height: 100%; min-width: 0; max-width: 100%; object-fit: contain; padding: 12px; box-sizing: border-box; }
     .card-price { font-size: 0.82rem; font-weight: 700; color: var(--teal-dark); }
+    .card-price-final { font-size: 0.92rem; font-weight: 800; color: var(--orange); }
+    .card-price-original { font-size: 0.72rem; color: var(--text-soft); text-decoration: line-through; }
+    .card-discount-badge { font-size: 0.62rem; font-weight: 700; color: #fff; background: var(--orange); border-radius: var(--radius-pill); padding: 2px 7px; white-space: nowrap; }
     .card-size-tag { font-size: 0.72rem; font-weight: 600; color: var(--text-soft); background: var(--bg-soft,#F8F9F8); border: 1px solid var(--border,#E5E7E5); border-radius: 20px; padding: 2px 8px; white-space: nowrap; max-width: 90px; overflow: hidden; text-overflow: ellipsis; }
     .card-unavailable .card-img-wrap { filter: grayscale(60%); opacity: .75; }
     .badge-unavailable { position: absolute; bottom: 8px; right: 8px; background: #6B7280; color: white; font-size: 0.6rem; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill); }
@@ -553,12 +556,35 @@
   const DEAL_DEPARTMENTS = [
     { key: 'pasta',  title: '🍝 פסטה ואטריות דלות פחמימה', ids: [838,843] },
     { key: 'spices', title: '🧂 תבלינים ושמנים', ids: [503,524,185,187,846,847] },
-    { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,305,713,306,307,844,845,485,486,487] },
-    { key: 'hotdrinks', title: '☕ תה ומשקאות חמים', ids: [259,260,267,268,599,600,601,602] },
+    { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,844,845] },
     { key: 'breakfast', title: '🥛 מוצרי בוקר', ids: [721,722] },
-    { key: 'health', title: '💚 בריאות ותוספי תזונה', ids: [227,448,701,648,558,791,793,818,819,532,839,840,841,842] },
+    { key: 'health', title: '💚 בריאות ותוספי תזונה', ids: [448,648,791,793,839,840,841,842] },
   ];
   const DEAL_IDS = DEAL_DEPARTMENTS.flatMap(d => d.ids);
+  // מחיר לפני/אחרי ואחוז הנחה אמיתי, מאומת ישירות מול כל מוצר על iHerb (לא לקוח מצילומי מסך של וריאציה אחרת)
+  const WAS_NOW = {
+    838: { was: 20.61,  now: 12.37,  pct: 40 },
+    839: { was: 174.97, now: 95.11,  pct: 46 },
+    840: { was: 140.80, now: 77.64,  pct: 45 },
+    841: { was: 140.14, now: 77.72,  pct: 45 },
+    842: { was: 108.01, now: 62.16,  pct: 42 },
+    843: { was: 21.91,  now: 18.59,  pct: 15 },
+    844: { was: 80.71,  now: 65.54,  pct: 19 },
+    845: { was: 51.59,  now: 46.24,  pct: 10 },
+    846: { was: 19.24,  now: 11.54,  pct: 40 },
+    847: { was: 95.54,  now: 76.43,  pct: 20 },
+    721: { was: 20.90,  now: 18.45,  pct: 12 },
+    722: { was: 21.23,  now: 19.11,  pct: 10 },
+    503: { was: 31.24,  now: 19.95,  pct: 36 },
+    524: { was: 17.68,  now: 9.25,   pct: 48 },
+    185: { was: 56.39,  now: 47.98,  pct: 15 },
+    187: { was: 132.08, now: 81.97,  pct: 38 },
+    825: { was: 138.59, now: 103.94, pct: 25 },
+    448: { was: 57.57,  now: 46.06,  pct: 20 },
+    648: { was: 15.40,  now: 9.24,   pct: 40 },
+    791: { was: 62.43,  now: 40.48,  pct: 35 },
+    793: { was: 60.94,  now: 40.15,  pct: 34 },
+  };
 
   async function init() {
     window._titleReady = true;
@@ -706,9 +732,15 @@
           <a href="brand.html?b=${encodeURIComponent(p.brand||'')}" class="card-brand-link">${p.brand||''}</a>
           <div style="display:flex;align-items:center;gap:5px;flex-shrink:0;">
             ${sizeStr ? `<span class="card-size-tag">${sizeStr}</span>` : ''}
-            ${p.priceILS ? `<span class="card-price">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</span>` : ''}
+            ${WAS_NOW[p.id] ? `<span class="card-discount-badge">${WAS_NOW[p.id].pct}% הנחה</span>` : ''}
           </div>
         </div>
+        ${WAS_NOW[p.id]
+          ? `<div style="display:flex;align-items:baseline;gap:6px;margin-bottom:5px;">
+               <span class="card-price-final">${WAS_NOW[p.id].now.toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</span>
+               <span class="card-price-original">${WAS_NOW[p.id].was.toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</span>
+             </div>`
+          : (p.priceILS ? `<div class="card-price" style="margin-bottom:5px;">${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</div>` : '')}
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
         ${p.nameHe ? `<div class="card-name-he">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
         ${(() => {
