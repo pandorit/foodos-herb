@@ -565,6 +565,12 @@
     { key: 'health', title: '💚 בריאות ותוספי תזונה', ids: [448,648,791,793,839,840,841,842] },
   ];
   const DEAL_IDS = DEAL_DEPARTMENTS.flatMap(d => d.ids);
+  // מוצרים במחלקת האפליקציה מקבלים גם pcode=DEC26APP בלינק, כדי שההטבה תחול אוטומטית ועדיין עם ה-rcode שלנו לזיכוי. לפי התבנית הרשמית של iHerb (coded link generatore foodos.xlsx, גיליון "with promo"): ?pcode=<קוד>&rcode=FOODOS
+  const DEC26APP_IDS = new Set(DEAL_DEPARTMENTS.find(d => d.key === 'app').ids);
+  function dealHref(id, base) {
+    if (!base) return '#';
+    return DEC26APP_IDS.has(id) ? base + '&pcode=DEC26APP' : base;
+  }
   // מחיר לפני/אחרי ואחוז הנחה אמיתי, מאומת ישירות מול כל מוצר על iHerb (לא לקוח מצילומי מסך של וריאציה אחרת)
   const WAS_NOW = {
     838: { was: 20.61,  now: 12.37,  pct: 40 },
@@ -782,11 +788,11 @@
           ${p.sizes && p.sizes.length > 1
             ? p.sizes.map(s => s.available === false
                 ? `<span class="card-btn-disabled card-btn-size">${s.label}</span>`
-                : `<a href="${s.affiliateUrl||s.url}" target="_blank" rel="noopener noreferrer sponsored" class="card-btn card-btn-size">${s.label} ←</a>`
+                : `<a href="${dealHref(p.id, s.affiliateUrl||s.url)}" target="_blank" rel="noopener noreferrer sponsored" class="card-btn card-btn-size">${s.label} ←</a>`
               ).join('')
             : p.available === false
               ? '<span class="card-btn-disabled">לא זמין כרגע</span>'
-              : `<a href="${p.affiliateUrl||p.url||'#'}" target="_blank" rel="noopener noreferrer sponsored" class="card-btn">לחצו לרכישה ב-iHerb ←</a>`}
+              : `<a href="${dealHref(p.id, p.affiliateUrl||p.url)}" target="_blank" rel="noopener noreferrer sponsored" class="card-btn">לחצו לרכישה ב-iHerb ←</a>`}
           <a href="product.html?id=${p.id}" class="card-btn-outline">לדף המוצר המלא ←</a>
         </div>
         <a href="https://wa.me/972506543718?text=${encodeURIComponent('שלום! דיווח על בעיית כשרות:\nמוצר: ' + (p.nameHe||p.name) + '\nקוד: #' + p.id + '\nכשרות נוכחית: ' + (p.cert||'') + (p.url ? '\nלינק: ' + p.url : ''))}" target="_blank" rel="noopener noreferrer" class="card-report-link">🚩 דווח על הסרת כשרות</a>
