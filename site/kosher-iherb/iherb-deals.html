@@ -366,6 +366,7 @@
       <span class="mega-col-title">בישול ותיבול</span>
       <a href="category.html?cat=spices">תבלינים</a>
       <a href="category.html?cat=salt">מלח</a>
+      <a href="category.html?cat=soups">מרקים</a>
       <a href="category.html?cat=oils">שמנים</a>
       <a href="category.html?cat=sauces">רטבים</a>
       <a href="category.html?cat=asian">אסייתי</a>
@@ -557,10 +558,11 @@
   const DEAL_DEPARTMENTS = [
     { key: 'app', title: '📱 מבצע אפליקציה בלבד (קוד DEC26APP)', ids: [50,198,35,39,715,461,356,379,427,386,81,59,719,850,851,852],
       note: '📱 המבצע הזה דורש הזמנה דרך אפליקציית iHerb (לא באתר הרגיל) עם קוד הקופון DEC26APP בעגלה. בתוקף עד 14.12 בשעה 20:00. בכפוף לתנאי iHerb, ייתכנו שינויים.' },
+    { key: 'hotdrinks2', title: '🍵 תה', ids: [855] },
     { key: 'pasta',  title: '🍝 פסטה ואטריות דלות פחמימה', ids: [838,843],
       note: '🛒 מכאן ולמטה: מבצעים שוטפים באתר הרגיל של iHerb (לא דורשים אפליקציה או קוד קופון). אלה מתחלפים לפי מלאי, בלי תאריך סיום קבוע אחד - בדקו את ההנחה בעמוד כל מוצר.' },
-    { key: 'spices', title: '🧂 תבלינים ושמנים', ids: [503,524,185,187,846,847] },
-    { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,844,845] },
+    { key: 'spices', title: '🧂 תבלינים ושמנים', ids: [503,524,185,187,846,847,853,854] },
+    { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,845] },
     { key: 'breakfast', title: '🥛 מוצרי בוקר', ids: [721,722] },
     { key: 'health', title: '💚 בריאות ותוספי תזונה', ids: [448,648,791,793,839,840,841,842] },
   ];
@@ -579,7 +581,6 @@
     841: { was: 140.14, now: 77.72,  pct: 45 },
     842: { was: 108.01, now: 62.16,  pct: 42 },
     843: { was: 21.91,  now: 18.59,  pct: 15 },
-    844: { was: 80.71,  now: 65.54,  pct: 19 },
     845: { was: 51.59,  now: 46.24,  pct: 10 },
     846: { was: 19.24,  now: 11.54,  pct: 40 },
     847: { was: 95.54,  now: 76.43,  pct: 20 },
@@ -610,6 +611,8 @@
     850: { was: 26.46,  now: 21.17,  pct: 20 },
     851: { was: 27.85,  now: 22.28,  pct: 20 },
     852: { was: 27.64,  now: 22.11,  pct: 20 },
+    853: { was: 14.81,  now: 8.94,   pct: 40 },
+    854: { was: 15.30,  now: 9.18,   pct: 40 },
   };
 
   async function init() {
