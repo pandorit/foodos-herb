@@ -30,11 +30,11 @@
   <meta charset="UTF-8">
   <link rel="icon" href="/favicon.png?v=5" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="page-title">מבצעי פופ-אפ עד 31.12, Foodos Online</title>
-  <meta id="meta-description" name="description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע פופ-אפ: הנחה נוספת באפליקציה בלבד (עד 14.12) והנחות עד 70% באתר (עד 31.12).">
+  <title id="page-title">מבצעי פופ-אפ עד 14.12, Foodos Online</title>
+  <meta id="meta-description" name="description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע: הנחה נוספת באפליקציה בלבד (עד 14.12) ומבצעים שוטפים נוספים באתר.">
   <meta name="robots" content="index, follow">
-  <meta id="og-title" property="og:title" content="מבצעי פופ-אפ עד 31.12, Foodos Online">
-  <meta id="og-description" property="og:description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע פופ-אפ: הנחה נוספת באפליקציה בלבד (עד 14.12) והנחות עד 70% באתר (עד 31.12).">
+  <meta id="og-title" property="og:title" content="מבצעי פופ-אפ עד 14.12, Foodos Online">
+  <meta id="og-description" property="og:description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע: הנחה נוספת באפליקציה בלבד (עד 14.12) ומבצעים שוטפים נוספים באתר.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Heebo:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -425,8 +425,8 @@
         </div>
       </div>
       <div class="cat-emoji-display">🔥</div>
-      <h1 class="cat-title"><span class="cat-title-plain">הנחות על הקטלוג הכשר שלנו</span><br><span class="cat-title-script">מבצעי פופ-אפ עד 31.12</span></h1>
-      <p class="cat-subtitle">שני מבצעים נפרדים של iHerb, שניהם זמניים: <strong>📱 הנחה נוספת של 20% באפליקציה בלבד</strong> עם קוד <strong>DEC26APP</strong> (בתוקף עד 14.12), ו<strong>🛒 הנחות עד 70% באתר הרגיל</strong> (בתוקף עד 31.12). כל מוצר נבדק לכשרות בנפרד לפני שנכנס לרשימה. בכפוף לתנאי iHerb, ייתכנו שינויים או סיום מוקדם.</p>
+      <h1 class="cat-title"><span class="cat-title-plain">הנחות על הקטלוג הכשר שלנו</span><br><span class="cat-title-script">מבצעי פופ-אפ עד 14.12</span></h1>
+      <p class="cat-subtitle">שני סוגי מבצעים של iHerb: <strong>📱 הנחה נוספת של 20% באפליקציה בלבד</strong> עם קוד <strong>DEC26APP</strong> (זמני, בתוקף עד 14.12 בשעה 20:00) - ו<strong>🛒 מבצעים שוטפים באתר הרגיל</strong> (ללא תאריך סיום קבוע אחד, מתחלפים לפי מלאי, בדקו את ההנחה בכל מוצר בנפרד). כל מוצר נבדק לכשרות בנפרד לפני שנכנס לרשימה. בכפוף לתנאי iHerb, ייתכנו שינויים.</p>
       <div class="cat-stats">
         <div><div class="cat-stat-num" id="stat-products">—</div><div class="cat-stat-label">מוצרים</div></div>
         <div><div class="cat-stat-num" id="stat-brands">—</div><div class="cat-stat-label">מותגים</div></div>
@@ -556,9 +556,9 @@
   // רשימת המוצרים לעמוד המבצעים - מוצרים מהקטלוג הקיים + מוצרים חדשים שנבדקו לכשרות, שנמצאים כרגע במבצע רשמי של iHerb
   const DEAL_DEPARTMENTS = [
     { key: 'app', title: '📱 מבצע אפליקציה בלבד (קוד DEC26APP)', ids: [50,198,35,39,715,461,356,379,427,386,81],
-      note: '📱 המבצע הזה דורש הזמנה דרך אפליקציית iHerb (לא באתר הרגיל) עם קוד הקופון DEC26APP בעגלה. בתוקף עד 14.12. בכפוף לתנאי iHerb, ייתכנו שינויים.' },
+      note: '📱 המבצע הזה דורש הזמנה דרך אפליקציית iHerb (לא באתר הרגיל) עם קוד הקופון DEC26APP בעגלה. בתוקף עד 14.12 בשעה 20:00. בכפוף לתנאי iHerb, ייתכנו שינויים.' },
     { key: 'pasta',  title: '🍝 פסטה ואטריות דלות פחמימה', ids: [838,843],
-      note: '🛒 מכאן ולמטה: מבצעים באתר הרגיל של iHerb (לא דורשים אפליקציה או קוד קופון), בתוקף עד 31.12.' },
+      note: '🛒 מכאן ולמטה: מבצעים שוטפים באתר הרגיל של iHerb (לא דורשים אפליקציה או קוד קופון). אלה מתחלפים לפי מלאי, בלי תאריך סיום קבוע אחד - בדקו את ההנחה בעמוד כל מוצר.' },
     { key: 'spices', title: '🧂 תבלינים ושמנים', ids: [503,524,185,187,846,847] },
     { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,844,845] },
     { key: 'breakfast', title: '🥛 מוצרי בוקר', ids: [721,722] },
