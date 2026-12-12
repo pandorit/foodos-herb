@@ -11026,5 +11026,26 @@
   {
     "id": 722,
     "priceILS": 19.11
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "cat": "מלח",
+    "id": 849,
+    "name": "Celtic Sea Salt, Light Grey Celtic, Vital Mineral Blend, 1 lb (454 g)",
+    "url": "https://il.iherb.com/pr/celtic-sea-salt-light-grey-celtic-vital-mineral-blend-1-lb-454-g/40555",
+    "desc": "מלח ים אפור לא מזוקק של Celtic Sea Salt, עשיר במינרלים טבעיים. פרווה. כשרות AKC (Atlanta Kashruth Commission).",
+    "cert": "AKC",
+    "brand": "Celtic Sea Salt",
+    "longDesc": "מלח ים אפור (Light Grey Celtic) לא מזוקק, מיובש בשמש בשיטה מסורתית בחופי ברטאן (צרפת), עם תכולת מינרלים טבעית גבוהה (נתרן נמוך יחסית למלח רגיל בזכות המינרלים הנוספים). נבדק במעבדה חיצונית לתכולת מינרלים ו-pH. ללא תוספים. מתאים לכבישה, בישול ואפייה. פרווה.\n\nכדאי לדעת: (כשרות AKC, Atlanta Kashruth Commission - גוף כשרות גדול בדרום ארה\"ב, מופיע ברשימת ה-cRc תחת השם הרשמי \"Vaad Hakashrus of Atlanta\").",
+    "nameHe": "מלח ים אפור קלטי",
+    "img": "https://s3.images-iherb.com/css/css10008/s/28.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/celtic-sea-salt-light-grey-celtic-vital-mineral-blend-1-lb-454-g/40555?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 37.1
   }
 ]

@@ -546,6 +546,7 @@
     'Star D':       'images/certs/Star D - Star-K Dairy.jpg',
     'Kosher Check': 'images/certs/Kosher Check.png',
     'KLBD':         'images/certs/KLBD - London Beis Din.png',
+    'AKC':          'images/certs/AKC - Atlanta Kashruth Commission.png',
   };
   function certIconImg(cert, cls) {
     const src = certImages[cert];
@@ -559,6 +560,8 @@
     { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,844,845] },
     { key: 'breakfast', title: '🥛 מוצרי בוקר', ids: [721,722] },
     { key: 'health', title: '💚 בריאות ותוספי תזונה', ids: [448,648,791,793,839,840,841,842] },
+    { key: 'app', title: '📱 מבצע אפליקציה בלבד (קוד DEC26APP)', ids: [50,198],
+      note: 'המבצע הזה דורש הזמנה דרך אפליקציית iHerb (לא באתר הרגיל) עם קוד הקופון DEC26APP בעגלה. בכפוף לתנאי iHerb, ייתכנו שינויים.' },
   ];
   const DEAL_IDS = DEAL_DEPARTMENTS.flatMap(d => d.ids);
   // מחיר לפני/אחרי ואחוז הנחה אמיתי, מאומת ישירות מול כל מוצר על iHerb (לא לקוח מצילומי מסך של וריאציה אחרת)
@@ -584,6 +587,8 @@
     648: { was: 15.40,  now: 9.24,   pct: 40 },
     791: { was: 62.43,  now: 40.48,  pct: 35 },
     793: { was: 60.94,  now: 40.15,  pct: 34 },
+    50:  { was: 32.27,  now: 25.82,  pct: 20 },
+    198: { was: 11.54,  now: 9.23,   pct: 20 },
   };
 
   async function init() {
@@ -697,7 +702,8 @@
         <div class="subsection-header" id="dept-${d.key}" style="grid-column:1/-1">
           <span class="subsection-title">${d.title}</span>
           <span class="subsection-count">${items.length} מוצרים</span>
-        </div>`);
+        </div>
+        ${d.note ? `<div style="grid-column:1/-1;background:var(--teal-light);border-radius:var(--radius);padding:0.9rem 1.1rem;font-size:0.82rem;color:var(--teal-dark);line-height:1.6;margin-top:-0.6rem;">📱 ${d.note}</div>` : ''}`);
       appendCards(grid, items);
     });
 
