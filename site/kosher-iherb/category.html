@@ -797,23 +797,28 @@
   // גם כאן מערך, לא ערך יחיד; מוצר בלי מטרה ספציפית מוצהרת פשוט לא מופיע תחת אף מטרה
   // (לא נכנס ל"אחר" - לא כל תוסף נועד "לפתור" משהו ספציפי)
   const SUPPLEMENT_GOALS = [
-    { key: 'שינה',           test: p => /melatonin|מלטונין|\bsleep\b|שינה/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'אנרגיה',         test: p => /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'קשב וריכוז',     test: p => /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'הרגעה והפחתת מתח', test: p => /destress|de-stress|stress relief|הרגעה|הפחתת מתח|\bgaba\b|l-theanine|תיאנין|lemon balm|מליסה/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'תמיכה חיסונית',  test: p => /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה/i.test(p.name + ' ' + (p.desc||'')) },
+    { key: 'שינה',           test: t => /melatonin|מלטונין|\bsleep\b|שינה/i.test(t) },
+    { key: 'אנרגיה',         test: t => /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i.test(t) },
+    { key: 'הידרציה ואלקטרוליטים', test: t => /hydration|הידרציה|electrolyte|אלקטרוליט/i.test(t) },
+    { key: 'קשב וריכוז',     test: t => /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i.test(t) },
+    { key: 'הרגעה והפחתת מתח', test: t => /destress|de-stress|stress relief|הרגעה|הפחתת מתח|\bgaba\b|l-theanine|תיאנין|lemon balm|מליסה|ashwagandha|אשווגנדה|adaptogen|אדפטוגן/i.test(t) },
+    { key: 'תמיכה חיסונית',  test: t => /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה|propolis|פרופוליס|colostrum|קולוסטרום/i.test(t) },
     // "עיכול" בלי גבול-מילה תופס גם "מערכת העיכול" כאזכור אגבי (לדוגמה "עדין על מערכת
-    // העיכול" בתיאור ספיגה), לכן מוחרג כשמופיע ככה ולא כנושא המוצר עצמו
-    { key: 'עיכול',          test: p => /digest|(?<!מערכת ה)עיכול/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'בריאות מפרקים',  test: p => /\bjoint\b|מפרק/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'עור, שיער וציפורניים', test: p => /\bskin\b.*\bnails?\b|hair.*skin|עור.*שיער|שיער.*ציפורניים|\bcollagen\b|קולגן|\bmsm\b|hyaluronic|היאלורונית|\bbiotin\b|ביוטין/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'הרפיית שרירים', test: p => /הרפיית שרירים|שיקום שרירים|muscle relax/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'בריאות ראייה', test: p => /lutein|לוטאין|zeaxanthin|זאקסנטין|\beye\b|ראייה/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'בריאות כבד', test: p => /milk thistle|כרכום הבר|\bliver\b|\bכבד\b/i.test(p.name + ' ' + (p.desc||'')) },
-    { key: 'בריאות עצמות', test: p => /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i.test(p.name + ' ' + (p.desc||'')) },
+    // העיכול" כגילוי-נאות על ספיגה), לכן זה מוחרג ספציפית; אבל "לתמיכה במערכת העיכול"
+    // (כשזה כן מטרת המוצר) כן אמור להיתפס, ולכן הבידוד הוא על הביטוי "עדין על" ולא על כל "מערכת ה"
+    { key: 'עיכול',          test: t => /digest|fiber|סיבים|(?<!עדין על )מערכת העיכול|(?<!מערכת ה)עיכול|בריאות המעי|פעילות מעיים/i.test(t) },
+    { key: 'ברזל ואנמיה',    test: t => /\biron\b|ברזל|anemia|אנמיה/i.test(t) },
+    { key: 'בריאות מפרקים',  test: t => /\bjoint\b|מפרק|curcumin|כורכומין|turmeric|כורכום|inflammation|דלקת/i.test(t) },
+    { key: 'עור, שיער וציפורניים', test: t => /\bskin\b.*\bnails?\b|hair.*skin|עור.*שיער|שיער.*ציפורניים|\bcollagen\b|קולגן|\bmsm\b|hyaluronic|היאלורונית|\bbiotin\b|ביוטין/i.test(t) },
+    { key: 'הרפיית שרירים', test: t => /הרפיית שרירים|שיקום שרירים|muscle relax/i.test(t) },
+    { key: 'בריאות ראייה', test: t => /lutein|לוטאין|zeaxanthin|זאקסנטין|\beye\b|ראייה/i.test(t) },
+    { key: 'בריאות כבד', test: t => /milk thistle|כרכום הבר|\bliver\b|\bכבד\b/i.test(t) },
+    { key: 'בריאות עצמות', test: t => /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i.test(t) },
+    { key: 'איזון סוכר בדם', test: t => /berberine|ברברין|blood sugar|רמות סוכר/i.test(t) },
   ];
   function supplementGoals(p) {
-    return SUPPLEMENT_GOALS.filter(t => t.test(p)).map(t => t.key);
+    const t = p.name + ' ' + (p.desc||'') + ' ' + (p.longDesc||'');
+    return SUPPLEMENT_GOALS.filter(g => g.test(t)).map(g => g.key);
   }
 
   // קהל יעד (ילדים/מבוגרים) - כללי, לא רק לתוספי תזונה; מוצג בכל קטגוריה שבה יש בפועל
