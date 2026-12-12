@@ -30,11 +30,11 @@
   <meta charset="UTF-8">
   <link rel="icon" href="/favicon.png?v=5" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="page-title">מבצעי iHerb עד 70% הנחה, Foodos Online</title>
-  <meta id="meta-description" name="description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע (עד 70% הנחה), תקף עד סוף השנה: תבלינים, פסטה, ממתיקים, תה ותוספי תזונה.">
+  <title id="page-title">מבצעי פופ-אפ עד 31.12, Foodos Online</title>
+  <meta id="meta-description" name="description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע פופ-אפ: הנחה נוספת באפליקציה בלבד (עד 14.12) והנחות עד 70% באתר (עד 31.12).">
   <meta name="robots" content="index, follow">
-  <meta id="og-title" property="og:title" content="מבצעי iHerb עד 70% הנחה, Foodos Online">
-  <meta id="og-description" property="og:description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע, תקף עד סוף השנה.">
+  <meta id="og-title" property="og:title" content="מבצעי פופ-אפ עד 31.12, Foodos Online">
+  <meta id="og-description" property="og:description" content="מבחר מוצרים כשרים מ-iHerb שנמצאים כרגע במבצע פופ-אפ: הנחה נוספת באפליקציה בלבד (עד 14.12) והנחות עד 70% באתר (עד 31.12).">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Heebo:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -421,12 +421,12 @@
         <div class="breadcrumb">
           <a href="./">בית</a>
           <span class="breadcrumb-sep">›</span>
-          <span>מבצעי iHerb</span>
+          <span>מבצעי פופ-אפ</span>
         </div>
       </div>
       <div class="cat-emoji-display">🔥</div>
-      <h1 class="cat-title"><span class="cat-title-plain">הנחות על הקטלוג הכשר שלנו</span><br><span class="cat-title-script">מבצעי iHerb עד 70%</span></h1>
-      <p class="cat-subtitle">ריכזנו כאן מוצרים כשרים מהקטלוג שלנו שנמצאים כרגע במבצע רשמי של iHerb (דיל ציבורי שפעיל באתר שלהם, תקף עד סוף השנה). כל מוצר נבדק לכשרות בנפרד לפני שנכנס לרשימה. בכפוף לתנאי iHerb, ייתכנו שינויים או סיום מוקדם של המבצע.</p>
+      <h1 class="cat-title"><span class="cat-title-plain">הנחות על הקטלוג הכשר שלנו</span><br><span class="cat-title-script">מבצעי פופ-אפ עד 31.12</span></h1>
+      <p class="cat-subtitle">שני מבצעים נפרדים של iHerb, שניהם זמניים: <strong>📱 הנחה נוספת של 20% באפליקציה בלבד</strong> עם קוד <strong>DEC26APP</strong> (בתוקף עד 14.12), ו<strong>🛒 הנחות עד 70% באתר הרגיל</strong> (בתוקף עד 31.12). כל מוצר נבדק לכשרות בנפרד לפני שנכנס לרשימה. בכפוף לתנאי iHerb, ייתכנו שינויים או סיום מוקדם.</p>
       <div class="cat-stats">
         <div><div class="cat-stat-num" id="stat-products">—</div><div class="cat-stat-label">מוצרים</div></div>
         <div><div class="cat-stat-num" id="stat-brands">—</div><div class="cat-stat-label">מותגים</div></div>
@@ -555,13 +555,14 @@
 
   // רשימת המוצרים לעמוד המבצעים - מוצרים מהקטלוג הקיים + מוצרים חדשים שנבדקו לכשרות, שנמצאים כרגע במבצע רשמי של iHerb
   const DEAL_DEPARTMENTS = [
-    { key: 'pasta',  title: '🍝 פסטה ואטריות דלות פחמימה', ids: [838,843] },
+    { key: 'app', title: '📱 מבצע אפליקציה בלבד (קוד DEC26APP)', ids: [50,198,35,39,715,461,356,379,427,386,81],
+      note: '📱 המבצע הזה דורש הזמנה דרך אפליקציית iHerb (לא באתר הרגיל) עם קוד הקופון DEC26APP בעגלה. בתוקף עד 14.12. בכפוף לתנאי iHerb, ייתכנו שינויים.' },
+    { key: 'pasta',  title: '🍝 פסטה ואטריות דלות פחמימה', ids: [838,843],
+      note: '🛒 מכאן ולמטה: מבצעים באתר הרגיל של iHerb (לא דורשים אפליקציה או קוד קופון), בתוקף עד 31.12.' },
     { key: 'spices', title: '🧂 תבלינים ושמנים', ids: [503,524,185,187,846,847] },
     { key: 'sweet',  title: '🍯 ממתיקים, דבש ואפייה', ids: [825,844,845] },
     { key: 'breakfast', title: '🥛 מוצרי בוקר', ids: [721,722] },
     { key: 'health', title: '💚 בריאות ותוספי תזונה', ids: [448,648,791,793,839,840,841,842] },
-    { key: 'app', title: '📱 מבצע אפליקציה בלבד (קוד DEC26APP)', ids: [50,198,35,39,715,461,356,379,427,386,81],
-      note: 'המבצע הזה דורש הזמנה דרך אפליקציית iHerb (לא באתר הרגיל) עם קוד הקופון DEC26APP בעגלה. בכפוף לתנאי iHerb, ייתכנו שינויים.' },
   ];
   const DEAL_IDS = DEAL_DEPARTMENTS.flatMap(d => d.ids);
   // מחיר לפני/אחרי ואחוז הנחה אמיתי, מאומת ישירות מול כל מוצר על iHerb (לא לקוח מצילומי מסך של וריאציה אחרת)
@@ -712,7 +713,7 @@
           <span class="subsection-title">${d.title}</span>
           <span class="subsection-count">${items.length} מוצרים</span>
         </div>
-        ${d.note ? `<div style="grid-column:1/-1;background:var(--teal-light);border-radius:var(--radius);padding:0.9rem 1.1rem;font-size:0.82rem;color:var(--teal-dark);line-height:1.6;margin-top:-0.6rem;">📱 ${d.note}</div>` : ''}`);
+        ${d.note ? `<div style="grid-column:1/-1;background:var(--teal-light);border-radius:var(--radius);padding:0.9rem 1.1rem;font-size:0.82rem;color:var(--teal-dark);line-height:1.6;margin-top:-0.6rem;">${d.note}</div>` : ''}`);
       appendCards(grid, items);
     });
 
