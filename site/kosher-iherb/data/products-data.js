@@ -11858,7 +11858,7 @@ window.FOODOS_PRODUCTS = [
     "affiliateUrl": "https://il.iherb.com/pr/yogi-tea-raspberry-leaf-caffeine-free-16-tea-bags-1-02-oz-29-g/7764?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 19.59,
     "available": true,
-    "seeAlso": [506, 742]
+    "seeAlso": [506]
   },
   {
     "id": 742,
@@ -11880,7 +11880,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/ygt/ygt20295/k/79.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/yogi-tea-skin-detox-soothing-rose-hibiscus-16-tea-bags-1-12-oz-32-g/30664?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 19.83,
-    "available": true,
+    "available": false,
     "seeAlso": [506, 741]
   },
   {
