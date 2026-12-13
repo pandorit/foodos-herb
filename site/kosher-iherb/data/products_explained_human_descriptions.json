@@ -11714,7 +11714,15 @@
     "nameHe": "מקרוני וגבינה מועשר בירקות",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goo/goo99000/v/34.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/goodles-cheddy-mac-creamy-cheddar-and-macaroni-6-oz-170-g/143886?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 16.99
+    "priceILS": 16.99,
+    "seeAlso": [
+      901,
+      902,
+      903,
+      904,
+      905
+    ],
+    "seeAlsoNote": "טעם נוסף של אותה סדרה, Goodles:"
   },
   {
     "conf": "גבוהה",
@@ -12124,5 +12132,155 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/oga/oga00638/v/90.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/orgain-protein-bar-peanut-butter-chocolate-chunk-12-bars-1-41-oz-40-g-each/74990?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 116.64
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "available": true,
+    "cat": "קטניות, אורז ופסטה",
+    "id": 901,
+    "name": "Goodles, Shella Good, Aged White Cheddar and Shells, 6 oz (170 g)",
+    "url": "https://il.iherb.com/pr/goodles-shella-good-aged-white-cheddar-and-shells-6-oz-170-g/143887",
+    "desc": "פסטת צדפים וגבינת צ'דר מיושנת קרמית, עם מרכיבי צמחים טחונים, 14 גרם חלבון למנה, של Goodles. כשרות OK-D, חלבי.",
+    "cert": "OK-D",
+    "brand": "Goodles",
+    "longDesc": "מק אנד צ'יז בצורת צדפים (shells) עם גבינת צ'דר לבנה מיושנת, מאותה סדרה כמו ה-Cheddy Mac הקלאסי - עם אותו שילוב נסתר של נוטריינטים מבוססי צמחים (ברוקולי, תרד, קייל, דלעת, בטטה ועוד) הטחונים לתוך הפסטה עצמה. 14 גרם חלבון למנה. מכינים כמו מק אנד צ'יז רגיל: מבשלים, מסננים ומערבבים עם חלב וגבינה.\n\nכדאי לדעת: מוצר חלבי (OK-D). מכיל חיטה.",
+    "nameHe": "פסטת צדפים וגבינת צ'דר מיושנת",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goo/goo99001/v/34.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/goodles-shella-good-aged-white-cheddar-and-shells-6-oz-170-g/143887?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 21.24,
+    "seeAlso": [
+      881,
+      902,
+      903,
+      904,
+      905
+    ],
+    "seeAlsoNote": "טעם נוסף של אותה סדרה, Goodles:"
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "available": true,
+    "cat": "קטניות, אורז ופסטה",
+    "id": 902,
+    "name": "Goodles, Twist My Parm, Asiago and Parmesan With Spirals, 5.25 oz (149 g)",
+    "url": "https://il.iherb.com/pr/goodles-twist-my-parm-asiago-and-parmesan-with-spirals-5-25-oz-149-g/143884",
+    "desc": "פסטת ספירלות עם רוטב אסיאגו ופרמזן קרמי, מרכיבי צמחים טחונים, 14 גרם חלבון למנה, של Goodles. כשרות OK-D, חלבי.",
+    "cert": "OK-D",
+    "brand": "Goodles",
+    "longDesc": "מק אנד צ'יז בצורת ספירלות עם תערובת גבינות אסיאגו ופרמזן (במקום צ'דר), מאותה סדרה - עם אותו שילוב נסתר של נוטריינטים מבוססי צמחים (ברוקולי, תרד, קייל, דלעת, בטטה ועוד) הטחונים לתוך הפסטה עצמה. 14 גרם חלבון למנה. טעם עשיר ומלוח יותר מהקלאסי, לאוהבי גבינות איטלקיות.\n\nכדאי לדעת: מוצר חלבי (OK-D). מכיל חיטה.",
+    "nameHe": "פסטת ספירלות ברוטב אסיאגו ופרמזן",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goo/goo99002/v/34.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/goodles-twist-my-parm-asiago-and-parmesan-with-spirals-5-25-oz-149-g/143884?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 20.86,
+    "seeAlso": [
+      881,
+      901,
+      903,
+      904,
+      905
+    ],
+    "seeAlsoNote": "עוד טעמים של אותה סדרה, Goodles:"
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "available": true,
+    "cat": "קטניות, אורז ופסטה",
+    "id": 903,
+    "name": "Goodles, Here Comes Truffle, Creamy Truffle Cheddar and Shells, 6 oz (170 g)",
+    "url": "https://il.iherb.com/pr/goodles-here-comes-truffle-creamy-truffle-cheddar-and-shells-6-oz-170-g/143885",
+    "desc": "פסטת צדפים עם רוטב צ'דר קרמי בטעם כמהין, מרכיבי צמחים טחונים, 14 גרם חלבון למנה, של Goodles. כשרות OK-D, חלבי.",
+    "cert": "OK-D",
+    "brand": "Goodles",
+    "longDesc": "מק אנד צ'יז בצורת צדפים עם תוספת טעם כמהין (טראפל) לרוטב הצ'דר הקרמי - גרסה 'מפנקת' יותר מהקלאסי, מאותה סדרה ועם אותו שילוב נסתר של נוטריינטים מבוססי צמחים (ברוקולי, תרד, קייל, דלעת, בטטה ועוד) הטחונים לתוך הפסטה עצמה. 14 גרם חלבון למנה.\n\nכדאי לדעת: מוצר חלבי (OK-D). מכיל חיטה.",
+    "nameHe": "פסטת צדפים ברוטב צ'דר-כמהין",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goo/goo99015/v/16.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/goodles-here-comes-truffle-creamy-truffle-cheddar-and-shells-6-oz-170-g/143885?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 26.19,
+    "seeAlso": [
+      881,
+      901,
+      902,
+      904,
+      905
+    ],
+    "seeAlsoNote": "עוד טעמים של אותה סדרה, Goodles:"
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [
+      "glutenfree"
+    ],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "available": true,
+    "cat": "קטניות, אורז ופסטה",
+    "id": 904,
+    "name": "Goodles, Cheddy Mac, Creamy Cheddar and Gluten-Free Macaroni, 6 oz (170 g)",
+    "url": "https://il.iherb.com/pr/goodles-cheddy-mac-creamy-cheddar-and-gluten-free-macaroni-6-oz-170-g/159804",
+    "desc": "מק אנד צ'יז קלאסי של Goodles, בגרסה ללא גלוטן (תו GFCO מוסמך). מרכיבי צמחים טחונים, 14 גרם חלבון למנה. כשרות OK-D, חלבי.",
+    "cert": "OK-D",
+    "brand": "Goodles",
+    "longDesc": "אותו מק אנד צ'יז קלאסי של Goodles עם שילוב נוטריינטים מבוססי צמחים (ברוקולי, תרד, קייל, דלעת, בטטה ועוד), רק שהפסטה עצמה ללא גלוטן - עם תו הסמכה GFCO (Gluten-Free Certification Organization) על האריזה, לא רק 'ייתכנו עקבות'. מתאים לרגישות גלוטן קלה (יש להתייעץ עם רופא/ה לגבי צליאק). 14 גרם חלבון למנה.\n\nכדאי לדעת: מוצר חלבי (OK-D).",
+    "nameHe": "מקרוני וגבינה ללא גלוטן",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goo/goo99025/v/16.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/goodles-cheddy-mac-creamy-cheddar-and-gluten-free-macaroni-6-oz-170-g/159804?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 25.82,
+    "seeAlso": [
+      881,
+      901,
+      902,
+      903,
+      905
+    ],
+    "seeAlsoNote": "עוד טעמים של אותה סדרה, Goodles:"
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [
+      "glutenfree",
+      "טבעוני"
+    ],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "cat": "קטניות, אורז ופסטה",
+    "id": 905,
+    "name": "Goodles, Vegan Be Heroes, Plant-Based Cheddar With Gluten-Free Mac, 6 oz (170 g)",
+    "url": "https://il.iherb.com/pr/goodles-vegan-be-heroes-plant-based-cheddar-with-gluten-free-mac-6-oz-170-g/159805",
+    "desc": "מק אנד צ'יז טבעוני לחלוטין של Goodles - גבינת צ'דר על בסיס צמחי ופסטה ללא גלוטן (תו GFCO מוסמך). מרכיבי צמחים טחונים, כשרות OK, פרווה.",
+    "cert": "OK",
+    "brand": "Goodles",
+    "longDesc": "גרסה טבעונית של מק אנד צ'יז הדגל של Goodles - גם הגבינה וגם הפסטה צמחיות וללא רכיבי חלב, עם שילוב הנוטריינטים מבוססי הצמחים (ברוקולי, תרד, קייל, דלעת, בטטה ועוד) שמאפיין את הסדרה. הפסטה גם ללא גלוטן (תו הסמכה GFCO). מתאימה לטבעונים ולרגישות גלוטן קלה כאחד.\n\nכדאי לדעת: בניגוד לטעמים האחרים בסדרה, זהו המוצר היחיד בלי D - כי אין בו חלב בכלל, לכן כשרותו OK פרווה.",
+    "nameHe": "מקרוני וגבינה טבעוני ללא גלוטן",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goo/goo99026/v/16.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/goodles-vegan-be-heroes-plant-based-cheddar-with-gluten-free-mac-6-oz-170-g/159805?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 25.82,
+    "seeAlso": [
+      881,
+      901,
+      902,
+      903,
+      904
+    ],
+    "seeAlsoNote": "עוד טעמים של אותה סדרה, Goodles:"
   }
 ]
