@@ -216,6 +216,7 @@
     .cert-badge-abs:hover { opacity: .8; }
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
+    .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-top-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; gap: 6px; }
     .card-brand-link { font-size: 0.7rem; font-weight: 700; color: var(--teal-dark); transition: color .15s; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -1060,6 +1061,7 @@
           </div>
         </div>
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
+        ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
         ${p.nameHe ? `<div class="card-name-he">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
         ${p.priceILS ? `<div class="card-coupon-note">המחיר הסופי לאחר הפעלת קוד NOVEXTRA26 בעגלה</div>` : ''}
         ${(() => {

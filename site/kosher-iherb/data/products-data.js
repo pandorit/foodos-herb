@@ -10979,6 +10979,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/vitaworks-kids-melatonin-berry-120-chewables/150995",
     "desc": "מלטונין לעיסה לילדים בטעם פירות יער, 1 מ\"ג למנה, מבית VitaWorks. כשרות OU, ובנוסף מוטבע על האריזה הכשר מהדרין נוסף מבית הרב מנחם מאיר וייסמנדל (קהילת תורת חסד, ניטרא מונסי), המוכר ומאושר על ידי הרבנות הראשית לישראל לייבוא מזון.",
     "cert": "OU",
+    "mehadrinAgency": "הרב וייסמנדל (ניטרא מונסי)",
     "cat": "תוספי תזונה",
     "conf": "גבוהה",
     "brand": "VitaWorks",

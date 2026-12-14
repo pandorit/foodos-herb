@@ -341,6 +341,13 @@
       font-size: 0.75rem; font-weight: 700;
       padding: 3px 10px; border-radius: var(--radius-pill);
     }
+    .detail-badge-mehadrin {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: #F3E8FF; color: #6B21A8;
+      border: 1px solid #D8B4FE;
+      font-size: 0.75rem; font-weight: 700;
+      padding: 3px 10px; border-radius: var(--radius-pill);
+    }
 
 
     .trust-icons {
@@ -857,6 +864,11 @@
             <div class="detail-row" id="sidebar-dairy-row" style="display:none;">
               <span class="detail-label">סיווג</span>
               <span class="detail-value"><span class="detail-badge-dairy">🥛 חלבי</span></span>
+            </div>
+
+            <div class="detail-row" id="sidebar-mehadrin-row" style="display:none;">
+              <span class="detail-label">הכשר נוסף</span>
+              <span class="detail-value"><span class="detail-badge-mehadrin">⭐ מהדרין <span id="sidebar-mehadrin-agency"></span></span></span>
             </div>
 
             <div class="detail-row" id="sidebar-availability-row" style="display:none;">
@@ -1411,6 +1423,11 @@
       if (product.dairy) {
         document.getElementById('sidebar-dairy-row').style.display = 'flex';
         document.getElementById('dairy-note-box').style.display = 'block';
+      }
+
+      if (product.mehadrinAgency) {
+        document.getElementById('sidebar-mehadrin-row').style.display = 'flex';
+        document.getElementById('sidebar-mehadrin-agency').textContent = '(' + product.mehadrinAgency + ')';
       }
 
       if (product.available === false) {

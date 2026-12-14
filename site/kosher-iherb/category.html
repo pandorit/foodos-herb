@@ -193,6 +193,7 @@
     .cert-badge-abs:hover { opacity: .8; }
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
+    .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-top-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; }
     .card-brand-link { font-size: 0.7rem; font-weight: 700; color: var(--teal-dark); transition: color .15s; }
@@ -564,6 +565,11 @@
       <span class="filter-group-label">כשרות:</span>
       <select class="sort-select" id="cert-select" onchange="setCert(this.value)"></select>
     </div>
+    <div class="filter-divider" id="mehadrin-filter-divider" style="display:none;"></div>
+    <div class="filter-group" id="mehadrin-filter-group" style="display:none;">
+      <span class="filter-group-label">סוג מהדרין:</span>
+      <select class="sort-select" id="mehadrin-select" onchange="setMehadrinAgency(this.value)"></select>
+    </div>
     <div class="filter-divider" id="brand-filter-divider"></div>
     <div class="filter-group mobile-hide-filter" id="brand-filter-group">
       <span class="filter-group-label">מותג:</span>
@@ -755,6 +761,7 @@
   let catProducts = [];
   let filteredProducts = [];
   let activeCert    = 'הכל';
+  let activeMehadrinAgency = 'הכל';
   let activeBrand   = 'הכל';
   let activeSubtype = 'הכל';
   let activeCapsuleType = 'הכל';
@@ -1049,9 +1056,27 @@
 
     // Cert filter — רשימה נפתחת
     const certs = ['הכל', ...[...certSet].sort((a,b) => a.localeCompare(b))];
+    const mehadrinAgencySet = new Set(catProducts.map(p => p.mehadrinAgency).filter(Boolean));
     document.getElementById('cert-select').innerHTML = certs.map(c =>
       `<option value="${c.replace(/"/g,'&quot;')}"${c===activeCert?' selected':''}>${c==='הכל'?'כל הכשרויות':c+(certHint[c]?' ('+certHint[c]+')':'')}</option>`
-    ).join('');
+    ).join('') + (mehadrinAgencySet.size ? `<option value="__MEHADRIN__"${activeCert==='__MEHADRIN__'?' selected':''}>⭐ מהדרין (בד"ץ)</option>` : '');
+
+    // תת-סוג מהדרין (בד"ץ עדה חרדית / הרב וייסמנדל וכו') - מופיע רק כשנבחר "מהדרין" למעלה
+    const mehadrinGroup = document.getElementById('mehadrin-filter-group');
+    const mehadrinDivider = document.getElementById('mehadrin-filter-divider');
+    const mehadrinSelect = document.getElementById('mehadrin-select');
+    if (activeCert === '__MEHADRIN__' && mehadrinAgencySet.size) {
+      const agencies = ['הכל', ...[...mehadrinAgencySet].sort((a,b) => a.localeCompare(b,'he'))];
+      mehadrinSelect.innerHTML = agencies.map(a =>
+        `<option value="${a.replace(/"/g,'&quot;')}"${a===activeMehadrinAgency?' selected':''}>${a==='הכל'?'כל גופי המהדרין':a}</option>`
+      ).join('');
+      mehadrinGroup.style.display = 'flex';
+      mehadrinDivider.style.display = 'block';
+    } else {
+      mehadrinGroup.style.display = 'none';
+      mehadrinDivider.style.display = 'none';
+      activeMehadrinAgency = 'הכל';
+    }
 
     // Brand filter — רשימה נפתחת
     const brands = ['הכל', ...[...brandSet].sort((a,b) => a.localeCompare(b,'he'))];
@@ -1178,8 +1203,29 @@
 
   function setCert(cert) {
     activeCert = cert;
+    activeMehadrinAgency = 'הכל';
     const sel = document.getElementById('cert-select');
     if (sel) sel.value = cert;
+    const mehadrinGroup = document.getElementById('mehadrin-filter-group');
+    const mehadrinDivider = document.getElementById('mehadrin-filter-divider');
+    const mehadrinSelect = document.getElementById('mehadrin-select');
+    const mehadrinAgencySet = new Set(catProducts.map(p => p.mehadrinAgency).filter(Boolean));
+    if (cert === '__MEHADRIN__' && mehadrinAgencySet.size) {
+      const agencies = ['הכל', ...[...mehadrinAgencySet].sort((a,b) => a.localeCompare(b,'he'))];
+      mehadrinSelect.innerHTML = agencies.map(a =>
+        `<option value="${a.replace(/"/g,'&quot;')}">${a==='הכל'?'כל גופי המהדרין':a}</option>`
+      ).join('');
+      mehadrinGroup.style.display = 'flex';
+      mehadrinDivider.style.display = 'block';
+    } else {
+      mehadrinGroup.style.display = 'none';
+      mehadrinDivider.style.display = 'none';
+    }
+    applyFilter();
+  }
+
+  function setMehadrinAgency(agency) {
+    activeMehadrinAgency = agency;
     applyFilter();
     syncUrlWithFilters();
   }
@@ -1241,7 +1287,12 @@
   function applyFilter() {
     const subtypeFn = activeSubtypeFn();
     filteredProducts = catProducts.filter(p => {
-      if (activeCert  !== 'הכל' && p.cert  !== activeCert)  return false;
+      if (activeCert === '__MEHADRIN__') {
+        if (!p.mehadrinAgency) return false;
+        if (activeMehadrinAgency !== 'הכל' && p.mehadrinAgency !== activeMehadrinAgency) return false;
+      } else if (activeCert !== 'הכל' && p.cert !== activeCert) {
+        return false;
+      }
       if (activeBrand !== 'הכל' && p.brand !== activeBrand) return false;
       if (activeSubtype !== 'הכל' && subtypeFn && !subtypeFn(p).includes(activeSubtype)) return false;
       if (activeCapsuleType !== 'הכל' && capsuleType(p) !== activeCapsuleType) return false;
@@ -1337,7 +1388,7 @@
   // ────────────────────────────────────────────────────────────
 
   function resetFilters() {
-    activeCert = 'הכל'; activeBrand = 'הכל'; activeSubtype = 'הכל'; activeCapsuleType = 'הכל';
+    activeCert = 'הכל'; activeMehadrinAgency = 'הכל'; activeBrand = 'הכל'; activeSubtype = 'הכל'; activeCapsuleType = 'הכל';
     activeSuppType = 'הכל'; activeSuppGoal = 'הכל'; activeAudience = 'הכל';
     activeSort = 'default'; activeCatSearch = '';
     const sortSel = document.getElementById('sort-select');
@@ -1358,6 +1409,10 @@
     if (audienceSel) audienceSel.value = 'הכל';
     const searchInput = document.getElementById('cat-search-input');
     if (searchInput) searchInput.value = '';
+    const mehadrinGroup = document.getElementById('mehadrin-filter-group');
+    const mehadrinDivider = document.getElementById('mehadrin-filter-divider');
+    if (mehadrinGroup) mehadrinGroup.style.display = 'none';
+    if (mehadrinDivider) mehadrinDivider.style.display = 'none';
     applyFilter();
     syncUrlWithFilters();
   }
@@ -1482,6 +1537,7 @@
           </div>
         </div>
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
+        ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
         ${p.nameHe ? `<div class="card-name-he">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
         ${(() => {
           const raw = (p.desc||'').replace(/\s*—\s*/g, ', ');

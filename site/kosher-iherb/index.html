@@ -478,6 +478,7 @@
     .card-report-btn { display: block; background: none; border: none; color: var(--text-soft); font-size: 0.68rem; font-family: var(--sans); font-weight: 500; padding: 2px 0; margin-top: 5px; cursor: pointer; transition: color .15s; text-align: center; width: 100%; }
     .card-report-btn:hover { color: #e85d04; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
+    .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
     .like-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); color: var(--text-soft); font-size: 0.73rem; font-weight: 600; padding: 7px 11px; border-radius: var(--radius-pill); cursor: pointer; transition: all .18s; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
     .like-btn:hover { border-color: #e85d86; color: #e85d86; background: #fff5f8; }
     .like-btn.liked { border-color: #e85d86; color: #e85d86; background: #fff5f8; }
@@ -2322,6 +2323,7 @@
           <a href="${catUrl}" class="card-cat-link">${p.cat||''}</a>
         </div>
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
+        ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
         ${p.nameHe
           ? `<div class="card-name">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>`
           : `<div class="card-name" dir="auto">${shortName}</div>`}
