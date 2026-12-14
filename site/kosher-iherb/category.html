@@ -194,6 +194,7 @@
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
     .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
+    .goal-highlight { background: var(--teal-light); color: var(--teal-dark); font-weight: 700; padding: 1px 3px; border-radius: 4px; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-top-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; }
     .card-brand-link { font-size: 0.7rem; font-weight: 700; color: var(--teal-dark); transition: color .15s; }
@@ -826,6 +827,36 @@
   function supplementGoals(p) {
     const t = p.name + ' ' + (p.desc||'') + ' ' + (p.longDesc||'');
     return SUPPLEMENT_GOALS.filter(g => g.test(t)).map(g => g.key);
+  }
+
+  // תת-מערכת הדגשה: כשמסננים לפי "מה ברצונכם לחזק" (SUPPLEMENT_GOALS למעלה), מדגישים
+  // בתיאור המוצר את המילה/הביטוי הספציפי שבגללו המוצר עלה בחיפוש הזה - "מיני-סייט" לכל מטרה.
+  // אותם דפוסים בדיוק כמו ב-SUPPLEMENT_GOALS, רק כ-RegExp עצמאי כדי שאפשר יהיה להריץ exec() ולא רק test().
+  const GOAL_HIGHLIGHT_RE = {
+    'שינה': /melatonin|מלטונין|\bsleep\b|שינה/i,
+    'אנרגיה': /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i,
+    'הידרציה ואלקטרוליטים': /hydration|הידרציה|electrolyte|אלקטרוליט/i,
+    'קשב וריכוז': /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i,
+    'הרגעה והפחתת מתח': /destress|de-stress|stress relief|הרגעה|הפחתת מתח|\bgaba\b|l-theanine|תיאנין|lemon balm|מליסה|ashwagandha|אשווגנדה|adaptogen|אדפטוגן/i,
+    'תמיכה חיסונית': /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה|propolis|פרופוליס|colostrum|קולוסטרום/i,
+    'עיכול': /digest|fiber|סיבים|מערכת העיכול|עיכול|בריאות המעי|פעילות מעיים/i,
+    'ברזל ואנמיה': /\biron\b|ברזל|anemia|אנמיה/i,
+    'בריאות מפרקים': /\bjoint\b|מפרק|curcumin|כורכומין|turmeric|כורכום|inflammation|דלקת/i,
+    'עור, שיער וציפורניים': /\bskin\b.*\bnails?\b|hair.*skin|עור.*שיער|שיער.*ציפורניים|\bcollagen\b|קולגן|\bmsm\b|hyaluronic|היאלורונית|\bbiotin\b|ביוטין/i,
+    'הרפיית שרירים': /הרפיית שרירים|שיקום שרירים|muscle relax/i,
+    'בריאות ראייה': /lutein|לוטאין|zeaxanthin|זאקסנטין|\beye\b|ראייה/i,
+    'בריאות כבד': /milk thistle|כרכום הבר|\bliver\b|\bכבד\b/i,
+    'בריאות עצמות': /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i,
+    'איזון סוכר בדם': /berberine|ברברין|blood sugar|רמות סוכר/i,
+  };
+  // עוטף את הביטוי שתאם את המטרה הנבחרת ב-<mark>, בתוך טקסט HTML שכבר בנוי (desc/longDesc).
+  // לא בורח HTML בכוונה - תואם לשאר האתר, ששותל desc/longDesc כ-innerHTML גולמי בלי escaping.
+  function highlightGoalInHtml(html, goalKey) {
+    const re = GOAL_HIGHLIGHT_RE[goalKey];
+    if (!re || !html) return html;
+    const m = re.exec(html);
+    if (!m) return html;
+    return html.slice(0, m.index) + '<mark class="goal-highlight">' + m[0] + '</mark>' + html.slice(m.index + m[0].length);
   }
 
   // קהל יעד (ילדים/מבוגרים) - כללי, לא רק לתוספי תזונה; מוצג בכל קטגוריה שבה יש בפועל
@@ -1544,16 +1575,22 @@
           // מגן על נקודה עשרונית (כמו 4.7) לפני פיצול למשפטים, כדי שלא תיחתך/תתהפך חזותית (bidi)
           const protectedRaw = raw.replace(/(\d)\.(\d)/g, '$1\u0000$2');
           const sentences = (protectedRaw.match(/[^.!?]+[.!?]+/g) || [protectedRaw]).map(s => s.replace(/\u0000/g, '.'));
-          const first2 = sentences.slice(0,2).join(' ').trim();
+          let first2 = sentences.slice(0,2).join(' ').trim();
           // רק המשך של desc הקצר - longDesc (עם "כדאי לדעת"/"טיפים לשימוש") שמור לעמוד המוצר בלבד
-          const rest = sentences.slice(2).join(' ').trim();
+          let rest = sentences.slice(2).join(' ').trim();
+          let rawHighlighted = raw;
+          if (activeSuppGoal !== 'הכל') {
+            first2 = highlightGoalInHtml(first2, activeSuppGoal);
+            rest = highlightGoalInHtml(rest, activeSuppGoal);
+            rawHighlighted = highlightGoalInHtml(raw, activeSuppGoal);
+          }
           const uid = 'desc-' + p.id;
           if (rest) {
             return `<div class="card-desc">${first2}</div>
                     <div class="card-desc-extra" id="${uid}-extra">${rest}</div>
                     <button class="card-read-more" onclick="toggleDesc('${uid}',this)">קרא עוד ↓</button>`;
           }
-          return `<div class="card-desc">${raw}</div>`;
+          return `<div class="card-desc">${rawHighlighted}</div>`;
         })()}
         <div class="card-actions">
           ${p.sizes && p.sizes.length > 1
