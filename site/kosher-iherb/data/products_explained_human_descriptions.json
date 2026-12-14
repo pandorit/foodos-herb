@@ -13353,5 +13353,25 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nca/nca38683/v/30.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-craft-kids-fiber-gummies-sugar-free-mixed-berry-120-gummies/141022?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 63.23
+  },
+  {
+    "conf": "גבוהה",
+    "tags": [],
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "available": true,
+    "cat": "דבש",
+    "id": 954,
+    "name": "Comvita, Manuka Honey, UMF 5+, MGO 83+, 8.8 oz (250 g)",
+    "url": "https://il.iherb.com/pr/comvita-manuka-honey-umf-5-mgo-83-8-8-oz-250-g/88565",
+    "desc": "דבש מנוקה גולמי ולא מפוסטר מניו זילנד, UMF 5+ / MGO 83+. כשרות OU, כמתואר במפורש על גבי האריזה. שימו לב: iHerb מציגים את המחיר הסופי (לאחר הנחה) רק בעגלת הקניות, בהתאם למדיניות היצרן.",
+    "cert": "OU",
+    "brand": "Comvita",
+    "nameHe": "דבש מנוקה גולמי, UMF 5+",
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cmv/cmv00110/v/49.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/comvita-manuka-honey-umf-5-mgo-83-8-8-oz-250-g/88565?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 85.79
   }
 ]
