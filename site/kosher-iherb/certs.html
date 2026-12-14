@@ -471,6 +471,55 @@
       line-height: 1.6;
     }
 
+    /* ── MEHADRIN SECTION ── */
+    .mehadrin-section {
+      padding: 5rem 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .mehadrin-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .mehadrin-lead {
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      max-width: 720px;
+      margin-bottom: 3rem;
+    }
+    .mehadrin-lead .mehadrin-inline-badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE;
+      font-size: 0.78rem; font-weight: 700; padding: 1px 9px; border-radius: 999px;
+    }
+    .mehadrin-agencies {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.6rem;
+    }
+    .mehadrin-card {
+      background: #FAF5FF;
+      border-right: 3px solid #A855F7;
+      padding: 1.5rem 1.7rem;
+    }
+    .mehadrin-card-name {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #6B21A8;
+      margin-bottom: 0.5rem;
+    }
+    .mehadrin-card-text {
+      font-size: 0.84rem;
+      color: var(--text-mid);
+      line-height: 1.75;
+      margin-bottom: 0.6rem;
+    }
+    .mehadrin-card-text:last-child { margin-bottom: 0; }
+    .mehadrin-card-text strong { color: var(--text); }
+
     /* ── CERT CARDS GRID ── */
     .certs-section {
       padding: 5rem 0 6rem;
@@ -787,6 +836,7 @@
       .tiers-compare { grid-template-columns: 1fr; }
       .tier-col-national { border-left: none; border-bottom: 1px solid var(--border); }
       .cert-cards-grid { grid-template-columns: repeat(2, 1fr); }
+      .mehadrin-agencies { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
       .cert-cards-grid { grid-template-columns: 1fr; }
@@ -1011,6 +1061,28 @@
           <span class="tier-stamp">Kehilla</span>
         </div>
         <p class="tier-desc">גופים אורתודוקסים עם פעילות ותיקה, חברות ב-AKO ונוכחות ברשימת ה-cRc. מתמחים לרוב בתחום גיאוגרפי או ענפי מסוים.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MEHADRIN SECTION ── -->
+<section class="mehadrin-section">
+  <div class="mehadrin-inner">
+    <div class="section-label">שכבת הידור נוספת</div>
+    <h2 class="standards-heading">מה זה<br><em>מהדרין</em>?</h2>
+    <p class="mehadrin-lead">חלק מהמוצרים באתר נושאים, בנוסף לכשרות הבסיסית שלהם (OU, OK וכדומה), גם חותמת כשרות נוספת מבד"ץ או מרב קהילה ספציפי, שאינה מופיעה בשדה הכשרות הכללי של היצרן אלא מוטבעת בפועל על האריזה. זוהי שכבת הידור נוספת, לא תחליף לכשרות הבסיסית. באתר היא מסומנת בתג הסגול <span class="mehadrin-inline-badge">⭐ מהדרין</span> וניתנת לסינון נפרד בכל קטגוריה.</p>
+    <div class="mehadrin-agencies">
+      <div class="mehadrin-card">
+        <div class="mehadrin-card-name">הרב מנחם מאיר וייסמנדל (ניטרא מונסי)</div>
+        <p class="mehadrin-card-text">אב"ד קהילת "תורת חסד" (ניטרא) במונסי, ניו יורק. מוכר ומאושר על ידי הרבנות הראשית לישראל כגוף מוסמך לאישור ייבוא מוצרי מזון, ומופיע ברשימת הכשרויות הבינלאומיות המומלצות של אתר הכשרות הישראלי "כושרות".</p>
+        <p class="mehadrin-card-text">מופיע גם ברשימת סוכנויות הכשרות המומלצות (Acceptable Kashrus Agencies) הרשמית של ה-cRc תחת השם "Rabbi Menachem Meir Weissmandel", מונסי, ניו יורק, בדירוג Recommended, אותה הרשימה שעליה מבוססים הסטנדרטים של האתר שלנו.</p>
+        <p class="mehadrin-card-text"><strong>באתר שלנו:</strong> מופיע לצד ה-OU על כל קטלוג התוספים הלעיסים לילדים של מותג VitaWorks.</p>
+      </div>
+      <div class="mehadrin-card">
+        <div class="mehadrin-card-name">הרב שלמה צבי שטרן (דברצינר רב)</div>
+        <p class="mehadrin-card-text">אב"ד קהילת "יסודי התורה" (דברצין) בבורו פארק, ברוקלין, ממשיך דרכו של אביו הרב משה שטרן זצ"ל (בעל שו"ת "באר משה"). מופיע ברשימת סוכנויות הכשרות המומלצות (Acceptable Kashrus Agencies) של ה-cRc, ועד הכשרות של שיקגו.</p>
+        <p class="mehadrin-card-text"><strong>באתר שלנו:</strong> מופיע לצד ה-OU בחלק ממוצרי מותג Zahler.</p>
       </div>
     </div>
   </div>

@@ -194,6 +194,7 @@
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
     .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
+    .mehadrin-badge-abs { position: absolute; bottom: 8px; left: 8px; display: inline-flex; align-items: center; gap: 2px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.6rem; font-weight: 700; padding: 2px 6px; border-radius: var(--radius-pill); max-width: 70%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; z-index: 2; }
     .goal-highlight { background: var(--teal-light); color: var(--teal-dark); font-weight: 700; padding: 1px 3px; border-radius: 4px; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-top-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; }
@@ -708,6 +709,14 @@
   function certIconImg(cert, cls) {
     const src = certImages[cert];
     return src ? `<img src="${src}" class="${cls}" alt="" loading="lazy" onerror="this.remove()">` : '';
+  }
+
+  function mehadrinShort(agency) {
+    if (!agency) return '';
+    if (agency.includes('העדה החרדית')) return 'בד"ץ העדה';
+    if (agency.includes('וייסמנדל')) return 'הרב וייסמנדל';
+    if (agency.includes('שטרן')) return 'הרב שטרן';
+    return agency;
   }
 
   // תיאורים מיוחדים לקטגוריות — נטענים מ-content.json, עם ברירת מחדל מקומית
@@ -1551,6 +1560,7 @@
           : ''}
         <span class="card-emoji" style="${p.img ? 'display:none' : ''}">${emoji}</span>
         <a href="cert.html?c=${encodeURIComponent(p.cert||'')}" class="cert-badge-abs" style="background:${cc}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-badge-icon')}${p.cert}</a>
+        ${p.mehadrinAgency ? `<span class="mehadrin-badge-abs" title="${p.mehadrinAgency}">⭐ ${mehadrinShort(p.mehadrinAgency)}</span>` : ''}
         ${p.available === false ? '<span class="badge-unavailable">אזל מהמלאי</span>' : ''}
         <button class="card-like-btn" id="like-${p.id}" onclick="event.stopPropagation();toggleLike(${p.id},this)" title="אהבנו ומכירים">
           <svg viewBox="0 0 24 24"><path class="heart-fill" d="M12 21C12 21 3 14.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.81 13 5.08C14.09 3.81 15.76 3 17.5 3C20.58 3 23 5.42 23 8.5C23 14.5 12 21 12 21Z"/></svg>
