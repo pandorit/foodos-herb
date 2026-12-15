@@ -2081,7 +2081,7 @@
         return `<button class="pill pill-sm${activeCert==='הכל'?' active':''}" onclick="setCert(this,'הכל')">הכל</button>`;
       }
       return `<a class="pill pill-sm" href="cert.html?c=${encodeURIComponent(c)}">${certIconImg(c, 'pill-cert-icon')}${c}</a>`;
-    }).join('');
+    }).join('') + `<a class="pill pill-sm" href="mehadrin.html" style="background:#F3E8FF;color:#6B21A8;border-color:#D8B4FE;">⭐ מהדרין</a>`;
     const sel = document.getElementById('cert-select');
     if (sel) {
       sel.innerHTML = certs.map(c =>

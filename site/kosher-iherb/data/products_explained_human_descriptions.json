@@ -14134,7 +14134,7 @@
     "id": 989,
     "name": "Zahler, Chapter One, Magnesium Gummies, Apple, 60 Gummies (50 mg per Gummy)",
     "url": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-apple-60-gummies-50-mg-per-gummy/110930",
-    "desc": "סוכריות מגנזיום בטעם תפוח לילדים ומבוגרים שמתקשים בבליעת כדורים. כשרות OU, פרווה.",
+    "desc": "סוכריות מגנזיום בטעם תפוח לילדים ומבוגרים שמתקשים בבליעת כדורים. כשרות OU, ובנוסף הכשר מהדרין מבד\"ץ (הרב שלמה צבי שטרן), פרווה.",
     "cert": "OU",
     "cat": "תוספי תזונה",
     "conf": "גבוהה",
@@ -14150,7 +14150,11 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah04125/l/48.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-apple-60-gummies-50-mg-per-gummy/110930?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 81.18,
-    "available": true
+    "available": true,
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah04125/l/50.jpg"
+    ]
   },
   {
     "id": 990,
