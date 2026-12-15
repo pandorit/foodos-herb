@@ -11734,7 +11734,9 @@
   },
   {
     "conf": "גבוהה",
-    "tags": [],
+    "tags": [
+      "קטו"
+    ],
     "_descStatus": "approved",
     "certVerified": true,
     "_certVerified": true,
@@ -13648,7 +13650,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "קטו"
+    ],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00612/l/60.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-stevia-sweetener-100-packets/106280?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 47.24,
@@ -13674,7 +13678,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00632/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-xylitol-honey-sweetener-14-oz-414-ml/123598?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 52.05,
@@ -13700,7 +13706,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00631/l/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-xylitol-confection-sweetener-14-oz-397-g/106068?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 41.98,
@@ -13726,7 +13734,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63829/l/2.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-stevia-with-allulose-16-oz-453-g/132686?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 51.2,
@@ -13778,7 +13788,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "קטו"
+    ],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63823/l/16.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-pure-raw-stevia-sweetener-4-oz-113-g/138804?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 157.28,
@@ -13804,10 +13816,178 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00602/l/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-all-natural-erythritol-sweetener-1-lb-453-g/106075?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 40.08,
+    "available": true
+  },
+  {
+    "id": 977,
+    "name": "Health Garden, Chocolate Chips, Sugar-Free, 8 oz (227 g)",
+    "url": "https://il.iherb.com/pr/health-garden-chocolate-chips-sugar-free-8-oz-227-g/132687",
+    "desc": "שוקולד צ׳יפס ללא סוכר, ממותק באלולוז ומונק פרוט במקום סוכר, לאפייה וקינוחים. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה, ללא גלוטן.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg98696/l/3.jpg"
+    ],
+    "cat": "אפייה",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "longDesc": "שוקולד צ׳יפס זה מיועד להחליף שוקולד צ׳יפס רגיל במתכוני אפייה, אך ממותק באלולוז ותמצית מונק פרוט במקום סוכר, כך שהוא מתאים לדיאטה דלת פחמימות או קטוגנית מבלי לוותר על טעם השוקולד באפייה ביתית.\n\nכדאי לדעת: כמו שוקולד צ׳יפס רגיל, זהו עדיין מוצר עתיר שומן וקלוריות יחסית (לא אפס קלוריות); ה\"ללא סוכר\" מתייחס לסוכר רגיל בלבד, לא להיעדר קלוריות.\n\nרעיונות לשימוש: להוסיף לבלילת עוגיות או מאפינס, לפזר מעל יוגורט או גלידה ללא סוכר, או לקינוח חטיף אנרגיה ביתי.",
+    "descNew": "שוקולד צ׳יפס ללא סוכר, ממותק באלולוז ומונק פרוט, לאפייה וקינוחים. כשרות OU, פרווה.",
+    "nameHe": "שוקולד צ׳יפס ללא סוכר",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "קטו",
+      "ללא גלוטן"
+    ],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg98696/l/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-chocolate-chips-sugar-free-8-oz-227-g/132687?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 49.77,
+    "available": true
+  },
+  {
+    "id": 978,
+    "name": "Health Garden, Allulose, 40 oz (113.4 g)",
+    "url": "https://il.iherb.com/pr/health-garden-allulose-40-oz-113-4-g/162506",
+    "desc": "אלולוז טהור, סוכר נדיר שכמעט ואינו נספג בגוף, אפס קלוריות ואפס השפעה על סוכר בדם, באריזה חסכונית גדולה. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg98631/l/3.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "longDesc": "זוהי גרסת האריזה הגדולה (40 oz) של אלולוז Health Garden, אותו סוכר נדיר שנמצא בכמויות זעירות בפירות כמו תאנים וצימוקים, בעל טעם קרוב מאוד לסוכר רגיל אך כמעט ואינו נספג בגוף ולכן אפס קלוריות.\n\nכדאי לדעת: אריזת ה-40 oz משתלמת יותר ליחידת משקל ממוצרי האלולוז הקטנים של אותו מותג, ומתאימה למי שמשתמש בכמות גדולה באפייה סדירה.\n\nרעיונות לשימוש: להחליף 1 1/3 כוס אלולוז בכל כוס סוכר במתכון, להמתיק משקאות חמים וקרים, או לקרמול תחתית עוגות וקינוחים כמו סוכר רגיל.",
+    "descNew": "אלולוז טהור באריזה חסכונית גדולה, אפס קלוריות ואפס השפעה על סוכר בדם. כשרות OU, פרווה.",
+    "nameHe": "אלולוז טהור, אריזה גדולה",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg98631/l/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-allulose-40-oz-113-4-g/162506?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 101.06,
+    "available": true
+  },
+  {
+    "id": 979,
+    "name": "Health Garden, All Natural Birch Xylitol Sweetener, 50 Packets, 0.21 oz (6 g) Each",
+    "url": "https://il.iherb.com/pr/health-garden-all-natural-birch-xylitol-sweetener-50-packets-0-21-oz-6-g-each/123592",
+    "desc": "קסיליטול מעץ ליבנה (birch) בשקיקים נוחים למדידה חד-פעמית, אידיאלי לקפה, תה או נסיעות. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה, מתאים לתזונת קטו ופליאו.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00607/l/45.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "longDesc": "קסיליטול הוא תחליף סוכר אחד-לאחד שנמס ונשפך כמו סוכר רגיל, ונמכר כאן בשקיקים קטנים נוחים לנשיאה, לקפה או תה מחוץ לבית בלי לשאת שקית שלמה.\n\nכדאי לדעת: קסיליטול רעיל לכלבים ויש לשמור הרחק מהישג ידם; בכמויות גדולות הוא עלול לגרום לאי-נוחות עיכולית אצל חלק מהאנשים.\n\nרעיונות לשימוש: להמתקת קפה ותה בנסיעה, לקחת איתך לעבודה או לפעילות ספורט, או כתחליף סוכר מהיר בכל מקום.",
+    "descNew": "קסיליטול מעץ ליבנה בשקיקים נוחים למדידה חד-פעמית, אידיאלי לקפה, תה או נסיעות. כשרות OU, פרווה.",
+    "nameHe": "קסיליטול, 50 שקיקים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00607/l/45.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-all-natural-birch-xylitol-sweetener-50-packets-0-21-oz-6-g-each/123592?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 41.27,
+    "available": true
+  },
+  {
+    "id": 980,
+    "name": "Health Garden, Monk Fruit With Erythritol Cubes, 48 Cubes, 7.62 oz (216 g)",
+    "url": "https://il.iherb.com/pr/health-garden-monk-fruit-with-erythritol-cubes-48-cubes-7-62-oz-216-g/155111",
+    "desc": "קוביות מונק פרוט עם אריתריטול, נוחות למדידה אחידה בקפה או תה, אפס קלוריות. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה, קיטו.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63879/l/17.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "tags": [
+      "קטו"
+    ],
+    "longDesc": "זוהי גרסת ה\"קוביות\" של ממתיק מונק פרוט עם אריתריטול: כל קובייה בודדת מהווה מנה קבועה וקלה למדידה, נוחה יותר מכפית נוזלית או מדידת אבקה בכוס, במיוחד לקפה או תה.\n\nכדאי לדעת: קוביה בודדת שווה בדרך כלל בערך כפית סוכר במתיקות; בקפה חזק או תה כהה מומלץ להתחיל בקובייה אחת ולהוסיף לפי הטעם.\n\nרעיונות לשימוש: להמיס קובייה אחת בכוס קפה או תה חם, לקחת כמה קוביות לנסיעה או לעבודה, או להוסיף לבלילת אפייה כשנדרשת מדידה מדויקת.",
+    "descNew": "קוביות מונק פרוט עם אריתריטול, נוחות למדידה אחידה בקפה או תה, אפס קלוריות. כשרות OU, פרווה, קיטו.",
+    "nameHe": "מונק פרוט עם אריתריטול, קוביות",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63879/l/16.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-monk-fruit-with-erythritol-cubes-48-cubes-7-62-oz-216-g/155111?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 39.57,
+    "available": true
+  },
+  {
+    "id": 981,
+    "name": "Health Garden, 100% Pure Allulose, Zero Calorie Sweetener, 11.5 oz (326 g)",
+    "url": "https://il.iherb.com/pr/health-garden-100-pure-allulose-zero-calorie-sweetener-11-5-oz-326-g/155112",
+    "desc": "אלולוז טהור בצורה נוזלית/סירופית, אפס קלוריות ואפס השפעה על סוכר בדם, טבעוני. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה, קיטו.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63890/l/8.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "tags": [
+      "קטו",
+      "טבעוני"
+    ],
+    "longDesc": "בשונה ממוצרי האלולוז באבקה, זהו אלולוז בצורה נוזלית/סירופית, נוח במיוחד להמסה מיידית במשקאות קרים וחמים בלי גבישים שלא נמסים. אותו סוכר נדיר שכמעט ואינו נספג בגוף, ולכן אפס קלוריות.\n\nכדאי לדעת: המוצר עלול להתגבש בבקבוק עם הזמן; במקרה כזה מומלץ לחמם את הבקבוק במים פושרים כדי להחזיר אותו לנוזל.\n\nרעיונות לשימוש: להמתקת קפה קר או שייק בלי צורך בערבוב ממושך, לציפוי פנקייק או וופל, או כבסיס נוזלי לרטבי סלט ביתיים ללא סוכר.",
+    "descNew": "אלולוז טהור בצורה נוזלית, אפס קלוריות, טבעוני. כשרות OU, פרווה.",
+    "nameHe": "אלולוז נוזלי טהור",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63890/l/8.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-100-pure-allulose-zero-calorie-sweetener-11-5-oz-326-g/155112?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 36.3,
+    "available": true
+  },
+  {
+    "id": 982,
+    "name": "Health Garden, Sugarless, Plant Based Sugar Alternative, 16 oz (453 g)",
+    "url": "https://il.iherb.com/pr/health-garden-sugarless-plant-based-sugar-alternative-16-oz-453-g/106076",
+    "desc": "תחליף סוכר מבוסס צמחים (סטיביה ואריתריטול), אפס קלוריות, נמדד כוס תמורת כוס בדיוק כמו סוכר רגיל. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה, בטוח לסוכרתיים.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00613/l/11.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "tags": [
+      "ללא גלוטן"
+    ],
+    "longDesc": "שילוב של עלי סטיביה ואריתריטול היוצר תחליף סוכר נמדד כוס תמורת כוס, בדיוק כמו סוכר רגיל, בלי צורך בהמרות או חישובים. אפס קלוריות, אפס השפעה על סוכר בדם ובלי טעם לוואי מריר.\n\nכדאי לדעת: בשל האריתריטול, שימוש בכמות גדולה מאוד עלול לגרום לאי-נוחות עיכולית קלה אצל חלק מהאנשים; מומלץ להתחיל בכמות מתונה.\n\nרעיונות לשימוש: להחליף 1:1 בכל מתכון אפייה שדורש סוכר, להמתקת קפה ותה, או פיזור ישיר על פירות ודגני בוקר.",
+    "descNew": "תחליף סוכר מבוסס צמחים, אפס קלוריות, נמדד כוס תמורת כוס כמו סוכר. כשרות OU, פרווה.",
+    "nameHe": "תחליף סוכר מבוסס צמחים (סטיביה ואריתריטול)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00613/l/10.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-sugarless-plant-based-sugar-alternative-16-oz-453-g/106076?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 49.75,
     "available": true
   }
 ]
