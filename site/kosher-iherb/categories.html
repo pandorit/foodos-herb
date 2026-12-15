@@ -273,6 +273,7 @@
       <a href="category.html?cat=protein-products">מוצרי חלבון</a>
       <a href="category.html?cat=supplements">תוספי תזונה</a>
       <a href="category.html?cat=kitchen-tools">כלי מטבח</a>
+      <a href="mehadrin.html" style="color:#A855F7;font-weight:700;">⭐ מהדרין <span style="font-weight:400;opacity:.7">/ Mehadrin</span></a>
     </div>
   </div>
 </div>
@@ -394,6 +395,9 @@
     { title: 'למטבח עצמו', note: 'לא אוכלים את זה, אבל המטבח לא עובד בלעדיו.', cats: [
       {heb:'מטבח', slug:'kitchen', icon:'🧽'},
     ]},
+    { title: 'שכבת הידור נוספת', note: 'מוצרים עם הכשר מהדרין נוסף מבד"ץ ספציפי, מעבר לכשרות הבסיסית.', cats: [
+      {heb:'מהדרין', en:'Mehadrin', href:'mehadrin.html', icon:'⭐', countKey:'__MEHADRIN__'},
+    ]},
   ];
 
   function esc(s) { const d = document.createElement('div'); d.textContent = s == null ? '' : s; return d.innerHTML; }
@@ -425,6 +429,7 @@
       const cats = Array.isArray(p.cat) ? p.cat : [p.cat];
       cats.filter(Boolean).forEach(c => { counts[c] = (counts[c] || 0) + 1; });
     });
+    counts.__MEHADRIN__ = allProducts.filter(p => p.mehadrinAgency).length;
 
     const totalCats = GROUPS.reduce((n, g) => n + g.cats.length, 0);
     const heroCount = document.getElementById('hero-count');
@@ -440,13 +445,15 @@
         <p class="pantry-group-note">${esc(group.note)}</p>
         <div class="pantry-rows">
           ${group.cats.map(c => {
-            const n = counts[c.heb] || 0;
+            const n = counts[c.countKey || c.heb] || 0;
             const desc = catDescriptions[c.heb] || '';
-            return `<a class="pantry-row" href="category.html?cat=${encodeURIComponent(c.slug)}">
+            const href = c.href || `category.html?cat=${encodeURIComponent(c.slug)}`;
+            const name = c.en ? `${esc(c.heb)} <span style="opacity:.6;font-size:.85em">/ ${esc(c.en)}</span>` : esc(c.heb);
+            return `<a class="pantry-row" href="${href}">
               <span class="pantry-row-icon">${c.icon}</span>
               <span class="pantry-row-main">
                 <span class="pantry-row-top">
-                  <span class="pantry-row-name">${esc(c.heb)}</span>
+                  <span class="pantry-row-name">${name}</span>
                   <span class="pantry-row-count">${n} מוצרים</span>
                 </span>
                 <span class="pantry-row-desc">${esc(desc)}</span>
