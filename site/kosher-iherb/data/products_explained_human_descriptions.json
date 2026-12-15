@@ -13397,5 +13397,27 @@
     "affiliateUrl": "https://il.iherb.com/pr/gurunanda-natural-oil-pulling-oral-rinse-farmed-mint-16-fl-oz-473-ml/142893?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
     "priceILS": 108.85
+  },
+  {
+    "id": 962,
+    "name": "Tom's of Maine, Antiplaque & Whitening Toothpaste, Fluoride Free, Peppermint, 2 Count, 4.5 oz (127 g) Each",
+    "url": "https://il.iherb.com/pr/tom-s-of-maine-antiplaque-whitening-toothpaste-fluoride-free-peppermint-2-count-4-5-oz-127-g-each/158473",
+    "desc": "משחת שיניים ללא פלואוריד, נגד רובד וטיפוח הלבנה, בטעם מנטה, מבית Tom's of Maine. מתאימה למי שמעדיף משחת שיניים עם רכיבים טבעיים יותר וללא פלואוריד, לצד טיפול נגד רובד שיניים והלבנה עדינה. כשרות OU.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Tom's of Maine",
+    "longDesc": "Tom's of Maine היא מותג ותיק שמתמחה במוצרי טיפוח פה וגוף המבוססים על רכיבים טבעיים, ללא צבעי מאכל סינתטיים וללא חומרים מסוימים שנפוצים במשחות שיניים מסחריות רגילות. הגרסה הזו היא ללא פלואוריד, רלוונטית למי שמעדיף טיפול מבוסס מינרלים טבעיים אחרים (כמו סידן וסיליקה) לניקוי ולהברקה.\n\nכדאי לדעת: לא כל רופא/ת שיניים ממליץ/ה לוותר על פלואוריד, במיוחד אצל ילדים או אנשים עם נטייה לעששת. אם יש שאלה לגבי התאמה אישית, כדאי להתייעץ לפני מעבר קבוע למשחה ללא פלואוריד.\n\nטיפים לשימוש:\n• שימוש פעמיים ביום כמשחת שיניים רגילה\n• מגיע בשני יחידות (2 Count) לכלכלה ביתית\n• מתאים כאופציה טבעית יותר למי שכבר משתמש בשאר מוצרי המותג",
+    "descNew": "משחת שיניים ללא פלואוריד, נגד רובד וטיפוח הלבנה, בטעם מנטה, מבית Tom's of Maine. אופציה טבעית למי שמעדיף לוותר על פלואוריד. כשרות OU.",
+    "nameHe": "משחת שיניים ללא פלואוריד, מנטה",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tom/tom01376/l/22.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/tom-s-of-maine-antiplaque-whitening-toothpaste-fluoride-free-peppermint-2-count-4-5-oz-127-g-each/158473?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "available": true,
+    "priceILS": 56.18
   }
 ]
