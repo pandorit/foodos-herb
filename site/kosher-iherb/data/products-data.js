@@ -3643,6 +3643,7 @@ window.FOODOS_PRODUCTS = [
     "desc": "מולטי-ויטמין לאנרגיה של Zahler, מותג תוספים יהודי-אמריקאי ותיק. ללא גלוטן וחלב. כשרות OU-D, בנוסף הכשר מהדרין של הרב שלמה צבי שטרן (דברצינר רב), כמתואר במפורש על גבי האריזה.",
     "cert": "OU-D",
     "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": ["https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08230/l/39.jpg"],
     "cat": "תוספי תזונה",
     "conf": "גבוהה",
     "brand": "Zahler",
