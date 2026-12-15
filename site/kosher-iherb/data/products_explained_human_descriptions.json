@@ -13757,5 +13757,57 @@
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-date-syrup-16-oz-453-g/146654?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 45.88,
     "available": true
+  },
+  {
+    "id": 975,
+    "name": "Health Garden, Pure Raw Stevia Sweetener, 4 oz (113 g)",
+    "url": "https://il.iherb.com/pr/health-garden-pure-raw-stevia-sweetener-4-oz-113-g/138804",
+    "desc": "תמצית סטיביה טהורה וריכוזית (Rebaudioside A בלבד, ללא מוספים), אפס קלוריות. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה, ללא גלוטן.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63823/l/16.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "longDesc": "בשונה ממוצרי הסטיביה המעורבבים עם אריתריטול או אלולוז לנוחות מדידה, זהו ריכוז טהור של תמצית עלי סטיביה (Rebaudioside A) ללא שום תוסף נפח. המשמעות: המתיקות חזקה הרבה יותר ליחידת נפח, ולכן נדרשת כמות קטנה מאוד (כף אחת שווה בקירוב כוס סוכר).\n\nכדאי לדעת: בגלל הריכוז הגבוה, קל מאוד להגזים בכמות ולקבל טעם לוואי מריר; מומלץ למדוד בזהירות ולהתחיל מכמות קטנה מהמצופה.\n\nרעיונות לשימוש: להמתקת משקאות ושייקים בכמות זעירה, לאפייה בשילוב עם נפח (כמו אלולוז) כדי לשמור על מרקם, ולמי שרוצה שליטה מרבית בכמות הממתיק ללא מרכיבים נוספים.",
+    "descNew": "תמצית סטיביה טהורה וריכוזית, אפס קלוריות, ללא תוספי נפח. כשרות OU, פרווה.",
+    "nameHe": "סטיביה טהורה וריכוזית",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg63823/l/16.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-pure-raw-stevia-sweetener-4-oz-113-g/138804?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 157.28,
+    "available": true
+  },
+  {
+    "id": 976,
+    "name": "Health Garden, All-Natural Erythritol Sweetener, 1 lb (453 g)",
+    "url": "https://il.iherb.com/pr/health-garden-all-natural-erythritol-sweetener-1-lb-453-g/106075",
+    "desc": "אריתריטול טהור, ממתיק טבעי שנמדד כמעט כמו סוכר (1 1/3 כוס אריתריטול = כוס סוכר), אפס קלוריות ואינו מעלה סוכר בדם. כשרות OU, ובנוסף הכשר מהדרין של בד\"ץ שיכון סקווירא (NSK), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "בד\"ץ שיכון סקווירא (ניו סקוור, NSK)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00602/l/11.jpg"
+    ],
+    "cat": "ממתיקים ומוצרים ללא סוכר",
+    "conf": "גבוהה",
+    "brand": "Health Garden",
+    "longDesc": "אריתריטול הוא סוכר אלכוהול שנוצר באופן טבעי בפירות וירקות מסוימים, ונחשב לאחד הממתיקים הנוחים ביותר לאפייה: הוא נמס ונשפך כמו סוכר רגיל, ולכן מתאים להחלפה כמעט ישירה במתכונים (ביחס של כ-1 1/3 כוס אריתריטול לכל כוס סוכר).\n\nכדאי לדעת: בשונה מסוכרי אלכוהול אחרים (כמו קסיליטול וסורביטול), אריתריטול נספג כמעט ולא מתפרק על ידי חיידקי המעיים, ולכן לרוב אינו גורם לאי-נוחות עיכולית גם בכמויות גדולות יחסית, אך רגישות אישית משתנה.\n\nרעיונות לשימוש: להחליף 1:1 (עם התאמה קלה בכמות) בכל מתכון אפייה, להמתיק קפה ותה, או לפזר ישירות על פירות ודגני בוקר.",
+    "descNew": "אריתריטול טהור, ממתיק טבעי שנמדד כמעט כמו סוכר, אפס קלוריות. כשרות OU, פרווה.",
+    "nameHe": "אריתריטול טבעי",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hlg/hlg00602/l/10.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/health-garden-all-natural-erythritol-sweetener-1-lb-453-g/106075?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 40.08,
+    "available": true
   }
 ]
