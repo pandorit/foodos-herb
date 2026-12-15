@@ -139,6 +139,9 @@
     .card-emoji { font-size: 4rem; filter: drop-shadow(0 4px 8px rgba(0,0,0,.08)); }
     .cert-badge-abs { position: absolute; top: 10px; left: 10px; font-size: 0.58rem; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill); color: white; display: inline-flex; align-items: center; gap: 4px; }
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
+    .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
+    .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
+    .mehadrin-badge-abs { position: absolute; bottom: 8px; left: 8px; display: inline-flex; align-items: center; gap: 2px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.6rem; font-weight: 700; padding: 2px 6px; border-radius: var(--radius-pill); max-width: 70%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; z-index: 2; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-cat-txt { font-size: 0.68rem; font-weight: 600; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
     .card-cat-txt a { color: inherit; }
@@ -407,6 +410,15 @@
   let CATEGORY_SLUGS = {}; // שם קטגוריה בעברית -> slug אנגלי
   function catSlug(heb) { return CATEGORY_SLUGS[heb] || encodeURIComponent(heb); }
 
+  function mehadrinShort(agency) {
+    if (!agency) return '';
+    if (agency.includes('העדה החרדית')) return 'העדה החרדית';
+    if (agency.includes('וייסמנדל')) return 'הרב וייסמנדל';
+    if (agency.includes('שטרן')) return 'הרב שטרן';
+    if (agency.includes('סקווירא')) return 'NSK';
+    return agency;
+  }
+
   async function init() {
     const params = new URLSearchParams(location.search);
     const brandName = params.get('b') || '';
@@ -544,10 +556,13 @@
               : ''}
             <span class="card-emoji" style="${p.img ? 'display:none' : ''}">${emoji}</span>
             <a href="cert.html?c=${encodeURIComponent(p.cert||'')}" class="cert-badge-abs" style="background:${cc}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-badge-icon')}${p.cert}</a>
+            ${p.mehadrinAgency ? `<span class="mehadrin-badge-abs" title="${p.mehadrinAgency}">⭐ ${mehadrinShort(p.mehadrinAgency)}</span>` : ''}
             ${p.available === false ? '<span class="badge-unavailable">אזל מהמלאי</span>' : ''}
           </div>
           <div class="card-body">
             <div class="card-cat-txt"><a href="category.html?cat=${catSlug(cat)}">${cat}</a></div>
+            ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
+            ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
             ${p.nameHe ? `<div class="card-name">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
             ${p.priceILS ? `<div class="card-price">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</div>` : ''}
             <div class="card-desc">${(p.descNew||p.desc||'').replace(/\s*—\s*/g, ', ')}</div>
