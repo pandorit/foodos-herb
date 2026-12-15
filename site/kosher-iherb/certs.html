@@ -494,11 +494,20 @@
       background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE;
       font-size: 0.78rem; font-weight: 700; padding: 1px 9px; border-radius: 999px;
     }
+    .mehadrin-lead a { color: #A855F7; font-weight: 700; }
     .mehadrin-agencies {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr 1fr 1fr;
       gap: 1.6rem;
     }
+    .mehadrin-cta-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 2rem;
+      background: #A855F7; color: #fff; font-weight: 700; font-size: 0.9rem;
+      padding: 12px 22px; border-radius: var(--radius-pill);
+      transition: background .15s;
+    }
+    .mehadrin-cta-btn:hover { background: #6B21A8; }
     .mehadrin-card {
       background: #FAF5FF;
       border-right: 3px solid #A855F7;
@@ -1071,8 +1080,13 @@
   <div class="mehadrin-inner">
     <div class="section-label">שכבת הידור נוספת</div>
     <h2 class="standards-heading">מה זה<br><em>מהדרין</em>?</h2>
-    <p class="mehadrin-lead">חלק מהמוצרים באתר נושאים, בנוסף לכשרות הבסיסית שלהם (OU, OK וכדומה), גם חותמת כשרות נוספת מבד"ץ או מרב קהילה ספציפי, שאינה מופיעה בשדה הכשרות הכללי של היצרן אלא מוטבעת בפועל על האריזה. זוהי שכבת הידור נוספת, לא תחליף לכשרות הבסיסית. באתר היא מסומנת בתג הסגול <span class="mehadrin-inline-badge">⭐ מהדרין</span> וניתנת לסינון נפרד בכל קטגוריה.</p>
+    <p class="mehadrin-lead">חלק מהמוצרים באתר נושאים, בנוסף לכשרות הבסיסית שלהם (OU, OK וכדומה), גם חותמת כשרות נוספת מבד"ץ או מרב קהילה ספציפי, שאינה מופיעה בשדה הכשרות הכללי של היצרן אלא מוטבעת בפועל על האריזה. זוהי שכבת הידור נוספת, לא תחליף לכשרות הבסיסית. באתר היא מסומנת בתג הסגול <span class="mehadrin-inline-badge">⭐ מהדרין</span> וניתנת לסינון נפרד בכל קטגוריה. <a href="mehadrin.html">לכל מוצרי המהדרין שלנו במקום אחד ←</a></p>
     <div class="mehadrin-agencies">
+      <div class="mehadrin-card">
+        <div class="mehadrin-card-name">בד"ץ העדה החרדית</div>
+        <p class="mehadrin-card-text">בית הדין הצדק של העדה החרדית בירושלים, אחד מגופי ההידור הוותיקים והמחמירים ביותר בעולם הכשרות. מוכר ומקובל בכל קהילות החרדים בארץ ובעולם.</p>
+        <p class="mehadrin-card-text"><strong>באתר שלנו:</strong> מופיע לצד ה-OU על רוב קטלוג התוספים של מותג Maxi Health.</p>
+      </div>
       <div class="mehadrin-card">
         <div class="mehadrin-card-name">הרב מנחם מאיר וייסמנדל (ניטרא מונסי)</div>
         <p class="mehadrin-card-text">אב"ד קהילת "תורת חסד" (ניטרא) במונסי, ניו יורק. מוכר ומאושר על ידי הרבנות הראשית לישראל כגוף מוסמך לאישור ייבוא מוצרי מזון, ומופיע ברשימת הכשרויות הבינלאומיות המומלצות של אתר הכשרות הישראלי "כושרות".</p>
@@ -1085,6 +1099,7 @@
         <p class="mehadrin-card-text"><strong>באתר שלנו:</strong> מופיע לצד ה-OU בחלק ממוצרי מותג Zahler.</p>
       </div>
     </div>
+    <a href="mehadrin.html" class="mehadrin-cta-btn">⭐ לעמוד מוצרי המהדרין המלא ←</a>
   </div>
 </section>
 
