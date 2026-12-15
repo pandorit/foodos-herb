@@ -833,6 +833,7 @@
     { key: 'בריאות כבד', test: t => /milk thistle|כרכום הבר|\bliver\b|\bכבד\b/i.test(t) },
     { key: 'בריאות עצמות', test: t => /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i.test(t) },
     { key: 'איזון סוכר בדם', test: t => /berberine|ברברין|blood sugar|רמות סוכר/i.test(t) },
+    { key: 'בריאות השן',     test: t => /toothpaste|mouthwash|oral rinse|oil pulling|משחת שיניים|שטיפת פה|בריאות הפה|שיניים|חניכיים/i.test(t) },
   ];
   function supplementGoals(p) {
     const t = p.name + ' ' + (p.desc||'') + ' ' + (p.longDesc||'');
@@ -858,6 +859,7 @@
     'בריאות כבד': /milk thistle|כרכום הבר|\bliver\b|\bכבד\b/i,
     'בריאות עצמות': /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i,
     'איזון סוכר בדם': /berberine|ברברין|blood sugar|רמות סוכר/i,
+    'בריאות השן': /toothpaste|mouthwash|oral rinse|oil pulling|משחת שיניים|שטיפת פה|בריאות הפה|שיניים|חניכיים/i,
   };
   // עוטף את הביטוי שתאם את המטרה הנבחרת ב-<mark>, בתוך טקסט HTML שכבר בנוי (desc/longDesc).
   // לא בורח HTML בכוונה - תואם לשאר האתר, ששותל desc/longDesc כ-innerHTML גולמי בלי escaping.
