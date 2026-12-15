@@ -2421,7 +2421,7 @@ window.FOODOS_PRODUCTS = [
     "name": "Le Saunier de Camargue, Fleur de Sel, 125g",
     "url": "https://www.iherb.com/pr/le-saunier-de-camargue-fleur-de-sel-finishing-sea-salt-4-4-oz-125-g/21347",
     "desc": "פרח מלח מקאמארג שבדרום צרפת, נאסף ידנית בשיטה מסורתית בת מאות שנים. גבישים לחים ופריכים במעט, נמסים במגע עם המזון ומעניקים תיבול עדין ומורכב. השף המקצוען הצרפתי אינו מוותר עליו לפיזור אחרון על מנה.",
-    "cert": "OU-P",
+    "cert": "OU",
     "cat": "מלח",
     "conf": "גבוהה",
     "brand": "Le Saunier de Camargue",
