@@ -8271,7 +8271,8 @@
     "img": "https://s3.images-iherb.com/zah/zah08379/d/18.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-super-colostrum-20-capsules-300-mg-per-capsule/161407?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 90.58
+    "priceILS": 90.58,
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)"
   },
   {
     "id": 553,
@@ -13373,5 +13374,9 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cmv/cmv00110/v/49.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/comvita-manuka-honey-umf-5-mgo-83-8-8-oz-250-g/88565?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 85.79
+  },
+  {
+    "id": 668,
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)"
   }
 ]

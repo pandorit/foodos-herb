@@ -12468,5 +12468,31 @@ window.FOODOS_PRODUCTS = [
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-organics-women-s-multi-gummies-organic-berry-120-vegan-gummy-drops/73828?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 114.00,
     "available": true
+  },
+  {
+    "id": 960,
+    "name": "Zahler, ChildCalm, Children's Relaxation Support Formula, Fruit Punch, 60 Chewable Tablets",
+    "url": "https://www.iherb.com/pr/zahler-childcalm-children-s-relaxation-support-formula-fruit-punch-60-chewable-tablets/104514",
+    "desc": "סוכריות לעיסה לילדים בטעם פירות (Fruit Punch), לתמיכה ברוגע ובהרגעה, מבית Zahler. משלבות מגנזיום, ויטמין B6, תמצית מליסה (Lemon Balm), L-תיאנין ותמצית זעפרן (affron). כשרות OU, ובנוסף מוטבע על האריזה הכשר מהדרין נוסף בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה (\"UNDER THE STRICT SUPERVISION OF RABBI SHLOMO STERN AND THE ORTHODOX UNION\"), לא רק הסקה מהמותג."
+    ],
+    "longDesc": "פורמולת הרגעה לילדים מגיל 4+, המשלבת מגנזיום ביסגליצינאט, ויטמין B6, תמצית עלי מליסה (Lemon Balm) 200 מ\"ג, L-תיאנין 100 מ\"ג ותמצית זעפרן (affron) 28 מ\"ג, בטבליית לעיסה בטעם פירות. על גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\" - בד\"ץ הרב שלמה צבי שטרן (הדברצינר רב).\n\nכדאי לדעת: תוסף הרגעה כללי, אינו תחליף לאבחון או טיפול רפואי במצבי חרדה או קושי שינה משמעותיים אצל ילדים.",
+    "descNew": "סוכריות לעיסה לילדים בטעם פירות, לתמיכה ברוגע ובהרגעה, מבית Zahler. מגנזיום, ויטמין B6, מליסה, L-תיאנין וזעפרן. כשרות OU + בד\"ץ הרב שטרן, פרווה.",
+    "nameHe": "ChildCalm, סוכריות הרגעה לילדים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://s3.images-iherb.com/zah/zah08208/d/80.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-childcalm-children-s-relaxation-support-formula-fruit-punch-60-chewable-tablets/104514?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 130.15,
+    "available": true
   }
 ];
