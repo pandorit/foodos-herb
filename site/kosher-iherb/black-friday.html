@@ -755,7 +755,8 @@
     { key: 'טיפות',          test: p => /\bdrops?\b|טיפות/i.test(p.name) || (/extract/i.test(p.name) && /fl oz/i.test(p.name) && !/powder/i.test(p.name)) },
     { key: 'אבקה',           test: p => /\bpowder\b|אבקה/i.test(p.name) },
     { key: 'קפסולות ג\'ל רכות', test: p => /softgel/i.test(p.name) },
-    { key: 'לעיסה',          test: p => /chewable|לעיסה/i.test(p.name) },
+    { key: 'טבליות לעיסה בטעמים', test: p => /chewable|לעיסה/i.test(p.name) && /cherry|grape|berry|vanilla|orange|apple|peach|apricot|mixed fruit|natural fruit|lemon|lime|chocolate|mint|mango|strawberry|raspberry|watermelon|tropical|citrus|pineapple|coconut|banana|melon|fruit punch/i.test(p.name) },
+    { key: 'טבליות לעיסה נייטרליות', test: p => /chewable|לעיסה/i.test(p.name) },
     { key: 'קפסולות/טבליות', test: p => /capsule|caplet|tablet|קפסול|טבליה/i.test(p.name) },
   ];
   function capsuleType(p) {
