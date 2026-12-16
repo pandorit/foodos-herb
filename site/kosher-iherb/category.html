@@ -883,7 +883,7 @@
   // בודק בעיקר את השם, כי שם המוצר כמעט תמיד מציין את הצורה (Capsules/Gummies/Drops/Softgels/Powder)
   const CAPSULE_TYPES = [
     { key: 'סוכריות ג\'לי',   test: p => /gumm(y|ies)|סוכריו?ת\s*ג\'?ל?י|גומי/i.test(p.name) },
-    { key: 'טיפות',          test: p => /\bdrops?\b|טיפות/i.test(p.name) },
+    { key: 'טיפות',          test: p => /\bdrops?\b|טיפות/i.test(p.name) || (/extract/i.test(p.name) && /fl oz/i.test(p.name) && !/powder/i.test(p.name)) },
     { key: 'אבקה',           test: p => /\bpowder\b|אבקה/i.test(p.name) },
     { key: 'קפסולות ג\'ל רכות', test: p => /softgel/i.test(p.name) },
     { key: 'לעיסה',          test: p => /chewable|לעיסה/i.test(p.name) },
