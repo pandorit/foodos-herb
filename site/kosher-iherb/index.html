@@ -2187,6 +2187,16 @@
       // לא זמינים — תמיד לסוף
       const unavailDiff = (a.available === false ? 1 : 0) - (b.available === false ? 1 : 0);
       if (unavailDiff !== 0) return unavailDiff;
+      // חיפוש טקסט חופשי: מוצר ששם/קטגוריה/מותג שלו תואם למילת החיפוש קודם,
+      // מוצר שתואם רק דרך התיאור (אזכור אגבי, כמו "אבקת בצל" שמוזכרת ב"רוטב הפסטה") לסוף
+      if (q) {
+        const matchesStrong = p => {
+          const pc = (Array.isArray(p.cat) ? p.cat.join(' ') : (p.cat||'')).toLowerCase();
+          return (p.name||'').toLowerCase().includes(q) || pc.includes(q) || (p.brand||'').toLowerCase().includes(q);
+        };
+        const relDiff = (matchesStrong(a) ? 0 : 1) - (matchesStrong(b) ? 0 : 1);
+        if (relDiff !== 0) return relDiff;
+      }
       // תגית "עשיר בחלבון": מוצרים שחלבון הוא הייעוד המרכזי שלהם (קטגוריית "מוצרי חלבון") קודם,
       // מוצרים שחלבון רק מוזכר בתיאור (חטיפים, סופר-פוד וכו') לסוף
       if (activeTag === 'עשיר בחלבון') {
@@ -2443,9 +2453,7 @@
     if (!allProducts.length) return;
 
     // Lifestyle tags (סוגי תזונה)
-    const lifestylePages = {
-      'קיטו': 'keto.html',
-    };
+    const lifestylePages = {};
     const lifestyleList = document.getElementById('dd-lifestyle-list');
     if (lifestyleList) {
       lifestyleList.innerHTML = TAG_DEFS.map(t => {

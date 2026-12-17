@@ -141,6 +141,8 @@
     .brand-card:hover { border-color: var(--teal); box-shadow: var(--shadow); transform: translateY(-2px); }
     .brand-card-name { font-family: var(--serif); font-size: 0.92rem; font-weight: 700; color: var(--text); margin-bottom: 5px; }
     .brand-card-count { font-size: 0.72rem; color: var(--text-soft); }
+    .brands-more-select { grid-column: 1 / -1; width: 100%; padding: 0.7rem 1rem; border: 1.5px solid var(--border); border-radius: var(--radius); background: var(--bg-soft); color: var(--text); font-family: var(--sans); font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .brands-more-select:hover { border-color: var(--teal); }
 
     /* ── PRODUCTS SECTION ── */
     .products-section { padding: 3rem 0 5rem; }
@@ -680,14 +682,24 @@
     certProducts.forEach(p => { if(p.brand) brandCounts[p.brand] = (brandCounts[p.brand]||0) + 1; });
     const sortedBrands = [...brandSet].sort((a,b) => brandCounts[b]-brandCounts[a]);
 
-    // Render brand cards
+    // Render brand cards: המותגים הבולטים (עם הכי הרבה מוצרים) כקלפים,
+    // והשאר (כש"יש הרבה מותגים) ברשימה נפתחת כדי שלא תיווצר רשת ענקית של קלפים
     const brandsGrid = document.getElementById('brands-grid');
-    brandsGrid.innerHTML = sortedBrands.map(b =>
+    const TOP_BRAND_CARDS = 10;
+    const topBrands = sortedBrands.slice(0, TOP_BRAND_CARDS);
+    const restBrands = sortedBrands.slice(TOP_BRAND_CARDS);
+    const cardsHtml = topBrands.map(b =>
       `<a href="brand.html?b=${encodeURIComponent(b)}" class="brand-card">
         <div class="brand-card-name">${b}</div>
         <div class="brand-card-count">${brandCounts[b]} מוצרים</div>
       </a>`
-    ).join('') || '<p style="color:var(--text-soft)">לא נמצאו מותגים.</p>';
+    ).join('');
+    const restHtml = restBrands.length ? `
+      <select class="brands-more-select" onchange="if(this.value) location.href='brand.html?b='+encodeURIComponent(this.value)" style="margin-top:.75rem">
+        <option value="">עוד מותגים (${restBrands.length}) ↓</option>
+        ${restBrands.map(b => `<option value="${b.replace(/"/g,'&quot;')}">${b} (${brandCounts[b]})</option>`).join('')}
+      </select>` : '';
+    brandsGrid.innerHTML = (cardsHtml + restHtml) || '<p style="color:var(--text-soft)">לא נמצאו מותגים.</p>';
 
     // Build category filter
     const cats = ['הכל', ...[...catSet].sort((a,b) => a.localeCompare(b,'he'))];
