@@ -90,6 +90,7 @@ export async function injectProductMeta(context) {
 
     return new HTMLRewriter()
       .on('title#page-title', { element(el) { el.setInnerContent(title); } })
+      .on('link#canonical', { element(el) { el.setAttribute('href', productUrl); } })
       .on('meta#meta-description', { element(el) { el.setAttribute('content', desc); } })
       .on('meta#og-title', { element(el) { el.setAttribute('content', title); } })
       .on('meta#og-description', { element(el) { el.setAttribute('content', desc); } })

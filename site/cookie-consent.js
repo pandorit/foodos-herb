@@ -27,7 +27,7 @@
   bar.innerHTML = [
     '<div id="foodos-cc-inner">',
     '  <p>🍪 <strong>היי אתם,</strong> כדי לשפר את האתר ולהכיר טוב יותר את ההעדפות שלכם, קהילת הפודוסים בארץ ובעולם, אנחנו משתמשים בכלי מעקב וניתוח שאוספים נתונים בצורה אנונימית בלבד. נשמח אם תוכלו לאשר את הקוקיז כדי שנדע אילו מוצרים אנשים אוהבים במיוחד.',
-    '  <a href="kosher-iherb/privacy.html">מדיניות פרטיות</a></p>',
+    '  <a href="/kosher-iherb/privacy.html">מדיניות פרטיות</a></p>',
     '  <div id="foodos-cc-btns">',
     '    <button id="foodos-cc-accept">בסדר, אני בעניין</button>',
     '    <button id="foodos-cc-decline">לא תודה</button>',

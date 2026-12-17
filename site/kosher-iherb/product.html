@@ -37,6 +37,7 @@
   <title id="page-title">מוצר כשר מ-iHerb, Foodos Online</title>
   <meta id="meta-description" name="description" content="מוצר כשר מ-iHerb, נבדק ידנית על ידי קהילת פודוס. כשרות מאומתת, משלוח ישיר לישראל.">
   <meta name="robots" content="index, follow">
+  <link id="canonical" rel="canonical" href="https://online.foodos.co.il/kosher-iherb/product">
   <meta id="og-title" property="og:title" content="מוצר כשר מ-iHerb, Foodos Online">
   <meta id="og-description" property="og:description" content="מוצר כשר מ-iHerb, נבדק ידנית על ידי קהילת פודוס.">
   <meta id="og-image" property="og:image" content="">
@@ -1185,6 +1186,7 @@
       // ── Structured data (Schema.org)
       const productName = product.nameHe || product.name;
       const productUrl = 'https://online.foodos.co.il/kosher-iherb/product?id=' + product.id;
+      document.getElementById('canonical').setAttribute('href', productUrl);
       document.getElementById('product-schema').textContent = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Product",
