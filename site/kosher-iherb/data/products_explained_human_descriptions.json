@@ -8328,7 +8328,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/arthur-andrew-medical-nattovena-pure-nattokinase-4-000-fus-30-capsules/53616?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
     "priceILS": 49.01,
-    "goals": []
+    "goals": [
+      "בריאות הלב וכלי הדם"
+    ]
   },
   {
     "id": 552,
@@ -8556,7 +8558,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-omega-3-platinum-advanced-omega-3-fish-oil-2-000-mg-90-softgels/76627?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
     "priceILS": 115.34,
-    "goals": []
+    "goals": [
+      "בריאות הלב וכלי הדם"
+    ]
   },
   {
     "id": 561,
@@ -8581,7 +8585,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-chewable-omega-yums-1000-natural-fruit-110-softgels/147604?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
     "priceILS": 104.58,
-    "goals": []
+    "goals": [
+      "בריאות הלב וכלי הדם"
+    ]
   },
   {
     "id": 562,
@@ -8657,7 +8663,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-vitamin-code-gummies-coq10-strawberry-60-gummies/120245?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
     "priceILS": 67.37,
-    "goals": []
+    "goals": [
+      "בריאות הלב וכלי הדם"
+    ]
   },
   {
     "id": 565,
@@ -13228,7 +13236,8 @@
     "priceILS": 79.47,
     "goals": [
       "קשב וריכוז",
-      "הרגעה והפחתת מתח"
+      "הרגעה והפחתת מתח",
+      "בריאות הלב וכלי הדם"
     ]
   },
   {
@@ -13325,7 +13334,9 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt17006/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-cran-max-supreme-60-maxicaps/154572?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 57.33,
-    "goals": []
+    "goals": [
+      "בריאות דרכי השתן"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13423,7 +13434,9 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt14806/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-circumax-60-maxicaps/147209?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 52.34,
-    "goals": []
+    "goals": [
+      "בריאות הלב וכלי הדם"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -15089,7 +15102,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-omega-3-platinum-advanced-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/81125?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 238.14,
     "available": true,
-    "goals": []
+    "goals": [
+      "בריאות הלב וכלי הדם"
+    ]
   },
   {
     "id": 1007,
@@ -15119,7 +15134,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-prenatal-dha-300-60-softgels/76660?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 143.59,
     "available": true,
-    "goals": []
+    "goals": [
+      "תמיכה בהריון"
+    ]
   },
   {
     "id": 1008,
@@ -15181,7 +15198,9 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-total-one-prenatal-essential-once-daily-prenatal-120-capsules/76637?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 131.22,
     "available": true,
-    "goals": []
+    "goals": [
+      "תמיכה בהריון"
+    ]
   },
   {
     "id": 1010,

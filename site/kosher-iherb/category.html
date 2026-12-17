@@ -835,6 +835,9 @@
     { key: 'בריאות עצמות', test: t => /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i.test(t) },
     { key: 'איזון סוכר בדם', test: t => /berberine|ברברין|blood sugar|רמות סוכר/i.test(t) },
     { key: 'בריאות השן',     test: t => /toothpaste|mouthwash|oral rinse|oil pulling|משחת שיניים|שטיפת פה|בריאות הפה|שיניים|חניכיים/i.test(t) },
+    { key: 'בריאות הלב וכלי הדם', test: t => /\bheart\b|\bcardio|לב וכלי דם|מחזור דם|nattokinase|נאטוקינאז|coq10|קואנזים ?q ?10|omega.?3|אומגה.?3|fish oil|שמן דגים/i.test(t) },
+    { key: 'בריאות דרכי השתן', test: t => /urinary|cranberry|חמוציות|דרכי השתן/i.test(t) },
+    { key: 'תמיכה בהריון',   test: t => /prenatal|טרום.?לידת|pregnancy|הֵריון|\bהריון\b/i.test(t) },
   ];
   function supplementGoals(p) {
     // goals מתוייג-ידנית (מבוסס הבנה אמיתית של הרכיב הפעיל, לא מילות מפתח) גובר כשקיים;
@@ -864,6 +867,9 @@
     'בריאות עצמות': /\bbone\b|עצם|עצמות|vitamin k-?2|ויטמין k-?2/i,
     'איזון סוכר בדם': /berberine|ברברין|blood sugar|רמות סוכר/i,
     'בריאות השן': /toothpaste|mouthwash|oral rinse|oil pulling|משחת שיניים|שטיפת פה|בריאות הפה|שיניים|חניכיים/i,
+    'בריאות הלב וכלי הדם': /\bheart\b|\bcardio|לב וכלי דם|מחזור דם|nattokinase|נאטוקינאז|coq10|קואנזים ?q ?10|omega.?3|אומגה.?3|fish oil|שמן דגים/i,
+    'בריאות דרכי השתן': /urinary|cranberry|חמוציות|דרכי השתן/i,
+    'תמיכה בהריון': /prenatal|טרום.?לידת|pregnancy|הריון/i,
   };
   // עוטף את הביטוי שתאם את המטרה הנבחרת ב-<mark>, בתוך טקסט HTML שכבר בנוי (desc/longDesc).
   // לא בורח HTML בכוונה - תואם לשאר האתר, ששותל desc/longDesc כ-innerHTML גולמי בלי escaping.
