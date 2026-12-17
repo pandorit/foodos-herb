@@ -15007,5 +15007,302 @@
     "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-chocolate-lovers-variety-12-bars-1-6-oz-45-g-each/151466?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 109.98,
     "available": true
+  },
+  {
+    "id": 1020,
+    "name": "IQBAR, Plant Protein Bar, Banana Nut, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-plant-protein-bar-banana-nut-12-bars-1-6-oz-45-g-each/122036",
+    "desc": "חטיף חלבון צמחי נקי, טעם בננה ואגוזים, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם בננה ואגוזים.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם בננה ואגוזים. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (בננה ואגוזים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-banana-nut-12-bars-1-6-oz-45-g-each/122036?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.57,
+    "available": true
+  },
+  {
+    "id": 1021,
+    "name": "IQBAR, Plant Protein Bar, Peanut Butter Chip, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-plant-protein-bar-peanut-butter-chip-12-bars-1-6-oz-45-g-each/122035",
+    "desc": "חטיף חלבון צמחי נקי, טעם חמאת בוטנים, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם חמאת בוטנים.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם חמאת בוטנים. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (חמאת בוטנים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-peanut-butter-chip-12-bars-1-6-oz-45-g-each/122035?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.66,
+    "available": true
+  },
+  {
+    "id": 1022,
+    "name": "IQBAR, Plant Protein Bar, Chocolate Sea Salt, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-plant-protein-bar-chocolate-sea-salt-12-bars-1-6-oz-45-g-each/122031",
+    "desc": "חטיף חלבון צמחי נקי, טעם שוקולד ומלח ים, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם שוקולד ומלח ים.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם שוקולד ומלח ים. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (שוקולד ומלח ים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-chocolate-sea-salt-12-bars-1-6-oz-45-g-each/122031?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.78,
+    "available": true
+  },
+  {
+    "id": 1023,
+    "name": "IQBAR, Plant Protein Bar, Chocolate Mint Chip, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-plant-protein-bar-chocolate-mint-chip-12-bars-1-6-oz-45-g-each/151464",
+    "desc": "חטיף חלבון צמחי נקי, טעם שוקולד ומנטה, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם שוקולד ומנטה.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם שוקולד ומנטה. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (שוקולד ומנטה)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-chocolate-mint-chip-12-bars-1-6-oz-45-g-each/151464?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.36,
+    "available": true
+  },
+  {
+    "id": 1024,
+    "name": "IQBAR, Plant Protein Bar, Salted Caramel Chip With Toasted Macadamia Nuts, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-plant-protein-bar-salted-caramel-chip-with-toasted-macadamia-nuts-12-bars-1-6-oz-45-g-each/154440",
+    "desc": "חטיף חלבון צמחי נקי, טעם קרמל מלוח ואגוזי מקדמיה, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם קרמל מלוח ואגוזי מקדמיה.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם קרמל מלוח ואגוזי מקדמיה. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (קרמל מלוח ואגוזי מקדמיה)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-salted-caramel-chip-with-toasted-macadamia-nuts-12-bars-1-6-oz-45-g-each/154440?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.78,
+    "available": true
+  },
+  {
+    "id": 1025,
+    "name": "IQBAR, Plant Protein Bar, Matcha Chai, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-clean-protein-bar-matcha-chai-12-bars-1-6-oz-45-g-each/122033",
+    "desc": "חטיף חלבון צמחי נקי, טעם מאצ'ה צ'אי, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם מאצ'ה צ'אי.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם מאצ'ה צ'אי. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (מאצ'ה צ'אי)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-matcha-chai-12-bars-1-6-oz-45-g-each/122033?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.23,
+    "available": true
+  },
+  {
+    "id": 1026,
+    "name": "IQBAR, Plant Protein Bar, Toasted Coconut Chip, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-clean-protein-bar-toasted-coconut-chip-12-bars-1-6-oz-45-g-each/151467",
+    "desc": "חטיף חלבון צמחי נקי, טעם קוקוס קלוי, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם קוקוס קלוי.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם קוקוס קלוי. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (קוקוס קלוי)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-toasted-coconut-chip-12-bars-1-6-oz-45-g-each/151467?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.23,
+    "available": true
+  },
+  {
+    "id": 1027,
+    "name": "IQBAR, Plant Protein Bar, Almond Butter Chip, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-clean-protein-bar-almond-butter-chip-12-bars-1-6-oz-45-g-each/122032",
+    "desc": "חטיף חלבון צמחי נקי, טעם חמאת שקדים, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם חמאת שקדים.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם חמאת שקדים. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (חמאת שקדים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-almond-butter-chip-12-bars-1-6-oz-45-g-each/122032?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.4,
+    "available": true
+  },
+  {
+    "id": 1028,
+    "name": "IQBAR, Plant Protein Bar, Lemon Blueberry, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-clean-protein-bar-lemon-blueberry-12-bars-1-6-oz-45-g-each/122034",
+    "desc": "חטיף חלבון צמחי נקי, טעם לימון ואוכמניות, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם לימון ואוכמניות.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם לימון ואוכמניות. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (לימון ואוכמניות)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-lemon-blueberry-12-bars-1-6-oz-45-g-each/122034?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.44,
+    "available": true
+  },
+  {
+    "id": 1029,
+    "name": "IQBAR, Plant Protein Bar, Wild Blueberry, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-clean-protein-bar-wild-blueberry-12-bars-1-6-oz-45-g-each/122037",
+    "desc": "חטיף חלבון צמחי נקי, טעם אוכמניות בר, 12 גרם חלבון למוט, מבית IQBAR. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת על גבי האריזה (אותה סדרת מוצרים כמו Chocolate Lovers Variety שכבר בקטלוג)."
+    ],
+    "longDesc": "חטיף חלבון צמחי נקי (12 גרם חלבון, 9 גרם סיבים, גרם סוכר אחד) מבית IQBAR, טעם אוכמניות בר.",
+    "descNew": "חטיף חלבון צמחי נקי, טעם אוכמניות בר. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, חטיף חלבון צמחי (אוכמניות בר)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-wild-blueberry-12-bars-1-6-oz-45-g-each/122037?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 110.1,
+    "available": true
+  },
+  {
+    "id": 1030,
+    "name": "IQBAR, Plant Protein Bar, 7 Flavor Sampler, 7 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-plant-protein-bar-7-flavor-sampler-7-bars-1-6-oz-45-g-each/160221",
+    "desc": "מארז טעימה הכולל 7 טעמים שונים של חטיפי החלבון הצמחי של IQBAR, בר אחד מכל טעם. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU אומתה ויזואלית על ידי המשתמשת (אותה סדרת מוצרים כמו שאר חטיפי IQBAR בקטלוג)."
+    ],
+    "longDesc": "מארז טעימה (Sampler) עם בר אחד מכל אחד מ-7 טעמי IQBAR השונים, לנסות את הסדרה לפני רכישת אריזה גדולה מטעם ספציפי.",
+    "descNew": "מארז טעימה, 7 טעמים שונים, בר אחד מכל טעם. כשרות OU, פרווה.",
+    "nameHe": "IQBAR, מארז טעימה (7 טעמים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-7-flavor-sampler-7-bars-1-6-oz-45-g-each/160221?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 64.01,
+    "available": true
   }
 ]
