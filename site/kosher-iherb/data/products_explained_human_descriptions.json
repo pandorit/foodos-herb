@@ -10822,7 +10822,7 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "available": true,
+    "available": false,
     "cat": "פסטה",
     "id": 838,
     "name": "Vitacost, Shirataki, Fettuccine Style Konjac Pasta, 12.3 oz (350 g)",
@@ -10834,7 +10834,8 @@
     "nameHe": "אטריות שיראטאקי פטוצ'יני",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/vcb/vcb03057/v/5.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitacost-shirataki-fettuccine-style-konjac-pasta-12-3-oz-350-g/159052?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 12.37
+    "priceILS": 12.37,
+    "suspended": true
   },
   {
     "conf": "גבוהה",
@@ -14281,6 +14282,264 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08053/l/46.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-aftermeals-fruit-based-enzymes-100-chewable-tablets/76625?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 46.67,
+    "available": true
+  },
+  {
+    "id": 994,
+    "name": "Zahler, Vitamin D3 & K2, 60 Capsules",
+    "url": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-60-capsules/139593",
+    "desc": "ויטמין D3 (5,000 IU) בשילוב ויטמין K2, קפסולה אחת ליום, מבית Zahler. תומך בצפיפות העצם ובספיגת סידן. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08303/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה (\"UNDER THE STRICT SUPERVISION OF RABBI SHLOMO STERN AND THE ORTHODOX UNION\")."
+    ],
+    "longDesc": "ויטמין D3 (כולסטרול מליקן, 125 מק״ג / 5,000 יחב״ל) בשילוב ויטמין K2 (180 מק״ג) בקפסולה צמחונית אחת ליום. שני הוויטמינים תומכים יחד בצפיפות העצם, בספיגת הסידן ובבריאות הלב וחיסון.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "ויטמין D3 5,000 יחב״ל בשילוב K2, קפסולה אחת ליום. תומך בעצמות ובספיגת סידן. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "ויטמין D3 & K2, 60 קפסולות",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08303/l/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-60-capsules/139593?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 73.93,
+    "available": true
+  },
+  {
+    "id": 995,
+    "name": "Zahler, InflaMix, Occasional Inflammation Support, 120 Capsules",
+    "url": "https://il.iherb.com/pr/zahler-inflamix-occasional-inflammation-support-120-capsules/76638",
+    "desc": "תערובת צמחים ותמציות לתמיכה בתהליך דלקתי תקין לאחר מאמץ גופני, 4 קפסולות ליום, מבית Zahler. כשרות OU-D (חלבי לפי ציוד משותף), ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב).",
+    "cert": "OU-D",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08088/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU-D + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה. חותמת OU-D (עיגול U לצד D) למרות שהטקסט כתוב \"Kosher Pareve\" - לפי מדיניות האתר (ציוד משותף), מסומן OU-D וחלבי."
+    ],
+    "longDesc": "תערובת צמחים ותמציות (InflaMix) התומכת בתהליך דלקתי תקין לאחר מאמץ גופני ובתהליך ההתאוששות הטבעי של הגוף. מינון: 4 קפסולות ליום, מומלץ 2+2 עם אוכל.\n\nעל גבי האריזה מוטבעת חותמת OU-D (עיגול U ולידו D קטן) לצד הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "תערובת צמחים לתמיכה בתהליך דלקתי תקין לאחר מאמץ גופני. כשרות OU-D + בד״ץ הרב שטרן.",
+    "nameHe": "InflaMix, תמיכה בדלקתיות מאמץ",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08088/l/28.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-inflamix-occasional-inflammation-support-120-capsules/76638?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 100.15,
+    "available": true
+  },
+  {
+    "id": 996,
+    "name": "Zahler, Junior D3, Children's Vitamin D3 Formula, Orange, 25 mcg (1,000 IU), 120 Chewable Tablets",
+    "url": "https://il.iherb.com/pr/zahler-junior-d3-children-s-vitamin-d3-formula-orange-25-mcg-1-000-iu-120-chewable-tablets/76646",
+    "desc": "טבליות לעיסה לילדים בטעם תפוז, ויטמין D3 (1,000 IU), תומך בעצמות ובמערכת החיסון, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08117/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "טבליית לעיסה אחת ליום בטעם תפוז, ויטמין D3 (25 מק״ג / 1,000 יחב״ל), לתמיכה בעצמות בריאות ובמערכת החיסון אצל ילדים.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "טבליות לעיסה לילדים, ויטמין D3 1,000 יחב״ל, טעם תפוז. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Junior D3, ויטמין D3 לילדים בטעם תפוז",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08117/l/28.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-d3-children-s-vitamin-d3-formula-orange-25-mcg-1-000-iu-120-chewable-tablets/76646?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 60.79,
+    "available": true
+  },
+  {
+    "id": 997,
+    "name": "Zahler, Chapter Six, Magnesium Gummies, Sugar Free, Raspberry, 60 Gummies (100 mg per Gummy)",
+    "url": "https://il.iherb.com/pr/zahler-chapter-six-magnesium-gummies-sugar-free-raspberry-60-gummies-100-mg-per-gummy/145974",
+    "desc": "גומי מגנזיום ציטראט ללא סוכר בטעם פטל, לתמיכה בשרירים, בעצבים ובעיכול, מבית Zahler (קו Chapter Six למבוגרים). כשרות OU, פרווה.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "longDesc": "שני גומי ליום, 200 מ״ג מגנזיום ציטראט לכל מנה, ללא סוכר (ממותק במלטיטול). תומך בתפקוד השרירים, העצבים, העיכול ותחושת רוגע כללית.\n\nנבדקו תמונות האריזה הזמינות (כולל פאנל גב) ולא אותר עליהן כיתוב מפורש של הכשר מהדרין נוסף; מסומן כרגע רק OU.",
+    "descNew": "גומי מגנזיום ללא סוכר, טעם פטל, לתמיכה בשרירים ובעיכול. כשרות OU, פרווה.",
+    "nameHe": "Chapter Six, גומי מגנזיום ללא סוכר (פטל)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "ללא סוכר"
+    ],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/chx/chx04141/l/8.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-six-magnesium-gummies-sugar-free-raspberry-60-gummies-100-mg-per-gummy/145974?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 66.58,
+    "available": true
+  },
+  {
+    "id": 998,
+    "name": "Zahler, Vitamin D3, 250 mcg (10,000 IU), 120 Softgels",
+    "url": "https://il.iherb.com/pr/zahler-vitamin-d3-250-mcg-10-000-iu-120-softgels/81127",
+    "desc": "ויטמין D3 במינון גבוה (10,000 IU), קפסולת ג'ל צמחונית אחת ליום, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00044/l/58.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "ויטמין D3 במינון גבוה של 250 מק״ג (10,000 יחב״ל) בקפסולת ג׳ל צמחונית אחת ליום, לתמיכה בבריאות העצם והחיסון. קיימים גם מינונים נמוכים יותר (1,000-5,000 IU) תחת אותו שם מוצר ב-iHerb.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "ויטמין D3 במינון גבוה (10,000 יחב״ל), קפסולה אחת ליום. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "ויטמין D3 במינון גבוה, 10,000 יחב״ל",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00044/l/56.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-250-mcg-10-000-iu-120-softgels/81127?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 91.49,
+    "available": true
+  },
+  {
+    "id": 999,
+    "name": "Zahler, Zinc, Bioactive Zinc Citrate, 90 Capsules (50 mg per Capsule)",
+    "url": "https://il.iherb.com/pr/zahler-zinc-bioactive-zinc-citrate-90-capsules-50-mg-per-capsule/104750",
+    "desc": "אבץ ציטראט ביו-זמין, קפסולה אחת ליום, תומך בתפקוד החיסון ובהגנה אנטיאוקסידנטית, מבית Zahler. כשרות OU-D (חלבי לפי ציוד משותף), ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב).",
+    "cert": "OU-D",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08220/l/38.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU-D + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה. חותמת OU-D (עיגול U לצד D) למרות שהטקסט כתוב \"Kosher Parve\" - לפי מדיניות האתר (ציוד משותף), מסומן OU-D וחלבי."
+    ],
+    "longDesc": "אבץ ציטראט ביו-זמין (50 מ״ג לקפסולה), קפסולה אחת ליום, לתמיכה בתפקוד תקין של מערכת החיסון ובהגנה אנטיאוקסידנטית מפני רדיקלים חופשיים.\n\nעל גבי האריזה מוטבעת חותמת OU-D (עיגול U ולידו D קטן) לצד הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "אבץ ציטראט ביו-זמין, קפסולה אחת ליום, תומך בחיסון. כשרות OU-D + בד״ץ הרב שטרן.",
+    "nameHe": "אבץ ציטראט ביו-זמין, 50 מ״ג",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08220/l/40.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-zinc-bioactive-zinc-citrate-90-capsules-50-mg-per-capsule/104750?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 61.85,
+    "available": true
+  },
+  {
+    "id": 1000,
+    "name": "Zahler, Chapter One, Sleep, Melatonin Gummies, Flavored, 60 Gummies (2.5 mg Per Gummy)",
+    "url": "https://il.iherb.com/pr/zahler-chapter-one-sleep-melatonin-gummies-flavored-60-gummies-2-5-mg-per-gummy/104160",
+    "desc": "גומי מלטונין לילדים (2.5 מ״ג), גומי אחד לפני השינה, מבית Zahler (קו Chapter One). כשרות OU-D (חלבי לפי ציוד משותף), ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב).",
+    "cert": "OU-D",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04104/l/3.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU-D + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה. חותמת OU-D (עיגול U לצד D) למרות שהטקסט כתוב \"Kosher Parve\" - לפי מדיניות האתר (ציוד משותף), מסומן OU-D וחלבי."
+    ],
+    "longDesc": "גומי מלטונין לילדים (2.5 מ״ג מלטונין לגומי), גומי אחד ליום לפני השינה, לתמיכה בוויסות מחזור השינה.\n\nעל גבי האריזה מוטבעת חותמת OU-D (עיגול U ולידו D קטן) לצד הכיתוב המפורש \"Under strict supervision of Rabbi Sh. Stern & the Orthodox Union\".",
+    "descNew": "גומי מלטונין לילדים, 2.5 מ״ג, לפני השינה. כשרות OU-D + בד״ץ הרב שטרן.",
+    "nameHe": "Chapter One, גומי מלטונין לילדים לשינה",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [
+      "שינה"
+    ],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04104/l/32.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-sleep-melatonin-gummies-flavored-60-gummies-2-5-mg-per-gummy/104160?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 80.33,
+    "available": true
+  },
+  {
+    "id": 1001,
+    "name": "Zahler, Iron Drops, Mixed Berry, 2 fl oz (59 ml)",
+    "url": "https://il.iherb.com/pr/zahler-iron-drops-mixed-berry-2-fl-oz-59-ml/142872",
+    "desc": "טיפות ברזל נוזליות מרוכזות בטעם פירות יער (18 מ״ג ברזל למנה), עדינות למערכת העיכול, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08324/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "טיפות ברזל נוזליות מרוכזות וביו-זמינות בטעם פירות יער, 18 מ״ג ברזל למנה (2 מ״ל), בפורמולה עדינה ולא-עצירתית. מתאים למי שמתקשה לבלוע כדורים, כולל ילדים (לפי הנחיית רופא/ה).\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "טיפות ברזל נוזליות מרוכזות, טעם פירות יער, עדינות לעיכול. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "טיפות ברזל נוזליות, טעם פירות יער",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08324/l/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-iron-drops-mixed-berry-2-fl-oz-59-ml/142872?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 76.19,
+    "available": true
+  },
+  {
+    "id": 1002,
+    "name": "Zahler, Vitamin D3 & K2, Peach Apricot, 90 Chewable Tablets",
+    "url": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-peach-apricot-90-chewable-tablets/114859",
+    "desc": "טבליות לעיסה למבוגרים בטעם אפרסק-משמש, ויטמין D3 בשילוב K2, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08229/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה. שים לב: זהו המוצר למבוגרים (לא Junior); גרסת הילדים הקיימת כבר בקטלוג (מק״ט 965) תוקנה בנפרד להוסיף את אותה חותמת מהדרין."
+    ],
+    "longDesc": "טבליית לעיסה אחת ליום בטעם אפרסק-משמש, ויטמין D3 בשילוב K2, לתמיכה בצפיפות העצם ובספיגת סידן אצל מבוגרים. גרסה זו שונה מ-\"Junior D3 & K2\" (מק״ט 965 באתר) שמיועדת לילדים.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Sh. Stern & the Orthodox Union\".",
+    "descNew": "ויטמין D3 & K2 בטבליית לעיסה, טעם אפרסק-משמש, למבוגרים. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "ויטמין D3 & K2, טעם אפרסק-משמש (למבוגרים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08229/l/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-peach-apricot-90-chewable-tablets/114859?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 79.1,
     "available": true
   }
 ]
