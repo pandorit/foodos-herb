@@ -837,6 +837,9 @@
     { key: 'בריאות השן',     test: t => /toothpaste|mouthwash|oral rinse|oil pulling|משחת שיניים|שטיפת פה|בריאות הפה|שיניים|חניכיים/i.test(t) },
   ];
   function supplementGoals(p) {
+    // goals מתוייג-ידנית (מבוסס הבנה אמיתית של הרכיב הפעיל, לא מילות מפתח) גובר כשקיים;
+    // ה-regex הישן נשאר רק כ-fallback למוצר תוספים שעדיין לא תויג ידנית.
+    if (Array.isArray(p.goals)) return p.goals;
     const t = p.name + ' ' + (p.desc||'') + ' ' + (p.longDesc||'');
     return SUPPLEMENT_GOALS.filter(g => g.test(t)).map(g => g.key);
   }

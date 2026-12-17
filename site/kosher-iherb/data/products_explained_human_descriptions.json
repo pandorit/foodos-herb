@@ -7847,7 +7847,10 @@
     "img": "https://s3.images-iherb.com/clf/clf06291/d/47.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/country-life-vitamin-b12-1-000-mcg-60-tablets/1643?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 38.32
+    "priceILS": 38.32,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "id": 533,
@@ -7869,7 +7872,10 @@
     "img": "https://s3.images-iherb.com/mgf/mgf10010/d/107.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/megafood-turmeric-curcumin-whole-body-120-tablets/52950?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 165.21
+    "priceILS": 165.21,
+    "goals": [
+      "בריאות מפרקים"
+    ]
   },
   {
     "id": 534,
@@ -7891,7 +7897,10 @@
     "img": "https://s3.images-iherb.com/mxt/mxt35509/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-collagen-h-a-1-000-mg-90-maxicaps-333-mg-per-capsule/147221?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 89.92
+    "priceILS": 89.92,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "id": 535,
@@ -7913,7 +7922,10 @@
     "img": "https://s3.images-iherb.com/nta/nta26222/d/44.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-sambucus-immune-black-elderberry-12-000-mg-8-fl-oz-240-ml/68496?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 95.35
+    "priceILS": 95.35,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 536,
@@ -7936,7 +7948,11 @@
     "img": "https://s3.images-iherb.com/zah/zah08263/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-ashwagandha-600-clinically-validated-dose-supports-mental-energy-relaxation-60-capsules-300-mg-per-capsule/116467?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 57.14
+    "priceILS": 57.14,
+    "goals": [
+      "הרגעה והפחתת מתח",
+      "אנרגיה"
+    ]
   },
   {
     "id": 537,
@@ -7958,7 +7974,10 @@
     "img": "https://s3.images-iherb.com/blb/blb00653/d/29.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bluebonnet-nutrition-vitamin-k2-100-mcg-100-vegetable-capsules/54828?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 123.03
+    "priceILS": 123.03,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 538,
@@ -7980,7 +7999,10 @@
     "img": "https://s3.images-iherb.com/mgf/mgf10195/d/109.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/megafood-iron-blood-builder-90-tablets/3995?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 103.55
+    "priceILS": 103.55,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "id": 539,
@@ -8003,7 +8025,8 @@
     "img": "https://s3.images-iherb.com/zah/zah08192/d/50.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-methylfolate-60-capsules-1-000-mcg-dfe-per-capsule/82394?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 56.83
+    "priceILS": 56.83,
+    "goals": []
   },
   {
     "id": 540,
@@ -8025,7 +8048,10 @@
     "img": "https://s3.images-iherb.com/gol/gol11840/d/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-dr-formulated-organic-fiber-unflavored-6-8-oz-192-g/64448?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 64.93
+    "priceILS": 64.93,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 541,
@@ -8047,7 +8073,11 @@
     "img": "https://s3.images-iherb.com/ncr/ncr90243/d/76.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/new-chapter-magnesium-ashwagandha-60-vegan-tablets/114126?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 100.94
+    "priceILS": 100.94,
+    "goals": [
+      "הרפיית שרירים",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 542,
@@ -8069,7 +8099,10 @@
     "img": "https://s3.images-iherb.com/yuv/yuv61076/d/56.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/yumvs-magnesium-citrate-gummies-raspberry-90-gummies/104169?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 55.9
+    "priceILS": 55.9,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 543,
@@ -8093,7 +8126,10 @@
     "img": "https://s3.images-iherb.com/mxt/mxt36210/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-mel-o-chew-natural-berry-5-mg-100-chewies/147201?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 56.13
+    "priceILS": 56.13,
+    "goals": [
+      "שינה"
+    ]
   },
   {
     "id": 544,
@@ -8115,7 +8151,10 @@
     "img": "https://s3.images-iherb.com/mxt/mxt39606/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-mel-o-licious-gummies-natural-cherry-orange-60-gummies-1-mg-per-gummy/147757?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 52.8
+    "priceILS": 52.8,
+    "goals": [
+      "שינה"
+    ]
   },
   {
     "id": 545,
@@ -8137,7 +8176,11 @@
     "img": "https://s3.images-iherb.com/goi/goi40253/d/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/goli-nutrition-dreamy-sleep-gummies-60-gummies/114921?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 61.29
+    "priceILS": 61.29,
+    "goals": [
+      "שינה",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 546,
@@ -8160,7 +8203,10 @@
     "img": "https://s3.images-iherb.com/zah/zah00042/d/43.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-advanced-d3-formula-125-mcg-5-000-iu-120-softgels/81130?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 50.53
+    "priceILS": 50.53,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 547,
@@ -8182,7 +8228,10 @@
     "img": "https://s3.images-iherb.com/ncr/ncr90358/d/31.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/new-chapter-fermented-vitamin-d3-90-vegetarian-tablets/114127?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 123.93
+    "priceILS": 123.93,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 548,
@@ -8205,7 +8254,10 @@
     "img": "https://s3.images-iherb.com/zah/zah08215/d/96.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-b-complex-60-timed-release-tablets/114862?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 62.23
+    "priceILS": 62.23,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "id": 549,
@@ -8227,7 +8279,10 @@
     "img": "https://s3.images-iherb.com/mgf/mgf10120/d/67.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/megafood-magnesium-90-tablets/42542?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 95.61
+    "priceILS": 95.61,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 550,
@@ -8249,7 +8304,8 @@
     "img": "https://s3.images-iherb.com/mgf/mgf10321/d/137.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/megafood-advanced-multivitamin-for-women-40-60-tablets/68436?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 111.42
+    "priceILS": 111.42,
+    "goals": []
   },
   {
     "id": 551,
@@ -8271,7 +8327,8 @@
     "img": "https://s3.images-iherb.com/aam/aam00173/d/45.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/arthur-andrew-medical-nattovena-pure-nattokinase-4-000-fus-30-capsules/53616?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 49.01
+    "priceILS": 49.01,
+    "goals": []
   },
   {
     "id": 552,
@@ -8296,7 +8353,10 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-super-colostrum-20-capsules-300-mg-per-capsule/161407?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
     "priceILS": 90.58,
-    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)"
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 553,
@@ -8318,7 +8378,10 @@
     "img": "https://s3.images-iherb.com/goi/goi24962/d/56.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/goli-nutrition-apple-cider-vinegar-gummies-60-gummies/101677?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 61.41
+    "priceILS": 61.41,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 554,
@@ -8343,7 +8406,10 @@
     "img": "https://s3.images-iherb.com/cel/cel08061/d/17.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/celsius-live-fit-blueberry-lemonade-14-on-the-go-packets-0-19-oz-5-48-g-each/143310?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 59.09
+    "priceILS": 59.09,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "id": 555,
@@ -8365,7 +8431,10 @@
     "img": "https://s3.images-iherb.com/tnn/tnn00822/d/36.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/tru-niagen-nad-nicotinamide-riboside-unflavored-30-stick-packs-0-14-oz-4-g-each/120918?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 148.86
+    "priceILS": 148.86,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "id": 556,
@@ -8387,7 +8456,10 @@
     "img": "https://s3.images-iherb.com/omm/omm99673/d/56.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/om-mushrooms-lion-s-mane-mushroom-capsules-180-vegetable-capsules-666-mg-per-capsule/102537?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 191.02
+    "priceILS": 191.02,
+    "goals": [
+      "קשב וריכוז"
+    ]
   },
   {
     "id": 557,
@@ -8409,7 +8481,10 @@
     "img": "https://s3.images-iherb.com/rms/rms43873/d/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/real-mushrooms-lion-s-mane-organic-mushroom-extract-powder-2-12-oz-60-g/112245?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 103.62
+    "priceILS": 103.62,
+    "goals": [
+      "קשב וריכוז"
+    ]
   },
   {
     "id": 558,
@@ -8431,7 +8506,8 @@
     "img": "https://s3.images-iherb.com/amg/amg00053/d/52.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/amazing-grass-greens-blend-superfood-1-76-lb-800-g/31232?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 294.98
+    "priceILS": 294.98,
+    "goals": []
   },
   {
     "id": 559,
@@ -8453,7 +8529,10 @@
     "img": "https://s3.images-iherb.com/suw/suw02652/d/82.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/sunwarrior-plant-based-collagen-building-protein-peptides-tahitian-vanilla-1-1-lb-500-g/89432?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 138.23
+    "priceILS": 138.23,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "id": 560,
@@ -8476,7 +8555,8 @@
     "img": "https://s3.images-iherb.com/zah/zah08059/d/139.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-omega-3-platinum-advanced-omega-3-fish-oil-2-000-mg-90-softgels/76627?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 115.34
+    "priceILS": 115.34,
+    "goals": []
   },
   {
     "id": 561,
@@ -8500,7 +8580,8 @@
     "img": "https://s3.images-iherb.com/mxt/mxt29510/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-chewable-omega-yums-1000-natural-fruit-110-softgels/147604?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 104.58
+    "priceILS": 104.58,
+    "goals": []
   },
   {
     "id": 562,
@@ -8522,7 +8603,13 @@
     "img": "https://s3.images-iherb.com/gol/gol13270/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-magnesium-with-pre-probiotics-gummies-orange-creme-60-gummies/116452?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 61.84
+    "priceILS": 61.84,
+    "goals": [
+      "הרפיית שרירים",
+      "הרגעה והפחתת מתח",
+      "שינה",
+      "עיכול"
+    ]
   },
   {
     "id": 563,
@@ -8544,7 +8631,10 @@
     "img": "https://s3.images-iherb.com/gol/gol13141/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-probiotics-orange-dream-10-billion-60-gummies/114539?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 72.51
+    "priceILS": 72.51,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 564,
@@ -8566,7 +8656,8 @@
     "img": "https://s3.images-iherb.com/gol/gol13330/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-vitamin-code-gummies-coq10-strawberry-60-gummies/120245?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 67.37
+    "priceILS": 67.37,
+    "goals": []
   },
   {
     "id": 565,
@@ -8588,7 +8679,10 @@
     "img": "https://s3.images-iherb.com/nta/nta16890/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-berberinemax-with-cinnamon-and-gymnema-60-vegetarian-capsules/162137?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 105.21
+    "priceILS": 105.21,
+    "goals": [
+      "איזון סוכר בדם"
+    ]
   },
   {
     "id": 566,
@@ -8612,7 +8706,10 @@
     "img": "https://s3.images-iherb.com/mxt/mxt44006/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-cinnacaps-complex-with-berberine-60-maxicaps/147199?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 105.84
+    "priceILS": 105.84,
+    "goals": [
+      "איזון סוכר בדם"
+    ]
   },
   {
     "id": 567,
@@ -8979,7 +9076,11 @@
     "img": "https://s3.images-iherb.com/zah/zah00053/d/98.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-teenfocus-90-capsules/81132?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 119.87
+    "priceILS": 119.87,
+    "goals": [
+      "קשב וריכוז",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 580,
@@ -9003,7 +9104,10 @@
     "img": "https://s3.images-iherb.com/mxt/mxt12509/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-ginkgo-biloba-90-maxicaps/147215?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 62.99
+    "priceILS": 62.99,
+    "goals": [
+      "קשב וריכוז"
+    ]
   },
   {
     "id": 581,
@@ -9025,7 +9129,10 @@
     "img": "https://s3.images-iherb.com/ori/ori58040/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/organic-india-bacopa-60-vegetarian-caps-350-mg-per-capsule/159562?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 48.77
+    "priceILS": 48.77,
+    "goals": [
+      "קשב וריכוז"
+    ]
   },
   {
     "id": 731,
@@ -9072,6 +9179,9 @@
     "available": true,
     "seeAlso": [
       542
+    ],
+    "goals": [
+      "ברזל ואנמיה"
     ]
   },
   {
@@ -9094,7 +9204,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/goi/goi35740/k/104.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/goli-nutrition-ashwagandha-gummies-60-gummies/104633?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 66.51,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 770,
@@ -9119,7 +9232,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta01196/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-lion-s-mane-mushroom-extract-alcohol-free-1-fl-oz-30-ml/153592?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 79,
-    "available": true
+    "available": true,
+    "goals": [
+      "קשב וריכוז"
+    ]
   },
   {
     "id": 771,
@@ -9144,7 +9260,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00140/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-reishi-mushroom-extract-alcohol-free-1-fl-oz-30-ml/153593?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 70.68,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 772,
@@ -9169,7 +9288,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00043/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-chaga-mushroom-extract-alcohol-free-1-fl-oz-30-ml/153590?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 70.68,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 773,
@@ -9194,7 +9316,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00171/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-turkey-tail-mushroom-extract-alcohol-free-1-fl-oz-30-ml/153594?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 70.72,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 774,
@@ -9219,7 +9344,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00173/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-maitake-mushroom-extract-alcohol-free-1-fl-oz-30-ml/161283?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 70.77,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 775,
@@ -9244,7 +9372,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta01172/u/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-cordyceps-mushroom-extract-alcohol-free-1-fl-oz-30-ml/153591?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 70.72,
-    "available": true
+    "available": true,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "id": 776,
@@ -9268,7 +9399,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00640/k/51.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-licorice-root-fluid-extract-alcohol-free-1-fl-oz-30-ml/5253?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 40.73,
-    "available": true
+    "available": true,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 777,
@@ -9292,7 +9426,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00801/k/33.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-black-walnut-wormwood-fluid-extract-alcohol-free-1-fl-oz-30-ml/5445?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 45.34,
-    "available": true
+    "available": true,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 778,
@@ -9316,7 +9453,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta00645/k/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-milk-thistle-seed-fluid-extract-alcohol-free-1-fl-oz-30-ml/5159?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 43.05,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות כבד"
+    ]
   },
   {
     "id": 779,
@@ -9340,7 +9480,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta26132/k/70.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-vitamin-d-3-drops-in-extra-virgin-olive-oil-0-5-fl-oz-15-ml/20745?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 47.02,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 780,
@@ -9364,7 +9507,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nta/nta26188/k/38.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-answer-sambucus-black-elderberry-extract-spray-alcohol-free-2-fl-oz-60-ml/23370?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 41.25,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 781,
@@ -9389,7 +9535,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73107/k/48.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-magnesium-citrate-gummies-raspberry-60-gummies-85-mg-per-gummy/124775?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 65.76,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 782,
@@ -9414,7 +9563,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb06240/k/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-zinc-gummies-berry-15-mg-60-gummies/127112?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 45.19,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 783,
@@ -9439,7 +9591,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73100/k/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-calcium-magnesium-zinc-vitamin-d3-gummies-raspberry-60-gummies/124762?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 66.56,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 784,
@@ -9464,7 +9619,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb06235/k/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-calcium-magnesium-vitamin-d3-gummies-raspberry-90-gummies/124760?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 73.24,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 785,
@@ -9489,7 +9647,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73102/k/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-kids-prebiotic-fiber-gummies-berry-60-gummies/124766?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 59.53,
-    "available": true
+    "available": true,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 786,
@@ -9517,6 +9678,9 @@
     "available": true,
     "seeAlso": [
       770
+    ],
+    "goals": [
+      "קשב וריכוז"
     ]
   },
   {
@@ -9542,7 +9706,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73092/k/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-turmeric-curcumin-gummies-peach-60-gummies/124805?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 65.09,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות מפרקים"
+    ]
   },
   {
     "id": 788,
@@ -9567,7 +9734,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73072/k/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-men-s-multivitamin-gummies-berry-60-gummies/124778?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 56.09,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 789,
@@ -9592,7 +9760,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lfb/lfb73151/k/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-lutein-and-zeaxanthin-gummies-berry-60-gummies/155375?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 60.63,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות ראייה"
+    ]
   },
   {
     "id": 790,
@@ -9620,6 +9791,9 @@
     "available": true,
     "seeAlso": [
       786
+    ],
+    "goals": [
+      "קשב וריכוז"
     ]
   },
   {
@@ -9648,6 +9822,9 @@
     "available": true,
     "seeAlso": [
       746
+    ],
+    "goals": [
+      "הרגעה והפחתת מתח"
     ]
   },
   {
@@ -9676,6 +9853,9 @@
     "available": true,
     "seeAlso": [
       745
+    ],
+    "goals": [
+      "ברזל ואנמיה"
     ]
   },
   {
@@ -9704,6 +9884,9 @@
     "available": true,
     "seeAlso": [
       553
+    ],
+    "goals": [
+      "עיכול"
     ]
   },
   {
@@ -9807,6 +9990,10 @@
       706,
       746,
       791
+    ],
+    "goals": [
+      "הרגעה והפחתת מתח",
+      "אנרגיה"
     ]
   },
   {
@@ -9947,6 +10134,9 @@
     "seeAlso": [
       802,
       803
+    ],
+    "goals": [
+      "עור, שיער וציפורניים"
     ]
   },
   {
@@ -9972,6 +10162,9 @@
     "seeAlso": [
       801,
       803
+    ],
+    "goals": [
+      "עור, שיער וציפורניים"
     ]
   },
   {
@@ -9997,6 +10190,9 @@
     "seeAlso": [
       801,
       802
+    ],
+    "goals": [
+      "עור, שיער וציפורניים"
     ]
   },
   {
@@ -10018,7 +10214,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/yuv/yuv61463/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/yumvs-destress-gummies-melatonin-free-mixed-berry-42-gummies/153258?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 42.7,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 805,
@@ -10043,7 +10242,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/omm/omm99693/v/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/om-mushrooms-master-blend-plant-protein-creamy-vanilla-1-14-lb-518-g/140180?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 141.24,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 806,
@@ -10070,6 +10270,9 @@
     "available": true,
     "seeAlso": [
       557
+    ],
+    "goals": [
+      "אנרגיה"
     ]
   },
   {
@@ -10361,7 +10564,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/jnp/jnp06263/v/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/junp-hydration-electrolyte-powder-mix-grape-20-stick-packs-0-13-oz-3-6-g-each/154148?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 88.27,
-    "available": true
+    "available": true,
+    "goals": [
+      "הידרציה ואלקטרוליטים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -10385,6 +10591,9 @@
     "available": true,
     "seeAlso": [
       818
+    ],
+    "goals": [
+      "הידרציה ואלקטרוליטים"
     ]
   },
   {
@@ -10607,7 +10816,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gol/gol12031/v/54.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-organics-women-s-multi-40-gummies-organic-berry-120-vegan-gummy-drops/73827?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 114.51,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -10801,7 +11011,8 @@
   },
   {
     "id": 700,
-    "priceILS": 63.5
+    "priceILS": 63.5,
+    "goals": []
   },
   {
     "id": 721,
@@ -11009,7 +11220,10 @@
   },
   {
     "id": 648,
-    "priceILS": 9.24
+    "priceILS": 9.24,
+    "goals": [
+      "שינה"
+    ]
   },
   {
     "id": 722,
@@ -11349,7 +11563,12 @@
     "nameHe": "תערובת הידרציה יוזו-מנגו",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/iqb/iqb85070/v/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/iqbar-iqmix-hydration-clarity-mood-mix-yuzu-mango-20-sticks-0-28-oz-8-g-each/154441?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 68.56
+    "priceILS": 68.56,
+    "goals": [
+      "הידרציה ואלקטרוליטים",
+      "קשב וריכוז",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -11370,7 +11589,12 @@
     "nameHe": "תערובת הידרציה אוכמניות-רימון",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/iqb/iqb55448/v/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/iqbar-iqmix-hydration-clarity-mood-mix-blueberry-pomegranate-20-sticks-0-28-oz-8-g-each/151468?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 85.34
+    "priceILS": 85.34,
+    "goals": [
+      "הידרציה ואלקטרוליטים",
+      "קשב וריכוז",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -11391,7 +11615,12 @@
     "nameHe": "תערובת הידרציה אפרסק-מנגו",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/iqb/iqb55449/v/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/iqbar-iqmix-hydration-clarity-mood-mix-peach-mango-20-sticks-0-28-oz-8-g-each/151470?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 85.34
+    "priceILS": 85.34,
+    "goals": [
+      "הידרציה ואלקטרוליטים",
+      "קשב וריכוז",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -11412,7 +11641,12 @@
     "nameHe": "תערובת הידרציה לימונדה-פטל",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/iqb/iqb38913/v/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/iqbar-iqmix-hydration-clarity-mood-mix-raspberry-lemonade-20-sticks-0-28-oz-8-g-each/151469?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 85.34
+    "priceILS": 85.34,
+    "goals": [
+      "הידרציה ואלקטרוליטים",
+      "קשב וריכוז",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -11908,7 +12142,10 @@
     "nameHe": "חומץ תפוחים בכמוסות",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/bra/bra09003/v/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-apple-cider-vinegar-90-capsules/118836?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 63.16
+    "priceILS": 63.16,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12149,7 +12386,11 @@
     "nameHe": "לאטה לבנדר אינסטנט לשינה",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/ogt/ogt02022/v/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/organic-traditions-superfoods-lavender-latte-5-3-oz-150-g/160063?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 56.4
+    "priceILS": 56.4,
+    "goals": [
+      "שינה",
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12549,7 +12790,10 @@
     "nameHe": "מלטונין ללעיסה, 3 מ\"ג",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt36310/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-mel-o-chew-natural-berry-3-mg-100-chewies/147200?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 53.31
+    "priceILS": 53.31,
+    "goals": [
+      "שינה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12571,7 +12815,10 @@
     "nameHe": "פורמולת ניקוי פרזיטים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt42009/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-para-maxi-cleanse-90-maxicaps/147944?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 75.19
+    "priceILS": 75.19,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12592,7 +12839,10 @@
     "nameHe": "ויטמין B קומפלקס נוזלי לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt29002/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-kiddiemax-liquid-b-complex-natural-berry-2-fl-oz-59-ml/147605?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 89.46
+    "priceILS": 89.46,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12614,7 +12864,10 @@
     "nameHe": "תמצית שום מיושן",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt10109/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-kyolic-aged-garlic-extract-90-tablets/147210?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 74.93
+    "priceILS": 74.93,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12636,7 +12889,8 @@
     "nameHe": "מולטי ויטמין לנשים מעל גיל 50",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt24906/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-longevity-multi-for-women-over-50-60-maxicaps/147219?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 106.19
+    "priceILS": 106.19,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -12658,7 +12912,10 @@
     "nameHe": "ברזל נוזלי מרוכז",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt36802/v/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-iron-concentrate-natural-berry-2-fl-oz-59-ml/147198?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 76.65
+    "priceILS": 76.65,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12680,7 +12937,8 @@
     "nameHe": "מולטי ויטמין לנערות",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt20412/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-teen-supreme-hers-120-maxicaps/147194?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 134.92
+    "priceILS": 134.92,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -12702,7 +12960,8 @@
     "nameHe": "מולטי ויטמין לנערות, אריזת 60",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt20406/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-teen-supreme-hers-60-maxicaps/147193?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 75.27
+    "priceILS": 75.27,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -12723,7 +12982,10 @@
     "nameHe": "אבקת קולגן דגים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt39901/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-hydrolyzed-fish-collagen-powder-5-46-oz-155-g/147205?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 91.46
+    "priceILS": 91.46,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12744,7 +13006,10 @@
     "nameHe": "אבקת קולגן דגים, אריזה גדולה",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt39930/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-hydrolyzed-fish-collagen-powder-10-75-oz-305-g/147206?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 164.43
+    "priceILS": 164.43,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12766,7 +13031,10 @@
     "nameHe": "פרוביוטיקה 20 זנים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt26103/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-active-pro-20-30-delayed-release-capsules/147207?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 90.21
+    "priceILS": 90.21,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12788,7 +13056,8 @@
     "nameHe": "מולטי ויטמין לנערים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt20312/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-teen-supreme-his-120-maxicaps/147196?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 134.49
+    "priceILS": 134.49,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -12810,7 +13079,8 @@
     "nameHe": "מולטי ויטמין לנערים, אריזת 60",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt20306/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-teen-supreme-his-60-maxicaps/147195?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 75.23
+    "priceILS": 75.23,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -12832,7 +13102,10 @@
     "nameHe": "שמן מנטה בקפסולות",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt43609/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-peppermint-oil-60-liquid-delayed-release-caps/154571?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 64.35
+    "priceILS": 64.35,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12853,7 +13126,10 @@
     "nameHe": "גומי תמיכה בעיכול",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt41206/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-laxative-support-gummies-natural-berry-60-gummies/147203?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 70.42
+    "priceILS": 70.42,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12875,7 +13151,10 @@
     "nameHe": "פרוביוטיקה ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt19805/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-kiddiemax-yummie-oraldophilus-natural-tropical-50-chewies/147607?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 44.21
+    "priceILS": 44.21,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12897,7 +13176,10 @@
     "nameHe": "תמצית אוכמניות לתמיכה בראייה",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt08806/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-bilberry-supreme-60-maxicaps/147216?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 109.66
+    "priceILS": 109.66,
+    "goals": [
+      "בריאות ראייה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12919,7 +13201,10 @@
     "nameHe": "מגנזיום בקפסולות",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt29209/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-magnesium-capsules-90-maxicaps/147223?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 72.21
+    "priceILS": 72.21,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12940,7 +13225,11 @@
     "nameHe": "אומגה 3 נוזלי לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt29408/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-liquid-omega-3-brain-mood-support-natural-fruity-burst-8-fl-oz-237-ml/147222?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 79.47
+    "priceILS": 79.47,
+    "goals": [
+      "קשב וריכוז",
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12962,7 +13251,10 @@
     "nameHe": "סנט ג'ון וורט (היפריקום)",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt10006/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-sjw-60-maxicaps/154573?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.01
+    "priceILS": 29.01,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -12984,7 +13276,10 @@
     "nameHe": "ויטמין K2 ו-D3 ללעיסה",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt42106/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-chewable-k2-d3-with-vitamin-c-natural-cherry-vanilla-90-tablets/154569?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 61.59
+    "priceILS": 61.59,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13006,7 +13301,8 @@
     "nameHe": "תמיכה בגרון ובקול",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt28508/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-voice-throat-support-natural-berry-8-fl-oz-237-ml/147202?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 141.09
+    "priceILS": 141.09,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -13028,7 +13324,8 @@
     "nameHe": "תמצית חמוציות מרוכזת",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt17006/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-cran-max-supreme-60-maxicaps/154572?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.33
+    "priceILS": 57.33,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -13050,7 +13347,10 @@
     "nameHe": "גרייפ ווטר לתינוקות",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt36702/v/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-kiddiemax-premium-gripe-water-plus-2-fl-oz-59-ml/147212?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.98
+    "priceILS": 41.98,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13072,7 +13372,10 @@
     "nameHe": "תמיכה ברמות סוכר",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt40709/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-glucose-support-90-capsules/154570?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 99.72
+    "priceILS": 99.72,
+    "goals": [
+      "איזון סוכר בדם"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13094,7 +13397,10 @@
     "nameHe": "אשלגן ומגנזיום",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt26309/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-maxi-potassium-magnesium-90-maxicaps/154567?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 34.23
+    "priceILS": 34.23,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13116,7 +13422,8 @@
     "nameHe": "תמיכה בזרימת דם ורגליים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/mxt/mxt14806/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/maxi-health-circumax-60-maxicaps/147209?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 52.34
+    "priceILS": 52.34,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -13138,7 +13445,10 @@
     "nameHe": "ברזל עם ויטמין C ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73035/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-iron-with-vitamin-c-chewables-orange-120-chewables/150998?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 60.01
+    "priceILS": 60.01,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13160,7 +13470,10 @@
     "nameHe": "אבץ ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73050/v/42.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-zinc-cherry-120-chewables/150999?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.38
+    "priceILS": 57.38,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13182,7 +13495,10 @@
     "nameHe": "מולטי ויטמין עם ברזל לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73029/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-multivitamin-with-iron-mixed-fruit-120-chewables/150996?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 64.28
+    "priceILS": 64.28,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13204,7 +13520,10 @@
     "nameHe": "ויטמין B12 ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73051/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-vitamin-b12-chewables-cherry-120-chewables-500-mcg-per-chewable/150993?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.33
+    "priceILS": 57.33,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13226,7 +13545,10 @@
     "nameHe": "ויטמין D3 ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73026/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-vitamin-d3-chewables-orange-120-chewables-12-5-mcg-per-chewable/150997?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 67.99
+    "priceILS": 67.99,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13248,7 +13570,10 @@
     "nameHe": "מגנזיום ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73127/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-magnesium-chewables-orange-120-chewables-150-mg-per-chewable/151290?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 61.35
+    "priceILS": 61.35,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13270,7 +13595,10 @@
     "nameHe": "תמיכה חיסונית לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73037/v/42.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-immune-support-mixed-berry-120-chewables/151000?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.84
+    "priceILS": 57.84,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13292,7 +13620,8 @@
     "nameHe": "ויטמין B6 ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73163/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-vitamin-b6-chewables-green-apple-120-chewables-10-mg-per-chewable/161161?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 62.57
+    "priceILS": 62.57,
+    "goals": []
   },
   {
     "conf": "גבוהה",
@@ -13314,7 +13643,10 @@
     "nameHe": "ויטמין C ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73137/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-vitamin-c-chewables-orange-120-chewables-125-mg-per-chewable/151289?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 65.73
+    "priceILS": 65.73,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13336,7 +13668,10 @@
     "nameHe": "ביוטין ללעיסה לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73024/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-biotin-chewables-orange-120-chewables/150994?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.79
+    "priceILS": 57.79,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13358,7 +13693,10 @@
     "nameHe": "סמבוק עם ויטמין C ואבץ לילדים",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/viw/viw73149/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/vitaworks-kids-elderberry-vitamin-c-zinc-mixed-berry-120-chewables/153401?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.75
+    "priceILS": 57.75,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13439,7 +13777,10 @@
     "nameHe": "גומי סיבים לילדים, ללא סוכר, פירות יער",
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nca/nca38683/v/30.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nature-s-craft-kids-fiber-gummies-sugar-free-mixed-berry-120-gummies/141022?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 63.23
+    "priceILS": 63.23,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "conf": "גבוהה",
@@ -13463,7 +13804,8 @@
   },
   {
     "id": 668,
-    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)"
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "goals": []
   },
   {
     "id": 961,
@@ -13485,7 +13827,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gru/gru08526/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/gurunanda-natural-oil-pulling-oral-rinse-farmed-mint-16-fl-oz-473-ml/142893?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 108.85
+    "priceILS": 108.85,
+    "goals": [
+      "בריאות השן"
+    ]
   },
   {
     "id": 962,
@@ -13507,7 +13852,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tom/tom01376/l/22.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/tom-s-of-maine-antiplaque-whitening-toothpaste-fluoride-free-peppermint-2-count-4-5-oz-127-g-each/158473?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 56.18
+    "priceILS": 56.18,
+    "goals": [
+      "בריאות השן"
+    ]
   },
   {
     "id": 963,
@@ -13530,7 +13878,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08102/l/62.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-paraguard-4-fl-oz-118-ml/76641?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 133.43
+    "priceILS": 133.43,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 964,
@@ -13553,7 +13904,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08078/l/47.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-iron-complex-100-capsules/76631?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 62.23
+    "priceILS": 62.23,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "id": 965,
@@ -13576,7 +13930,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08228/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-d3-k2-peach-apricot-90-chewable-tablets/114861?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 64.89
+    "priceILS": 64.89,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 966,
@@ -13599,7 +13956,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08269/l/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-1-fl-oz-30-ml/128281?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 72.55
+    "priceILS": 72.55,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 967,
@@ -13622,7 +13982,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08111/l/50.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-heightfactor-120-capsules/84898?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 112.59
+    "priceILS": 112.59,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 968,
@@ -13645,7 +14008,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08216/l/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-bioactive-b-complex-120-time-release-tablets/120171?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 124.9
+    "priceILS": 124.9,
+    "goals": [
+      "אנרגיה"
+    ]
   },
   {
     "id": 969,
@@ -13668,7 +14034,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08125/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-magnesium-bioactive-magnesium-citrate-200-mg-120-capsules/82958?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "available": true,
-    "priceILS": 87.95
+    "priceILS": 87.95,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 970,
@@ -14080,7 +14449,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08252/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-inositol-1-000-mg-120-capsules/116461?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 100.7,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 985,
@@ -14102,7 +14474,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08286/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-melatonin-natural-grape-60-chewable-tablets-1-mg-per-tablet/138180?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 36.25,
-    "available": true
+    "available": true,
+    "goals": [
+      "שינה"
+    ]
   },
   {
     "id": 986,
@@ -14124,7 +14499,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08187/l/56.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-paraguard-advanced-intestinal-flora-support-90-softgels/81460?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 131.19,
-    "available": true
+    "available": true,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 987,
@@ -14146,7 +14524,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08084/l/36.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-1-250-mcg-50-000-iu-120-capsules/76634?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 110.94,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 988,
@@ -14168,7 +14549,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00040/l/44.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-advanced-d3-formula-75-mcg-3-000-iu-250-softgels/82953?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 75.2,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 989,
@@ -14194,6 +14578,9 @@
     "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
     "certPhotos": [
       "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah04125/l/50.jpg"
+    ],
+    "goals": [
+      "הרפיית שרירים"
     ]
   },
   {
@@ -14216,7 +14603,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08047/l/45.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-multi-complete-once-daily-multi-vitamin-natural-cherry-90-chewable-tablets/81453?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 72.35,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 991,
@@ -14238,7 +14626,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08218/l/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-magnesium-bioactive-magnesium-citrate-200-mg-250-capsules/107217?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 165.6,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 992,
@@ -14260,7 +14651,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08093/l/48.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-advanced-dmg-dimethylglycine-500-mg-90-chewable-tablets/82954?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 158.9,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 993,
@@ -14282,7 +14676,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08053/l/46.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-aftermeals-fruit-based-enzymes-100-chewable-tablets/76625?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 46.67,
-    "available": true
+    "available": true,
+    "goals": [
+      "עיכול"
+    ]
   },
   {
     "id": 994,
@@ -14311,7 +14708,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08303/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-60-capsules/139593?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 73.93,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 995,
@@ -14340,7 +14740,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08088/l/28.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-inflamix-occasional-inflammation-support-120-capsules/76638?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 100.15,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות מפרקים"
+    ]
   },
   {
     "id": 996,
@@ -14369,7 +14772,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08117/l/28.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-d3-children-s-vitamin-d3-formula-orange-25-mcg-1-000-iu-120-chewable-tablets/76646?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 60.79,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 997,
@@ -14393,7 +14799,11 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/chx/chx04141/l/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-six-magnesium-gummies-sugar-free-raspberry-60-gummies-100-mg-per-gummy/145974?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 66.58,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרפיית שרירים",
+      "עיכול"
+    ]
   },
   {
     "id": 998,
@@ -14422,7 +14832,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00044/l/56.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-250-mcg-10-000-iu-120-softgels/81127?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 91.49,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 999,
@@ -14451,7 +14864,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08220/l/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-zinc-bioactive-zinc-citrate-90-capsules-50-mg-per-capsule/104750?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 61.85,
-    "available": true
+    "available": true,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
   },
   {
     "id": 1000,
@@ -14482,7 +14898,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04104/l/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-sleep-melatonin-gummies-flavored-60-gummies-2-5-mg-per-gummy/104160?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 80.33,
-    "available": true
+    "available": true,
+    "goals": [
+      "שינה"
+    ]
   },
   {
     "id": 1001,
@@ -14511,7 +14930,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08324/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-iron-drops-mixed-berry-2-fl-oz-59-ml/142872?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 76.19,
-    "available": true
+    "available": true,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "id": 1002,
@@ -14540,7 +14962,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08229/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-peach-apricot-90-chewable-tablets/114859?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 79.1,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 1003,
@@ -14569,7 +14994,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08048/l/28.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-multi-complete-once-daily-multi-vitamin-natural-cherry-180-chewable-tablets/76635?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 134.58,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 1004,
@@ -14598,7 +15024,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04111/l/72.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-raspberry-60-gummies-50-mg-per-gummy/102062?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 81.35,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 1005,
@@ -14627,7 +15056,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04112/l/33.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-iron-gummies-grape-60-gummies/102060?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 81.18,
-    "available": true
+    "available": true,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
   },
   {
     "id": 1006,
@@ -14656,7 +15088,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08060/l/55.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-omega-3-platinum-advanced-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/81125?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 238.14,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 1007,
@@ -14685,7 +15118,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08181/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-prenatal-dha-300-60-softgels/76660?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 143.59,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 1008,
@@ -14714,7 +15148,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04111/l/72.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-raspberry-120-gummies-50-mg-per-gummy/120183?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 115.58,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרפיית שרירים"
+    ]
   },
   {
     "id": 1009,
@@ -14743,7 +15180,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08087/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-total-one-prenatal-essential-once-daily-prenatal-120-capsules/76637?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 131.22,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 1010,
@@ -14772,7 +15210,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00038/l/52.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-75-mcg-3-000-iu-120-softgels/76643?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 47.26,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 1011,
@@ -14801,7 +15242,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08253/l/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-inositol-powder-11-5-oz-330-g/116464?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 105.12,
-    "available": true
+    "available": true,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
   },
   {
     "id": 1012,
@@ -14823,7 +15267,10 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04137/l/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-vitamin-d3-k2-gummies-mixed-berries-60-gummies/139275?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 81.14,
-    "available": true
+    "available": true,
+    "goals": [
+      "בריאות עצמות"
+    ]
   },
   {
     "id": 1013,
@@ -14850,7 +15297,8 @@
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm00603/l/17.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-hemp-protein-powder-16-oz-453-g/29630?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 63.02,
-    "available": true
+    "available": true,
+    "goals": []
   },
   {
     "id": 1014,
@@ -14954,7 +15402,10 @@
     "img": "",
     "affiliateUrl": "https://il.iherb.com/pr/doctor-s-finest-collagen-with-biotin-gummies-raspberry-90-gummies/119706?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 52.05,
-    "available": true
+    "available": true,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "id": 1018,
@@ -14979,7 +15430,10 @@
     "img": "",
     "affiliateUrl": "https://il.iherb.com/pr/lifeable-collagen-biotin-gummies-raspberry-60-gummies/124755?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 56.21,
-    "available": true
+    "available": true,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
   },
   {
     "id": 1019,
@@ -15379,5 +15833,165 @@
     "affiliateUrl": "https://il.iherb.com/pr/chocolove-pistachios-sea-salt-in-milk-chocolate-33-cocoa-3-2-oz-90-g/149385?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 19.24,
     "available": true
+  },
+  {
+    "id": 603,
+    "goals": []
+  },
+  {
+    "id": 604,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
+  },
+  {
+    "id": 605,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
+  },
+  {
+    "id": 629,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
+  },
+  {
+    "id": 638,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
+  },
+  {
+    "id": 639,
+    "goals": [
+      "עור, שיער וציפורניים"
+    ]
+  },
+  {
+    "id": 640,
+    "goals": [
+      "שינה",
+      "הרגעה והפחתת מתח"
+    ]
+  },
+  {
+    "id": 641,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
+  },
+  {
+    "id": 642,
+    "goals": [
+      "הרגעה והפחתת מתח",
+      "שינה"
+    ]
+  },
+  {
+    "id": 649,
+    "goals": [
+      "אנרגיה"
+    ]
+  },
+  {
+    "id": 662,
+    "goals": [
+      "אנרגיה"
+    ]
+  },
+  {
+    "id": 667,
+    "goals": [
+      "אנרגיה"
+    ]
+  },
+  {
+    "id": 669,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
+  },
+  {
+    "id": 675,
+    "goals": [
+      "שינה"
+    ]
+  },
+  {
+    "id": 676,
+    "goals": [
+      "שינה"
+    ]
+  },
+  {
+    "id": 677,
+    "goals": [
+      "עיכול"
+    ]
+  },
+  {
+    "id": 690,
+    "goals": [
+      "קשב וריכוז"
+    ]
+  },
+  {
+    "id": 697,
+    "goals": []
+  },
+  {
+    "id": 698,
+    "goals": [
+      "הרפיית שרירים"
+    ]
+  },
+  {
+    "id": 699,
+    "goals": [
+      "הרפיית שרירים"
+    ]
+  },
+  {
+    "id": 701,
+    "goals": [
+      "אנרגיה"
+    ]
+  },
+  {
+    "id": 702,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
+  },
+  {
+    "id": 712,
+    "goals": [
+      "ברזל ואנמיה"
+    ]
+  },
+  {
+    "id": 714,
+    "goals": [
+      "תמיכה חיסונית"
+    ]
+  },
+  {
+    "id": 766,
+    "goals": []
+  },
+  {
+    "id": 767,
+    "goals": []
+  },
+  {
+    "id": 769,
+    "goals": []
+  },
+  {
+    "id": 960,
+    "goals": [
+      "הרגעה והפחתת מתח"
+    ]
   }
 ]
