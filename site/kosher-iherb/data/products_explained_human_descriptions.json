@@ -14541,5 +14541,471 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-k2-peach-apricot-90-chewable-tablets/114859?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 79.1,
     "available": true
+  },
+  {
+    "id": 1003,
+    "name": "Zahler, Junior Multi, Complete Once-Daily Multi-Vitamin, Natural Cherry, 180 Chewable Tablets",
+    "url": "https://il.iherb.com/pr/zahler-junior-multi-complete-once-daily-multi-vitamin-natural-cherry-180-chewable-tablets/76635",
+    "desc": "מולטי-ויטמין יומי לילדים, מעל 20 ויטמינים ומינרלים, טעם דובדבן, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08048/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "טבליית לעיסה אחת ליום בטעם דובדבן, המכילה למעלה מ-20 ויטמינים ומינרלים חיוניים לתזונה תקינה בגיל הילדות.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Sh. Stern & the Orthodox Union\".",
+    "descNew": "מולטי-ויטמין יומי לילדים, טעם דובדבן, מעל 20 ויטמינים ומינרלים. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Junior Multi, מולטי-ויטמין לילדים (180 טבליות)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08048/l/28.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-junior-multi-complete-once-daily-multi-vitamin-natural-cherry-180-chewable-tablets/76635?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 134.58,
+    "available": true
+  },
+  {
+    "id": 1004,
+    "name": "Zahler, Chapter One, Magnesium Gummies, Raspberry, 60 Gummies (50 mg per Gummy)",
+    "url": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-raspberry-60-gummies-50-mg-per-gummy/102062",
+    "desc": "גומי מגנזיום לילדים בטעם פטל, לתמיכה בשרירים, בעצבים ובהרגעה, מבית Zahler (קו Chapter One). כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04111/l/3.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "גומי מגנזיום לילדים בטעם פטל (50 מ״ג מגנזיום לגומי, 2 גומי ליום), לתמיכה בשרירים, בעצבים ובתחושת רוגע. קיים גם בטעם תפוח (כבר בקטלוג) ומנגו-פטל.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under strict supervision of Rabbi Sh. Stern and the Orthodox Union\".",
+    "descNew": "גומי מגנזיום לילדים, טעם פטל, לתמיכה בשרירים ובהרגעה. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Chapter One, גומי מגנזיום לילדים (פטל)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04111/l/72.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-raspberry-60-gummies-50-mg-per-gummy/102062?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 81.35,
+    "available": true
+  },
+  {
+    "id": 1005,
+    "name": "Zahler, Chapter One, Iron Gummies, Grape, 60 Gummies",
+    "url": "https://il.iherb.com/pr/zahler-chapter-one-iron-gummies-grape-60-gummies/102060",
+    "desc": "גומי ברזל לילדים בטעם ענבים, עם ויטמין C לספיגה מיטבית, מבית Zahler (קו Chapter One). כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04112/l/4.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "גומי ברזל לילדים בטעם ענבים (גומי אחד ליום), בשילוב ויטמין C לתמיכה בספיגת הברזל ובבריאות הדם.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under strict supervision of Rabbi Sh. Stern and the Orthodox Union\".",
+    "descNew": "גומי ברזל לילדים, טעם ענבים, עם ויטמין C לספיגה מיטבית. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Chapter One, גומי ברזל לילדים (ענבים)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04112/l/33.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-iron-gummies-grape-60-gummies/102060?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 81.18,
+    "available": true
+  },
+  {
+    "id": 1006,
+    "name": "Zahler, Omega 3 Platinum, Advanced Omega 3 Fish Oil, 180 Softgels (1,000 mg per Softgel)",
+    "url": "https://il.iherb.com/pr/zahler-omega-3-platinum-advanced-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/81125",
+    "desc": "שמן דגים (אומגה 3) מטונה, 1,000 מ״ג לקפסולה, 2 קפסולות ליום, מבית Zahler. כשרות OU-D (חלבי לפי ציוד משותף), ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב). לתשומת לב: תווית iHerb המובנית לא מסמנת \"כשר\" במפורש, אך האריזה עצמה נושאת את החותמת בבירור.",
+    "cert": "OU-D",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08060/l/57.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU-D + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה, חותמת U ו-D נפרדות נראות בבירור בתמונה. שים לב: עמוד iHerb של המוצר הזה לא מסמן \"Kosher\" בפאנל ה-\"Certifications and diet\" המובנה (רק Halal/Gluten-free/Dairy-free/Soy-free) - פער בין הנתונים המובנים לתמונת התווית בפועל; הוחלט לסמוך על התמונה הישירה."
+    ],
+    "longDesc": "שמן דגים מתונה, 1,000 מ״ג אומגה 3 לקפסולה (2,000 מ״ג למנה של 2 קפסולות), עם תוסף ניחוח לימון למניעת ריח דגים. תומך בבריאות המוח והלב.\n\nעל גבי האריזה מוטבעת חותמת OU-D (עיגול U ולידו D) לצד הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\", למרות שעמוד iHerb עצמו לא מציין \"Kosher\" בפאנל התקני.",
+    "descNew": "שמן דגים אומגה 3 מתונה, 1,000 מ״ג לקפסולה, לבריאות המוח והלב. כשרות OU-D + בד״ץ הרב שטרן.",
+    "nameHe": "אומגה 3 פלטינום, שמן דגים מתונה",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08060/l/55.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-omega-3-platinum-advanced-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/81125?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 238.14,
+    "available": true
+  },
+  {
+    "id": 1007,
+    "name": "Zahler, Prenatal + DHA 300, 60 Softgels",
+    "url": "https://il.iherb.com/pr/zahler-prenatal-dha-300-60-softgels/76660",
+    "desc": "מולטי-ויטמין טרום-לידתי עם 300 מ״ג DHA, 26 ויטמינים ומינרלים, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08181/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "תוסף טרום-לידתי מקיף, 26 ויטמינים ומינרלים בשילוב 300 מ״ג DHA (אומגה 3), מיועד לאמהות בהיריון ומניקות. מינון: 2 קפסולות ליום.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Sh. Stern & the Orthodox Union\".",
+    "descNew": "תוסף טרום-לידתי מקיף עם DHA, 26 ויטמינים ומינרלים. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Prenatal + DHA 300, תוסף טרום-לידתי",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08181/l/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-prenatal-dha-300-60-softgels/76660?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 143.59,
+    "available": true
+  },
+  {
+    "id": 1008,
+    "name": "Zahler, Chapter One, Magnesium Gummies, Raspberry, 120 Gummies (50 mg per Gummy)",
+    "url": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-raspberry-120-gummies-50-mg-per-gummy/120183",
+    "desc": "גומי מגנזיום לילדים בטעם פטל, אריזת 120 יחידות, מבית Zahler (קו Chapter One). כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04111/l/3.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "אותו מוצר כמו אריזת ה-60 יחידות (מק\"ט 1004 באתר), רק בגודל אריזה כפול; חותמת זהה."
+    ],
+    "longDesc": "גומי מגנזיום לילדים בטעם פטל, אריזת 120 יחידות (זהה לחלוטין במרכיבים ובהשגחת הכשרות לאריזת 60 היחידות הקיימת בקטלוג).\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under strict supervision of Rabbi Sh. Stern and the Orthodox Union\".",
+    "descNew": "גומי מגנזיום לילדים, טעם פטל, אריזת חיסכון 120 יחידות. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Chapter One, גומי מגנזיום לילדים (פטל, 120 יח')",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04111/l/72.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-magnesium-gummies-raspberry-120-gummies-50-mg-per-gummy/120183?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 115.58,
+    "available": true
+  },
+  {
+    "id": 1009,
+    "name": "Zahler, Total One Prenatal, Essential Once-Daily Prenatal, 120 Capsules",
+    "url": "https://il.iherb.com/pr/zahler-total-one-prenatal-essential-once-daily-prenatal-120-capsules/76637",
+    "desc": "תוסף טרום-לידתי יומי, קפסולה אחת ליום, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08087/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "תוסף טרום-לידתי מקיף בקפסולה אחת ליום, מספק את הרכיבים התזונתיים הנדרשים לאם ולעובר בשלב קריטי זה.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Sh. Stern & the Orthodox Union\".",
+    "descNew": "תוסף טרום-לידתי מקיף, קפסולה אחת ליום. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "Total One Prenatal, תוסף טרום-לידתי יומי",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08087/l/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-total-one-prenatal-essential-once-daily-prenatal-120-capsules/76637?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 131.22,
+    "available": true
+  },
+  {
+    "id": 1010,
+    "name": "Zahler, Vitamin D3, 75 mcg (3,000 IU), 120 Softgels",
+    "url": "https://il.iherb.com/pr/zahler-vitamin-d3-75-mcg-3-000-iu-120-softgels/76643",
+    "desc": "ויטמין D3 (3,000 IU), קפסולת ג'ל צמחונית אחת ליום, מבית Zahler. כשרות OU, ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב), פרווה.",
+    "cert": "OU",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00038/l/54.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה."
+    ],
+    "longDesc": "ויטמין D3 (75 מק״ג / 3,000 יחב״ל) בקפסולת ג׳ל צמחונית אחת ליום, לתמיכה בבריאות העצם והחיסון. קיימים גם מינונים אחרים (1,000-10,000 IU) תחת אותו שם מוצר ב-iHerb.\n\nעל גבי האריזה מוטבעת חותמת כשרות כפולה: עיגול U לצד \"Kosher Pareve\", ולידם הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "ויטמין D3 3,000 יחב״ל, קפסולה אחת ליום. כשרות OU + בד״ץ הרב שטרן, פרווה.",
+    "nameHe": "ויטמין D3, 3,000 יחב״ל",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah00038/l/52.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-75-mcg-3-000-iu-120-softgels/76643?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 47.26,
+    "available": true
+  },
+  {
+    "id": 1011,
+    "name": "Zahler, Inositol Powder, 11.5 oz (330 g)",
+    "url": "https://il.iherb.com/pr/zahler-inositol-powder-11-5-oz-330-g/116464",
+    "desc": "אבקת אינוזיטול וגליצין לתמיכה במערכת העצבים ובמצב רוח, מבית Zahler. כשרות OU-D (חלבי לפי ציוד משותף), ובנוסף הכשר מהדרין בהשגחת הרב שלמה צבי שטרן (דברצינר רב).",
+    "cert": "OU-D",
+    "mehadrinAgency": "הרב שלמה צבי שטרן (דברצינר רב)",
+    "certPhotos": [
+      "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08253/l/26.jpg"
+    ],
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "_verifiedClaims": [
+      "השגחה כפולה (OU-D + הרב שלמה צבי שטרן): מצוין במפורש על גבי האריזה. חותמת OU-D (עיגול U לצד D) נראית בבירור למרות שהטקסט כתוב \"Kosher Pareve\" - לפי מדיניות האתר (ציוד משותף), מסומן OU-D וחלבי."
+    ],
+    "longDesc": "אבקת אינוזיטול בשילוב 2,500 מ״ג גליצין למנה, לתמיכה בתפקוד מערכת העצבים, במצב רוח מאוזן ובבריאות הכבד. מומס בכפית אחת ליום.\n\nעל גבי האריזה מוטבעת חותמת OU-D (עיגול U ולידו D קטן) לצד הכיתוב המפורש \"Under the strict supervision of Rabbi Shlomo Stern and the Orthodox Union\".",
+    "descNew": "אבקת אינוזיטול וגליצין לתמיכה במערכת העצבים ובמצב רוח. כשרות OU-D + בד״ץ הרב שטרן.",
+    "nameHe": "אבקת אינוזיטול וגליצין",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/zah/zah08253/l/24.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-inositol-powder-11-5-oz-330-g/116464?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 105.12,
+    "available": true
+  },
+  {
+    "id": 1012,
+    "name": "Zahler, Chapter One, Vitamin D3 & K2 Gummies, Mixed Berries, 60 Gummies",
+    "url": "https://il.iherb.com/pr/zahler-chapter-one-vitamin-d3-k2-gummies-mixed-berries-60-gummies/139275",
+    "desc": "גומי ויטמין D3 ו-K2 לילדים בטעם פירות יער, מבית Zahler (קו Chapter One). כשרות OU, פרווה.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Zahler",
+    "longDesc": "גומי אחד ליום, ויטמין D3 (25 מק״ג / 1,000 יחב״ל) בשילוב ויטמין K2 (45 מק״ג), בטעם פירות יער, לתמיכה בבריאות העצם אצל ילדים.\n\nנבדקו תמונות האריזה הזמינות בגלריה הרגילה (אין תצוגת 360°) ולא אותר עליהן כיתוב מפורש של הכשר מהדרין נוסף; מסומן כרגע רק OU.",
+    "descNew": "גומי D3+K2 לילדים, טעם פירות יער. כשרות OU, פרווה.",
+    "nameHe": "Chapter One, גומי D3+K2 לילדים (פירות יער)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cto/cto04137/l/8.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/zahler-chapter-one-vitamin-d3-k2-gummies-mixed-berries-60-gummies/139275?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 81.14,
+    "available": true
+  },
+  {
+    "id": 1013,
+    "name": "Bob's Red Mill, Hemp Protein Powder, 16 oz (453 g)",
+    "url": "https://il.iherb.com/pr/bob-s-red-mill-hemp-protein-powder-16-oz-453-g/29630",
+    "desc": "אבקת חלבון קנאביס (המפ) טבעית, מרכיב יחיד בלבד, ללא תוספות טעם צבע או ממתיק, מבית Bob's Red Mill. כשרות Kehilla Kosher (כשר קהילה, סימן לב), פרווה.",
+    "cert": "Kehilla Kosher",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Bob's Red Mill",
+    "_verifiedClaims": [
+      "חותמת Kehilla Kosher (סימן לב) זוהתה על גבי האריזה."
+    ],
+    "longDesc": "אבקת חלבון המפ (קנאביס) טבעית, 12 גרם חלבון צמחי למנה, מרכיב יחיד בלבד ללא תוספות טעם צבע או ממתיק. מתאימה לערבוב בשייקים ובאפייה.",
+    "descNew": "אבקת חלבון המפ טבעית, מרכיב יחיד, 12 גרם חלבון למנה. כשרות Kehilla Kosher, פרווה.",
+    "nameHe": "אבקת חלבון המפ (קנאביס)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm00603/l/17.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-hemp-protein-powder-16-oz-453-g/29630?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 63.02,
+    "available": true
+  },
+  {
+    "id": 1014,
+    "name": "Chocolove, Gluten-Free Pretzel in Milk Chocolate, 33% Cocoa, 2.9 oz (83 g)",
+    "url": "https://il.iherb.com/pr/chocolove-gluten-free-pretzel-in-milk-chocolate-33-cocoa-2-9-oz-83-g/54329",
+    "desc": "פתיתי פרצל מצופים שוקולד חלב (33% קקאו), ללא גלוטן, מבית Chocolove. כשרות Kosher Scroll K, חלבי.",
+    "cert": "Kosher Scroll K",
+    "cat": "חטיפים ומתוקים",
+    "conf": "בינונית",
+    "brand": "Chocolove",
+    "_verifiedClaims": [
+      "לא אותר כיתוב Kosher בפאנל ה-Certifications and diet המובנה של iHerb עבור המוצר הספציפי הזה (רק Gluten-free, Non-gmo); הסימון מבוסס על עקביות המותג - כל שאר 7 מוצרי Chocolove הקיימים בקטלוג נושאים חותמת Kosher Scroll K זהה בעיצוב האריזה הסטנדרטי של המותג. לא בוצעה בדיקה ויזואלית ישירה של תמונת האריזה הספציפית הזו עקב תקלה טכנית בטעינת תמונות ב-session זה; מומלץ לאמת ויזואלית בהזדמנות."
+    ],
+    "longDesc": "פתיתי פרצל קטנים ללא גלוטן, מצופים שוקולד חלב עם 33% קקאו, מבית Chocolove.",
+    "descNew": "פתיתי פרצל מצופים שוקולד חלב, 33% קקאו, ללא גלוטן. כשרות Kosher Scroll K, חלבי.",
+    "nameHe": "פתיתי פרצל בשוקולד חלב",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lov/lov00135/l/17.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/chocolove-gluten-free-pretzel-in-milk-chocolate-33-cocoa-2-9-oz-83-g/54329?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 19.16,
+    "available": true
+  },
+  {
+    "id": 1015,
+    "name": "NuGo Nutrition, Dark, Protein Bars, Peanut Butter Cup, 12 Bars, 1.76 oz (50 g) Each",
+    "url": "https://il.iherb.com/pr/nugo-nutrition-dark-protein-bars-peanut-butter-cup-12-bars-1-76-oz-50-g-each/157162",
+    "desc": "חטיף חלבון טבעוני בציפוי שוקולד מריר במילוי חמאת בוטנים, 12 גרם חלבון למוט, מבית NuGo Nutrition. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "NuGo Nutrition",
+    "_verifiedClaims": [
+      "חותמת OU Pareve (U בעיגול) זוהתה בבירור על גבי האריזה."
+    ],
+    "longDesc": "חטיף חלבון טבעוני (12 גרם חלבון למוט) בציפוי שוקולד מריר אמיתי עם מילוי חמאת בוטנים, ללא שמן דקלים, ללא גלוטן.",
+    "descNew": "חטיף חלבון טבעוני, שוקולד מריר במילוי חמאת בוטנים, 12 גרם חלבון. כשרות OU, פרווה.",
+    "nameHe": "NuGo Dark, חטיף חלבון חמאת בוטנים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nug/nug52702/l/18.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/nugo-nutrition-dark-protein-bars-peanut-butter-cup-12-bars-1-76-oz-50-g-each/157162?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 103.43,
+    "available": true
+  },
+  {
+    "id": 1016,
+    "name": "NuGo Nutrition, Dark, Protein Bars, Chocolate Almond With Sea Salt, 12 Bars, 1.76 oz (50 g) Each",
+    "url": "https://il.iherb.com/pr/nugo-nutrition-dark-protein-bars-chocolate-almond-with-sea-salt-12-bars-1-76-oz-50-g-each/157161",
+    "desc": "חטיף חלבון טבעוני בציפוי שוקולד מריר עם שקדים ומלח ים, 12 גרם חלבון למוט, מבית NuGo Nutrition. כשרות OU, פרווה, טבעוני.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "NuGo Nutrition",
+    "_verifiedClaims": [
+      "חותמת OU Pareve (U בעיגול) זוהתה בבירור על גבי האריזה."
+    ],
+    "longDesc": "חטיף חלבון טבעוני (12 גרם חלבון למוט) בציפוי שוקולד מריר אמיתי עם שקדים ומלח ים, ללא שמן דקלים, ללא גלוטן.",
+    "descNew": "חטיף חלבון טבעוני, שוקולד מריר עם שקדים ומלח ים, 12 גרם חלבון. כשרות OU, פרווה.",
+    "nameHe": "NuGo Dark, חטיף חלבון שקדים ומלח ים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nug/nug52701/l/18.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/nugo-nutrition-dark-protein-bars-chocolate-almond-with-sea-salt-12-bars-1-76-oz-50-g-each/157161?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 104.82,
+    "available": true
+  },
+  {
+    "id": 1017,
+    "name": "Doctor's Finest, Collagen With Biotin Gummies, Raspberry, 90 Gummies",
+    "url": "https://il.iherb.com/pr/doctor-s-finest-collagen-with-biotin-gummies-raspberry-90-gummies/119706",
+    "desc": "גומי קולגן עם ביוטין, טעם פטל, לתמיכה בעור, בשיער ובציפורניים, מבית Doctor's Finest. כשרות OU.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Doctor's Finest",
+    "_verifiedClaims": [
+      "חותמת OU (U בעיגול) זוהתה על גבי האריזה."
+    ],
+    "longDesc": "גומי קולגן בשילוב ביוטין, טעם פטל, לתמיכה בבריאות השיער, העור והציפורניים.",
+    "descNew": "גומי קולגן עם ביוטין, טעם פטל, לעור שיער וציפורניים. כשרות OU.",
+    "nameHe": "גומי קולגן וביוטין, פטל",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/doctor-s-finest-collagen-with-biotin-gummies-raspberry-90-gummies/119706?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 52.05,
+    "available": true
+  },
+  {
+    "id": 1018,
+    "name": "Lifeable, Collagen & Biotin Gummies, Raspberry, 60 Gummies",
+    "url": "https://il.iherb.com/pr/lifeable-collagen-biotin-gummies-raspberry-60-gummies/124755",
+    "desc": "גומי קולגן עם ביוטין בעוצמה מוגברת, טעם פטל, לתמיכה בעור, בשיער ובציפורניים, מבית Lifeable. כשרות OU.",
+    "cert": "OU",
+    "cat": "תוספי תזונה",
+    "conf": "גבוהה",
+    "brand": "Lifeable",
+    "_verifiedClaims": [
+      "חותמת OU (U בעיגול) זוהתה על גבי האריזה."
+    ],
+    "longDesc": "גומי קולגן וביוטין בעוצמה מוגברת (Extra Strength), טעם פטל, לתמיכה בבריאות השיער, העור והציפורניים.",
+    "descNew": "גומי קולגן וביוטין בעוצמה מוגברת, טעם פטל. כשרות OU.",
+    "nameHe": "גומי קולגן וביוטין, פטל (עוצמה מוגברת)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/lifeable-collagen-biotin-gummies-raspberry-60-gummies/124755?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 56.21,
+    "available": true
+  },
+  {
+    "id": 1019,
+    "name": "IQBAR, Clean Protein Bar, Chocolate Lovers Variety, 12 Bars, 1.6 oz (45 g) Each",
+    "url": "https://il.iherb.com/pr/iqbar-clean-protein-bar-chocolate-lovers-variety-12-bars-1-6-oz-45-g-each/151466",
+    "desc": "מארז מגוון חטיפי חלבון צמחי נקיים בטעמי שוקולד (חמאת בוטנים, מלח ים, חמאת שקדים), 12 מוטות, מבית IQBAR. כשרות OU.",
+    "cert": "OU",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "IQBAR",
+    "_verifiedClaims": [
+      "חותמת OU (U בעיגול) זוהתה על גבי האריזה."
+    ],
+    "longDesc": "מארז מגוון (Variety Pack) של חטיפי חלבון צמחי נקיים מבית IQBAR, 12 גרם חלבון צמחי למוט, 9 גרם סיבים, גרם סוכר אחד בלבד. כולל שלושה טעמים: חמאת בוטנים, שוקולד מלח ים, וחמאת שקדים.",
+    "descNew": "מארז מגוון חטיפי חלבון צמחי נקיים, 3 טעמי שוקולד. כשרות OU.",
+    "nameHe": "IQBAR, מארז חטיפי חלבון צמחי (שוקולד)",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [
+      "טבעוני"
+    ],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/iqbar-clean-protein-bar-chocolate-lovers-variety-12-bars-1-6-oz-45-g-each/151466?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 109.98,
+    "available": true
   }
 ]

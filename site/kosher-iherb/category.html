@@ -819,7 +819,7 @@
     { key: 'שינה',           test: t => /melatonin|מלטונין|\bsleep\b|שינה/i.test(t) },
     { key: 'אנרגיה',         test: t => /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i.test(t) },
     { key: 'הידרציה ואלקטרוליטים', test: t => /hydration|הידרציה|electrolyte|אלקטרוליט/i.test(t) },
-    { key: 'קשב וריכוז',     test: t => /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i.test(t) },
+    { key: 'קשב וריכוז',     test: t => /focus|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה|ריכוז(?!\s*(גבוה|נמוך|של|חלבון|MGO|ה))/i.test(t) },
     { key: 'הרגעה והפחתת מתח', test: t => /destress|de-stress|stress relief|הרגעה|הפחתת מתח|\bgaba\b|l-theanine|תיאנין|lemon balm|מליסה|ashwagandha|אשווגנדה|adaptogen|אדפטוגן/i.test(t) },
     { key: 'תמיכה חיסונית',  test: t => /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה|propolis|פרופוליס|colostrum|קולוסטרום/i.test(t) },
     // "עיכול" בלי גבול-מילה תופס גם "מערכת העיכול" כאזכור אגבי (לדוגמה "עדין על מערכת
@@ -848,7 +848,7 @@
     'שינה': /melatonin|מלטונין|\bsleep\b|שינה/i,
     'אנרגיה': /\benergy\b|אנרגיה|NAD\+|nicotinamide riboside/i,
     'הידרציה ואלקטרוליטים': /hydration|הידרציה|electrolyte|אלקטרוליט/i,
-    'קשב וריכוז': /focus|ריכוז|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה/i,
+    'קשב וריכוז': /focus|memory|זיכרון|cognitive|קוגניטיבי|ginkgo|גינקגו|bacopa|בקופה|ריכוז(?!\s*(גבוה|נמוך|של|חלבון|MGO|ה))/i,
     'הרגעה והפחתת מתח': /destress|de-stress|stress relief|הרגעה|הפחתת מתח|\bgaba\b|l-theanine|תיאנין|lemon balm|מליסה|ashwagandha|אשווגנדה|adaptogen|אדפטוגן/i,
     'תמיכה חיסונית': /\bimmune\b|חיסוני|elderberry|סמבוקוס|echinacea|אכינצאה|propolis|פרופוליס|colostrum|קולוסטרום/i,
     'עיכול': /digest|fiber|סיבים|מערכת העיכול|עיכול|בריאות המעי|פעילות מעיים/i,
