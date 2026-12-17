@@ -15304,5 +15304,80 @@
     "affiliateUrl": "https://il.iherb.com/pr/iqbar-plant-protein-bar-7-flavor-sampler-7-bars-1-6-oz-45-g-each/160221?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 64.01,
     "available": true
+  },
+  {
+    "id": 1031,
+    "name": "Chocolove, Pecans, Cookies & Sea Salt in Milk Chocolate, 33% Cocoa, 3.2 oz (90 g)",
+    "url": "https://il.iherb.com/pr/chocolove-pecans-cookies-sea-salt-in-milk-chocolate-33-cocoa-3-2-oz-90-g/154580",
+    "desc": "שוקולד חלב (33% קקאו) עם פקאן, עוגיות ומלח ים, מבית Chocolove. כשרות Kosher Scroll K, חלבי.",
+    "cert": "Kosher Scroll K",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "Chocolove",
+    "_verifiedClaims": [
+      "חותמת Kosher Scroll K + כיתוב DAIRY אומתו ויזואלית בתמונת הפאנל האחורי שהמשתמשת צילמה בעצמה."
+    ],
+    "longDesc": "שוקולד חלב עם פקאן, פירורי עוגיות ומלח ים, 33% קקאו, מבית Chocolove.",
+    "descNew": "שוקולד חלב עם פקאן, עוגיות ומלח ים. כשרות Kosher Scroll K, חלבי.",
+    "nameHe": "שוקולד חלב פקאן, עוגיות ומלח ים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/chocolove-pecans-cookies-sea-salt-in-milk-chocolate-33-cocoa-3-2-oz-90-g/154580?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 19.24,
+    "available": true
+  },
+  {
+    "id": 1032,
+    "name": "Chocolove, Toffee & Almonds in Milk Chocolate, 33% Cocoa, 3.2 oz (90 g)",
+    "url": "https://il.iherb.com/pr/chocolove-toffee-almonds-in-milk-chocolate-33-cocoa-3-2-oz-90-g/32394",
+    "desc": "שוקולד חלב (33% קקאו) עם טופי ושקדים, מבית Chocolove. כשרות Kosher Scroll K, חלבי.",
+    "cert": "Kosher Scroll K",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "Chocolove",
+    "_verifiedClaims": [
+      "חותמת Kosher Scroll K + כיתוב DAIRY אומתו ויזואלית בתמונת הפאנל האחורי שהמשתמשת צילמה בעצמה."
+    ],
+    "longDesc": "שוקולד חלב עם טופי (חמאה אמיתית) ושקדים, 33% קקאו, מבית Chocolove.",
+    "descNew": "שוקולד חלב עם טופי ושקדים. כשרות Kosher Scroll K, חלבי.",
+    "nameHe": "שוקולד חלב טופי ושקדים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/chocolove-toffee-almonds-in-milk-chocolate-33-cocoa-3-2-oz-90-g/32394?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 19.16,
+    "available": true
+  },
+  {
+    "id": 1033,
+    "name": "Chocolove, Pistachios & Sea Salt in Milk Chocolate, 33% Cocoa, 3.2 oz (90 g)",
+    "url": "https://il.iherb.com/pr/chocolove-pistachios-sea-salt-in-milk-chocolate-33-cocoa-3-2-oz-90-g/149385",
+    "desc": "שוקולד חלב (33% קקאו) עם פיסטוקים ומלח ים, מבית Chocolove. כשרות Kosher Scroll K, חלבי.",
+    "cert": "Kosher Scroll K",
+    "cat": "חטיפים ומתוקים",
+    "conf": "גבוהה",
+    "brand": "Chocolove",
+    "_verifiedClaims": [
+      "חותמת Kosher Scroll K + כיתוב DAIRY אומתו ויזואלית בתמונת הפאנל האחורי שהמשתמשת צילמה בעצמה."
+    ],
+    "longDesc": "שוקולד חלב עם פיסטוקים ומלח ים, 33% קקאו, מבית Chocolove.",
+    "descNew": "שוקולד חלב עם פיסטוקים ומלח ים. כשרות Kosher Scroll K, חלבי.",
+    "nameHe": "שוקולד חלב פיסטוקים ומלח ים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": [],
+    "img": "",
+    "affiliateUrl": "https://il.iherb.com/pr/chocolove-pistachios-sea-salt-in-milk-chocolate-33-cocoa-3-2-oz-90-g/149385?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 19.24,
+    "available": true
   }
 ]
