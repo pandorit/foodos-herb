@@ -70,17 +70,27 @@ export async function injectHomeMeta(context) {
     const baseProducts = extractProducts(await baseRes.text());
     const overrideProducts = overrideRes.ok ? JSON.parse(await overrideRes.text()) : [];
     const overrideMap = new Map(overrideProducts.map(p => [String(p.id), p]));
-    const products = baseProducts
-      .filter(p => !p.suspended && p.available !== false)
-      .map(p => overrideMap.has(String(p.id)) ? Object.assign({}, p, overrideMap.get(String(p.id))) : p)
-      .slice(0, SAMPLE_SIZE);
+    // Same merge as the client's own initProducts(), so the counts below match
+    // exactly what a real visitor's browser would eventually compute itself.
+    const allProducts = baseProducts
+      .filter(p => !p.suspended)
+      .map(p => overrideMap.has(String(p.id)) ? Object.assign({}, p, overrideMap.get(String(p.id))) : p);
+    overrideProducts.forEach(p => { if (!allProducts.find(b => String(b.id) === String(p.id))) allProducts.push(p); });
 
-    if (!products.length) return originResponse;
+    if (!allProducts.length) return originResponse;
 
+    const products = allProducts.filter(p => p.available !== false).slice(0, SAMPLE_SIZE);
     const html = products.map(buildProductSnippet).join('\n');
+
+    const totalCount = allProducts.length;
+    const catCount = new Set(allProducts.map(p => p.cat).filter(Boolean)).size;
+    const certCount = new Set(allProducts.map(p => p.cert).filter(c => c && c !== 'כלי מטבח')).size;
 
     return new HTMLRewriter()
       .on('#product-grid', { element(el) { el.setInnerContent(html, { html: true }); } })
+      .on('#stat-products', { element(el) { el.setInnerContent(totalCount + '+'); } })
+      .on('#stat-cats', { element(el) { el.setInnerContent(String(catCount)); } })
+      .on('#stat-certs', { element(el) { el.setInnerContent(String(certCount)); } })
       .transform(originResponse);
   } catch (err) {
     console.error('home-meta injection failed:', err && err.stack || err);

@@ -1926,6 +1926,12 @@
       } catch (e) { console.warn('Could not fetch products JSON, using embedded data:', e.message); }
       allProducts = rawProducts.filter(p => !p.suspended);
 
+      // אם לא נטען אף מוצר (לדוגמה: בוט שמכבד את robots.txt לא יכול לקרוא
+      // data/products-data.js, כי /kosher-iherb/data/ חסום שם בכוונה מפני גריפה),
+      // לא ממשיכים לרנדר "לא נמצאו מוצרים" על גבי התוכן שהוזרק כבר בצד השרת
+      // ל-#product-grid - משאירים את זה כמו שזה במקום למחוק אותו.
+      if (allProducts.length === 0) return;
+
       // טעינת מיפוי slug אנגלי -> שם קטגוריה בעברית
       let slugToHebrew = {};
       try {
