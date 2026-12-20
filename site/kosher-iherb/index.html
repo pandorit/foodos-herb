@@ -2234,7 +2234,10 @@
       } else if (activeSort === 'name-asc') {
         return (a.nameHe || a.name || '').localeCompare(b.nameHe || b.name || '', 'he');
       }
-      // ברירת מחדל: מועדפים ראשונים
+      // ברירת מחדל: מועדפים ראשונים - אבל לא בתוך תגיות עם מיון-שכבות ייעודי
+      // (עשיר בחלבון / ללא גלוטן למעלה), כי שם "מועדף" כללי (לדוגמה Bragg Liquid
+      // Aminos, רוטב) עלול לעקוף מוצרים שהחלבון/הגלוטן הוא הייעוד המרכזי שלהם
+      if (activeTag === 'עשיר בחלבון' || activeTag === 'ללא גלוטן') return 0;
       return (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0);
     });
     currentPage = 0;
