@@ -34,12 +34,15 @@ function buildProductSnippet(p) {
   const name = p.nameHe || p.name || '';
   const desc = (p.descNew || p.desc || '').substring(0, 200);
   const price = p.priceILS ? Number(p.priceILS).toLocaleString('he-IL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' ₪' : '';
-  const productUrl = 'product.html?id=' + p.id;
-  // category.html already accepts the raw Hebrew category name via ?cat= as a
+  // Clean URL forms (no ".html") so these links don't add to the .html/clean-URL
+  // duplication Search Console already shows for category pages reached via
+  // other, older internal links elsewhere on the site.
+  const productUrl = 'product?id=' + p.id;
+  // category page already accepts the raw Hebrew category name via ?cat= as a
   // back-compat fallback (alongside the newer English slug), so linking with it
   // directly here needs no duplicate of index.html's slug table.
-  const brandUrl = 'brand.html?b=' + encodeURIComponent(p.brand || '');
-  const catUrl = 'category.html?cat=' + encodeURIComponent(p.cat || '');
+  const brandUrl = 'brand?b=' + encodeURIComponent(p.brand || '');
+  const catUrl = 'category?cat=' + encodeURIComponent(p.cat || '');
   return `<div class="card-body">
     <div class="card-brand-row"><a href="${brandUrl}" class="card-brand-link">${esc(p.brand)}</a><a href="${catUrl}" class="card-cat-link">${esc(p.cat)}</a></div>
     <div class="card-name">${esc(name)}</div>
