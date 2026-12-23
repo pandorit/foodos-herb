@@ -469,6 +469,9 @@
     <div class="results-meta">
       <span class="results-count" id="results-count">טוען...</span>
     </div>
+    <div class="mehadrin-search-wrap" style="margin-bottom:1rem;">
+      <input type="text" id="mehadrin-search" class="mehadrin-search-input" placeholder="🔍 חיפוש לפי שם מוצר או מותג..." autocomplete="off" oninput="filterMehadrinProducts(this.value)" style="width:100%;max-width:420px;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--radius);font-size:0.9rem;font-family:inherit;text-align:right;background:#fff;">
+    </div>
     <div class="dept-select-wrap" id="dept-select-wrap" style="display:none">
       <select class="dept-select" id="dept-select" onchange="jumpToDept(this.value)">
         <option value="" disabled selected>קפצו לגוף המהדרין ←</option>
@@ -676,13 +679,32 @@
     wrap.style.display = visible.length > 1 ? 'block' : 'none';
   }
 
-  function appendCards(grid, products) {
+  function appendCards(grid, products, groupSlug) {
     products.forEach(p => {
       const div = document.createElement('div');
       div.className = 'product-card' + (p.available === false ? ' card-unavailable' : '');
+      if (groupSlug) div.dataset.group = groupSlug;
+      div.dataset.search = ((p.name||'') + ' ' + (p.brand||'')).toLowerCase();
       div.innerHTML = buildCard(p);
       grid.appendChild(div);
     });
+  }
+
+  function filterMehadrinProducts(query) {
+    const q = query.trim().toLowerCase();
+    const cards = document.querySelectorAll('#product-grid .product-card');
+    const groupHasMatch = {};
+    cards.forEach(card => {
+      const match = !q || (card.dataset.search||'').includes(q);
+      card.style.display = match ? '' : 'none';
+      if (match && card.dataset.group) groupHasMatch[card.dataset.group] = true;
+    });
+    document.querySelectorAll('#product-grid [data-group]').forEach(el => {
+      if (el.classList.contains('product-card')) return;
+      el.style.display = groupHasMatch[el.dataset.group] ? '' : 'none';
+    });
+    const visibleCount = Array.from(cards).filter(c => c.style.display !== 'none').length;
+    document.getElementById('results-count').textContent = q ? `${visibleCount} מוצרים תואמים` : `${cards.length} מוצרים`;
   }
 
   function renderAll(groups) {
@@ -697,13 +719,14 @@
     Object.keys(groups).forEach(agency => {
       const items = groups[agency];
       if (!items.length) return;
+      const groupSlug = slugify(agency);
       grid.insertAdjacentHTML('beforeend', `
-        <div class="subsection-header" id="dept-${slugify(agency)}" style="grid-column:1/-1">
+        <div class="subsection-header" id="dept-${groupSlug}" data-group="${groupSlug}" style="grid-column:1/-1">
           <span class="subsection-title">${MEHADRIN_DEPT_ICON[agency]||'⭐'} ${agency}</span>
           <span class="subsection-count">${items.length} מוצרים</span>
         </div>
-        ${MEHADRIN_DEPT_INFO[agency] ? `<div style="grid-column:1/-1;background:var(--teal-light);border-radius:var(--radius);padding:0.9rem 1.1rem;font-size:0.82rem;color:var(--teal-dark);line-height:1.6;margin-top:-0.6rem;display:flex;gap:0.8rem;align-items:flex-start;">${MEHADRIN_DEPT_LOGO[agency] ? `<img src="${MEHADRIN_DEPT_LOGO[agency]}" alt="חותמת ${agency}" style="width:48px;height:48px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid var(--teal-xlight);flex-shrink:0;" loading="lazy" onerror="this.remove()">` : ''}<span>${MEHADRIN_DEPT_LOGO[agency] ? '' : '⭐ '}${MEHADRIN_DEPT_INFO[agency]}</span></div>` : ''}`);
-      appendCards(grid, items);
+        ${MEHADRIN_DEPT_INFO[agency] ? `<div data-group="${groupSlug}" style="grid-column:1/-1;background:var(--teal-light);border-radius:var(--radius);padding:0.9rem 1.1rem;font-size:0.82rem;color:var(--teal-dark);line-height:1.6;margin-top:-0.6rem;display:flex;gap:0.8rem;align-items:flex-start;">${MEHADRIN_DEPT_LOGO[agency] ? `<img src="${MEHADRIN_DEPT_LOGO[agency]}" alt="חותמת ${agency}" style="width:48px;height:48px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid var(--teal-xlight);flex-shrink:0;" loading="lazy" onerror="this.remove()">` : ''}<span>${MEHADRIN_DEPT_LOGO[agency] ? '' : '⭐ '}${MEHADRIN_DEPT_INFO[agency]}</span></div>` : ''}`);
+      appendCards(grid, items, groupSlug);
     });
 
     initLikes();
