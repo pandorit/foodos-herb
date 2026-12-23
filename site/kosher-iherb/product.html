@@ -819,7 +819,7 @@
               <strong>⚠️ הערת כשרות:</strong> <span id="cert-note-text"></span>
             </div>
             <div id="dairy-note-box" style="display:none; background:var(--teal-light); border:1.5px solid var(--teal); border-radius:10px; padding:10px 14px; margin:10px 0 4px; font-size:.87rem; color:var(--teal-dark); direction:rtl; line-height:1.5;">
-              <strong>🥛 לגבי הכשרות חלבית:</strong> כשרות חלבית בארה"ב מבוססת לרוב על "חלב סתם" ולא בהכרח חלב ישראל (דהיינו פיקוח ממשלתי, לא פיקוח יהודי בזמן החליבה, לפי היתר של הרב משה פיינשטיין). מי שמקפיד/ה על חלב ישראל, יש לחפש על האריזה סימון מפורש כמו Cholov Yisroel או Mehadrin.
+              <strong>🥛 לגבי הכשרות חלבית:</strong> <span id="dairy-note-text">כשרות חלבית בארה"ב מבוססת לרוב על "חלב סתם" ולא בהכרח חלב ישראל (דהיינו פיקוח ממשלתי, לא פיקוח יהודי בזמן החליבה, לפי היתר של הרב משה פיינשטיין). מי שמקפיד/ה על חלב ישראל, יש לחפש על האריזה סימון מפורש כמו Cholov Yisroel או Mehadrin.</span>
             </div>
             <hr class="divider">
             <div class="product-long-desc" id="product-long-desc"></div>
@@ -868,7 +868,7 @@
 
             <div class="detail-row" id="sidebar-dairy-row" style="display:none;">
               <span class="detail-label">סיווג</span>
-              <span class="detail-value"><span class="detail-badge-dairy">🥛 חלבי</span></span>
+              <span class="detail-value"><span class="detail-badge-dairy" id="sidebar-dairy-badge">🥛 חלבי</span></span>
             </div>
 
             <div class="detail-row" id="sidebar-mehadrin-row" style="display:none;">
@@ -1450,6 +1450,10 @@
       if (product.dairy) {
         document.getElementById('sidebar-dairy-row').style.display = 'flex';
         document.getElementById('dairy-note-box').style.display = 'block';
+        if (product.dairyEquipment) {
+          document.getElementById('sidebar-dairy-badge').textContent = '🥛 חלבי (ציוד)';
+          document.getElementById('dairy-note-text').textContent = 'המוצר עצמו אינו מכיל רכיב חלבי. הסימון "DE" (Dairy Equipment) מתחת לסמל הכשרות מציין שהוא יוצר על ציוד המשמש גם למוצרים חלביים, ולכן מוגדר הלכתית כחלבי לכל דבר, ולא ניתן להגדירו פרווה.';
+        }
       }
 
       if (product.mehadrinAgency) {
