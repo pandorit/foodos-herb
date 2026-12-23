@@ -162,6 +162,18 @@ Tags like "ללא גלוטן", "אורגני", "טבעוני" are matched by reg
 
 ---
 
+## Email / Newsletter Infrastructure
+
+- **ESP:** Encharge.io (קהילת פודוס, broadcasts מ-`news@foodos.co.il`, שם שולח "פודיז - פודים שומרי כשרות")
+- **רישום דומיין / DNS:** MyNames.co.il (לא Cloudflare - Cloudflare Pages משרת רק את תת-הדומיין `online.foodos.co.il`, תשתית נפרדת לגמרי מרשומות המייל)
+- **רשומות DNS נדרשות ל-Encharge** (ב-`foodos.co.il` ב-MyNames): CNAME `en1._domainkey`, `m1._domainkey`, `smtpapi`, `smtpapi2`, `maillinkforward`, `maillinkforwarding` + TXT `encverify` - כולן מצביעות ל-`*.encharge-mail.com`
+- **SPF קיים (root domain):** `v=spf1 a mx include:_spf.myinbox.co.il ~all` (ישן, לא קשור ל-Encharge)
+- **תקרית 2026-12-23:** טסטים מה-builder של Encharge הפסיקו להגיע לגמרי. עמוד "Email Domains" ב-Encharge הראה "DNS records missing" לדומיין `foodos.co.il`, למרות שבדיקת DNS ישירה (`nslookup` מול 8.8.8.8) הראתה שכל הרשומות קיימות ותקינות. **הפתרון היה פשוט לחיצה על כפתור "Verify"** בעמוד Domain Verification של Encharge - הסטטוס המקומי אצלם היה פשוט מיושן/תקוע, לא ה-DNS בפועל עצמו.
+- אחרי התיקון, הטסט הגיע אבל נחת בספאם - התברר שלדומיין **אין רשומת DMARC בכלל**. נוספה: TXT `_dmarc.foodos.co.il` = `v=DMARC1; p=none; rua=mailto:foodos.is.online@gmail.com`.
+- **לפעם הבאה שדיוור/טסט לא מגיע:** (1) בדקי קודם את עמוד Domain Verification ב-Encharge ולחצי Verify אם צריך - לפני שמניחים שה-DNS עצמו נשבר. (2) ודאי שרשומת ה-DMARC קיימת. (3) חימום הדרגתי (לא לשלוח לכל הרשימה מיד אחרי תקופת תקלה) ולבקש "לא ספאם" מנמענים אמיתיים עוזר ל-Gmail "לסמוך" מחדש על הדומיין מהר יותר. (4) מוניטין השולח שנצבר במשך שנים לא נמחק מתקלה טכנית חד-פעמית כזו. (5) לבדוק בלשונית People ב-Encharge אם נמענים סומנו Bounced/Suppressed בתקופת התקלה (ולשחרר אותם אם סומנו בטעות).
+
+---
+
 ## Design System
 
 - Primary teal: `#4A9D9A`
