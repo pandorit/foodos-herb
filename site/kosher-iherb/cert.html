@@ -369,7 +369,7 @@
       <a href="category.html?cat=legumes">קטניות</a>
       <a href="category.html?cat=legumes-rice-pasta">אורז ופסטה</a>
       <a href="category.html?cat=cereal">דגני בוקר</a>
-      <a href="category.html?cat=kitchen">מטבח</a>
+      <a href="category.html?cat=kitchen">בית ומטבח</a>
     </div>
     <div class="mega-col">
       <span class="mega-col-title">חטיפים ומתוקים</span>
@@ -394,6 +394,7 @@
       <a href="category.html?cat=protein-products">מוצרי חלבון</a>
       <a href="category.html?cat=supplements">תוספי תזונה</a>
       <a href="category.html?cat=kitchen-tools">כלי מטבח</a>
+      <a href="category.html?cat=baby">לאם ולתינוק</a>
       <a href="mehadrin.html" style="color:#A855F7;font-weight:700;">⭐ מהדרין <span style="font-weight:400;opacity:.7">/ Mehadrin</span></a>
     </div>
   </div>
@@ -515,7 +516,8 @@
     'ממרחים':'🍯','פסטה':'🍝','קטניות':'🫘','חטיפים':'🍿',
     'דגנים':'🌾','ריבות':'🍓','אגוזים וזרעים':'🥜','ממתקים':'🍬',
     'קפה':'☕','תיבול':'🌶️','אסייתי':'🍜','קונדיטוריה':'🎂',
-    'כלי מטבח':'🔪','שתייה':'🧉','בריאות':'💚'
+    'כלי מטבח':'🔪','שתייה':'🧉','בריאות':'💚',
+    'בית ומטבח':'🧽','אם ותינוק':'👶'
   };
   // cert logo images — folder: images/certs/
   const certImages = {
@@ -540,7 +542,7 @@
   const certFallbackText = {
     'OU':'OU','OK':'OK','KOF-K':'K','Star-K':'★K','KSA':'KSA',
     'EarthKosher':'🌍','COR':'COR','CRC':'cRc','Kehilla Kosher':'K',
-    'KA':'KA','Kosher Check':'✓','Kosher Scroll K':'K','כלי מטבח':'🔪','KCK':'KCK','RCC':'RCC','Star D':'D','KLBD':'KLBD','AKC':'AKC'
+    'KA':'KA','Kosher Check':'✓','Kosher Scroll K':'K','כלי מטבח':'🔪','KCK':'KCK','RCC':'RCC','Star D':'D','KLBD':'KLBD','AKC':'AKC','לא מזון':'🏠'
   };
 
   let certProducts = [];
@@ -626,8 +628,8 @@
 
     // Populate הכשרויות nav dropdown
     const navCertCount = {};
-    allProducts.forEach(p => { if (p.cert && p.cert !== 'כלי מטבח') navCertCount[p.cert] = (navCertCount[p.cert]||0) + 1; });
-    const navCertNames = [...new Set(allProducts.map(p => p.cert).filter(c => c && c !== 'כלי מטבח'))]
+    allProducts.forEach(p => { if (p.cert && p.cert !== 'כלי מטבח' && p.cert !== 'לא מזון') navCertCount[p.cert] = (navCertCount[p.cert]||0) + 1; });
+    const navCertNames = [...new Set(allProducts.map(p => p.cert).filter(c => c && c !== 'כלי מטבח' && c !== 'לא מזון'))]
       .sort((a,b) => (navCertCount[b]||0) - (navCertCount[a]||0));
     const ddCertsList = document.getElementById('dd-certs-list');
     if (ddCertsList) {
