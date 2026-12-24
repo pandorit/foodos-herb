@@ -17390,5 +17390,27 @@
     "affiliateUrl": "https://il.iherb.com/pr/zahler-vitamin-d3-120-softgels-50-mcg-2-000-iu-each/81131?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 45.25,
     "available": true
+  },
+  {
+    "id": 1095,
+    "name": "Frontier Co-op, Pink Peppercorns, 0.88 oz (25 g)",
+    "url": "https://il.iherb.com/pr/frontier-co-op-pink-peppercorns-0-88-oz-25-g/35490",
+    "desc": "גרגרי פלפל ורוד מברזיל, במטחנה מתכווננת לטחינה טרייה. פלפל ורוד הוא זן שונה מפלפל שחור רגיל, עם טעם מתוק-חריף עדין ונימות הדרים. כשרות KSA.",
+    "cert": "KSA",
+    "cat": "תבלינים",
+    "conf": "גבוהה",
+    "brand": "Frontier Co-op",
+    "longDesc": "גרגרי פלפל ורוד (Pink Peppercorns) גדלים בברזיל, וממין צמח שונה לחלוטין מפלפל שחור. הטעם שלהם מתוק-חריף ועדין יותר, עם נימות הדרים קלות. מתאימים במיוחד לדגים ולמנות עדינות, וכן לקינוחי פירות. האריזה כוללת מטחנה מתכווננת לטחינה טרייה.",
+    "descNew": "גרגרי פלפל ורוד מברזיל במטחנה מתכווננת. טעם מתוק-חריף עדין עם נימות הדרים, מצוין לדגים ולמנות עדינות.",
+    "nameHe": "גרגרי פלפל ורוד",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": false,
+    "tags": [],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro18272/l/2.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-pink-peppercorns-0-88-oz-25-g/35490?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 35.98,
+    "available": true
   }
 ]
