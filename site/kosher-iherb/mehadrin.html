@@ -492,10 +492,11 @@
 </section>
 
 <!-- ── HOME & KITCHEN TEASER ── -->
-<section class="other-cats-section">
+<section class="other-cats-section" id="home-kitchen-teaser" style="display:none">
   <div class="container">
     <div class="other-cats-title">🧽 לא כל מוצר צריך הכשר. גלו גם מוצרי בית ומטבח איכותיים מ-iHerb</div>
-    <div class="other-cats-row"><a href="category.html?cat=kitchen" class="other-cat-pill">🧽 לבית ולמטבח ←</a></div>
+    <div class="product-grid" id="home-kitchen-grid" style="margin-bottom:1.2rem"></div>
+    <div class="other-cats-row"><a href="category.html?cat=kitchen" class="other-cat-pill">🧽 לכל מוצרי הבית והמטבח ←</a></div>
   </div>
 </section>
 
@@ -620,6 +621,18 @@
     }
 
     const mehadrinProducts = rawProducts.filter(p => p.mehadrinAgency);
+
+    const homeKitchenProducts = rawProducts.filter(p => p.cat === 'בית ומטבח' && p.available !== false);
+    if (homeKitchenProducts.length) {
+      const grid = document.getElementById('home-kitchen-grid');
+      homeKitchenProducts.slice(0, 4).forEach(p => {
+        const div = document.createElement('div');
+        div.className = 'product-card';
+        div.innerHTML = buildCard(p);
+        grid.appendChild(div);
+      });
+      document.getElementById('home-kitchen-teaser').style.display = '';
+    }
 
     const agencyOrder = ['בד"ץ העדה החרדית', 'הרב וייסמנדל (ניטרא מונסי)', 'הרב שלמה צבי שטרן (דברצינר רב)', 'בד"ץ שיכון סקווירא (ניו סקוור, NSK)'];
     const groups = {};
@@ -796,7 +809,7 @@
           </div>
         </div>
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
-        <span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>
+        ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
         ${p.nameHe ? `<div class="card-name-he">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
         ${(() => {
           const raw = (p.desc||'').replace(/\s*—\s*/g, ', ');
