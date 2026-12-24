@@ -469,8 +469,12 @@
     <div class="results-meta">
       <span class="results-count" id="results-count">טוען...</span>
     </div>
-    <div class="mehadrin-search-wrap" style="margin-bottom:1rem;">
-      <input type="text" id="mehadrin-search" class="mehadrin-search-input" placeholder="🔍 חיפוש לפי שם מוצר או מותג..." autocomplete="off" oninput="filterMehadrinProducts(this.value)" style="width:100%;max-width:420px;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--radius);font-size:0.9rem;font-family:inherit;text-align:right;background:#fff;">
+    <div class="mehadrin-search-wrap" style="margin-bottom:1rem;display:flex;gap:0.7rem;flex-wrap:wrap;align-items:center;">
+      <input type="text" id="mehadrin-search" class="mehadrin-search-input" placeholder="🔍 חיפוש לפי שם מוצר או מותג..." autocomplete="off" oninput="applyMehadrinFilters()" style="flex:1;min-width:220px;max-width:420px;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--radius);font-size:0.9rem;font-family:inherit;text-align:right;background:#fff;">
+      <div id="mehadrin-goal-wrap" style="display:none;align-items:center;gap:0.5rem;">
+        <span style="font-size:0.85rem;color:var(--text-mid, #3D3D3D);white-space:nowrap;">מה ברצונכם לחזק:</span>
+        <select id="mehadrin-goal-select" class="sort-select" onchange="applyMehadrinFilters()" style="padding:9px 12px;border:1.5px solid var(--border);border-radius:var(--radius);font-size:0.9rem;font-family:inherit;background:#fff;"></select>
+      </div>
     </div>
     <div class="dept-select-wrap" id="dept-select-wrap" style="display:none">
       <select class="dept-select" id="dept-select" onchange="jumpToDept(this.value)">
@@ -620,6 +624,15 @@
     document.getElementById('stat-brands').textContent = new Set(mehadrinProducts.map(p => p.brand).filter(Boolean)).size;
     document.getElementById('stat-agencies').textContent = Object.keys(groups).filter(a => groups[a].length).length;
 
+    const goalSet = new Set(mehadrinProducts.flatMap(p => Array.isArray(p.goals) ? p.goals : []));
+    if (goalSet.size) {
+      const goals = ['הכל', ...[...goalSet].sort((a,b) => a.localeCompare(b,'he'))];
+      document.getElementById('mehadrin-goal-select').innerHTML = goals.map(g =>
+        `<option value="${g.replace(/"/g,'&quot;')}">${g==='הכל'?'הכל':g}</option>`
+      ).join('');
+      document.getElementById('mehadrin-goal-wrap').style.display = 'flex';
+    }
+
     renderAll(groups);
   }
 
@@ -685,26 +698,35 @@
       div.className = 'product-card' + (p.available === false ? ' card-unavailable' : '');
       if (groupSlug) div.dataset.group = groupSlug;
       div.dataset.search = ((p.name||'') + ' ' + (p.brand||'')).toLowerCase();
+      div.dataset.goals = (Array.isArray(p.goals) ? p.goals : []).join('|');
       div.innerHTML = buildCard(p);
       grid.appendChild(div);
     });
   }
 
-  function filterMehadrinProducts(query) {
-    const q = query.trim().toLowerCase();
+  function applyMehadrinFilters() {
+    const q = (document.getElementById('mehadrin-search').value||'').trim().toLowerCase();
+    const goalSelect = document.getElementById('mehadrin-goal-select');
+    const goal = goalSelect && goalSelect.value && goalSelect.value !== 'הכל' ? goalSelect.value : '';
     const cards = document.querySelectorAll('#product-grid .product-card');
     const groupHasMatch = {};
+    let visibleCount = 0;
     cards.forEach(card => {
-      const match = !q || (card.dataset.search||'').includes(q);
+      const matchesSearch = !q || (card.dataset.search||'').includes(q);
+      const matchesGoal = !goal || (card.dataset.goals||'').split('|').includes(goal);
+      const match = matchesSearch && matchesGoal;
       card.style.display = match ? '' : 'none';
-      if (match && card.dataset.group) groupHasMatch[card.dataset.group] = true;
+      if (match) {
+        visibleCount++;
+        if (card.dataset.group) groupHasMatch[card.dataset.group] = true;
+      }
     });
     document.querySelectorAll('#product-grid [data-group]').forEach(el => {
       if (el.classList.contains('product-card')) return;
       el.style.display = groupHasMatch[el.dataset.group] ? '' : 'none';
     });
-    const visibleCount = Array.from(cards).filter(c => c.style.display !== 'none').length;
-    document.getElementById('results-count').textContent = q ? `${visibleCount} מוצרים תואמים` : `${cards.length} מוצרים`;
+    const filtering = q || goal;
+    document.getElementById('results-count').textContent = filtering ? `${visibleCount} מוצרים תואמים` : `${cards.length} מוצרים`;
   }
 
   function renderAll(groups) {
