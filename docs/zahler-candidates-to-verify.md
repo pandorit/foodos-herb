@@ -64,25 +64,35 @@
 - MasterPeace With L-Theanine & Zembrin®, 60 Capsules
 - Apple Cider Vinegar + Sunfiber, 60 Capsules
 
-## 🔲 לא נבדק עדיין בכלל (batch ראשון - הבדיקה נכשלה טכנית, סוכן הרקע לא הצליח לצלם מסך)
+## ✅ batch ראשון - נבדק ויזואלית ב-2026-12-24 (בסשן הראשי, לא ברקע), נוספו ids 1079-1094
 
-1. [Zahler, Berberine, 60 Capsules](https://il.iherb.com/pr/x/146059)
-2. [Zahler, Magnesium Complex, 60 Capsules](https://il.iherb.com/pr/x/146061)
-3. [Zahler, Chapter One, Omega Gummies, Flavored, 60 Gummies](https://il.iherb.com/pr/x/107159)
-4. [Zahler, Chapter One, Omega Gummies with Omega 3 Fatty Acids Including DHA & EPA, 120 Gummies](https://il.iherb.com/pr/x/120191)
-5. [Zahler, Mighty Mini™ Prenatal + DHA, 90 Softgels](https://il.iherb.com/pr/x/76663)
-6. [Zahler, Multivitamin, One Daily, 60 Capsules](https://il.iherb.com/pr/x/108993)
-7. [Zahler, Junior C™, Children's Chewable Vitamin C, Natural Orange, 250 mg, 90 Chewable Tablets](https://il.iherb.com/pr/x/81139)
-8. [Zahler, Chapter Six, Beet Root Gummies, Dark Cherry, 60 Gummies](https://il.iherb.com/pr/x/140381)
-9. [Zahler, Methylfolate, 120 Capsules (1,000 mcg DFE per Capsule)](https://il.iherb.com/pr/x/120185)
-10. [Zahler, Melatonin Chewables, Orange, 5 mg, 60 Chewable Tablets](https://il.iherb.com/pr/x/138178)
-11. [Zahler, Mushroom Complex, 60 Capsules](https://il.iherb.com/pr/x/148328)
-12. [Zahler, Zinc Lozenges, Bioactive Zinc & Elderberry, Elderberry, 90 Lozenges](https://il.iherb.com/pr/x/104751)
-13. [Zahler, Pure Way-C, Vitamin C and Bioflavonoids, 1,000 mg, 90 Tablets](https://il.iherb.com/pr/x/76650)
-14. [Zahler, BioDophilus25™, Advanced Probiotic Formula, 60 Capsules](https://il.iherb.com/pr/x/120175)
-15. [Zahler, HeightFactor Chews™, Natural Berry, 60 Chewable Tablets](https://il.iherb.com/pr/x/138182)
-16. [Zahler, Chapter Six, Apple Cider Vinegar Gummies, Apple, 60 Gummies](https://il.iherb.com/pr/x/111874)
-17. [Zahler, Chapter Six™, Prenatal Gummies, Grape, 60 Gummies](https://il.iherb.com/pr/x/140383)
-18. [Zahler, Male Vitality+™, 120 Tablets](https://il.iherb.com/pr/x/120182)
-19. [Zahler, ParaGuard™, 30 Capsules](https://il.iherb.com/pr/x/142875)
-20. [Zahler, Vitamin D3, 120 Softgels (50 mcg (2,000 IU)) Each](https://il.iherb.com/pr/x/81131)
+1. Berberine, 60 Capsules → id 1079, OU-D + שטרן
+2. Magnesium Complex, 60 Capsules → id 1080, OU-D + שטרן
+3. Chapter One, Omega Gummies, Flavored, 60 Gummies → id 1081, OU-D + שטרן
+4. Chapter One, Omega Gummies with Omega 3 (DHA & EPA), 120 Gummies → id 1082, OU-D + שטרן
+5. Mighty Mini™ Prenatal + DHA, 90 Softgels → id 1083, OU-D + שטרן
+6. Multivitamin, One Daily, 60 Capsules → id 1084, OU-D + שטרן
+7. Junior C™, Children's Chewable Vitamin C, 90 Chewable Tablets → id 1085, OU (לא חלבי) + שטרן
+10. Melatonin Chewables, Orange, 5 mg, 60 Chewable Tablets → id 1086, OU-D + שטרן
+11. Mushroom Complex, 60 Capsules → id 1087, OU-D + שטרן
+12. Zinc Lozenges, Bioactive Zinc & Elderberry, 90 Lozenges → id 1088, OU-D + שטרן
+13. Pure Way-C, Vitamin C and Bioflavonoids, 1,000 mg, 90 Tablets → id 1089, OU-D + שטרן
+14. BioDophilus25™, Advanced Probiotic Formula, 60 Capsules → id 1090, OU-D + שטרן
+15. HeightFactor Chews™, Natural Berry, 60 Chewable Tablets → id 1091, OU-D + שטרן
+17. Chapter Six™, Prenatal Gummies, Grape, 60 Gummies → id 1092, OU-D + שטרן
+18. Male Vitality+™, 120 Tablets → id 1093, OU-D + שטרן
+20. Vitamin D3, 120 Softgels (50 mcg (2,000 IU)) → id 1094, OU-D + שטרן
+
+## ❌ batch ראשון - נבדק ונפסל (בעיה בחותמת, לא ברקע)
+
+8. Chapter Six, Beet Root Gummies, Dark Cherry, 60 Gummies - חותמת "KOSHER PAREVE" עם סמל עגול "B" לא מזוהה (לא OU, לא שטרן), ואין "Kosher" בשדה ה-Certifications המובנה של iHerb. לא נוסף לקטלוג כלל (גם לא בלי מהדרין) עד שיזוהה הגוף.
+16. Chapter Six, Apple Cider Vinegar Gummies, Apple, 60 Gummies - אותה בעיה בדיוק כמו #8 (אותו סמל "B" לא מזוהה, אין Kosher בשדה המובנה). לא נוסף.
+19. ParaGuard™, 30 Capsules - יש OU רגיל (ותג "B" נוסף לא מזוהה) אבל **אין** טקסט "Rabbi Stern" בשום מקום על התווית. לא מועמד מהדרין. (יש כאן גם SKU נוזלי 4 fl oz שהמשתמשת מצאה בעבר עם החותמת - זה SKU שונה, טרם נבדק)
+9. Methylfolate, 120 Capsules - כפילות, כבר קיים בקטלוג כ-id 539 (OU-D + שטרן, אומת בדצמבר)
+
+**הערה חשובה שהתגלתה בבדיקה הזו:** לא כל קו "Chapter Six" של Zahler עקבי - חלק מהמוצרים (Prenatal Gummies, Shilajit, Beet Soft Chews וכו') נושאים OU-D+שטרן כרגיל, ואחרים (Beet Root Gummies, ACV Gummies) נושאים סמל "B" שונה לגמרי בלי שטרן. חובה לבדוק כל SKU בנפרד, גם בתוך אותו תת-מותג.
+
+## 🔲 נותר לבדוק בעתיד (אם המשתמשת תרצה להמשיך)
+
+- מוצא ה-SKU הנוזלי של ParaGuard (4 fl oz) שהוזכר ב-CLAUDE.md כ"נמצא בעבר" - טרם אומת ויזואלית
+- סמל "B" הלא מזוהה (#8, #16 למעלה) - אם יזוהה בעתיד כגוף כשרות מוכר, אפשר לחזור ולהוסיף את שני המוצרים האלה
