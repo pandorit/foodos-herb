@@ -1232,11 +1232,11 @@
     // Build nav dropdowns (categories, brands)
     const allCatNames = [...new Set(allProducts.flatMap(p => Array.isArray(p.cat) ? p.cat : [p.cat]).filter(Boolean))].sort((a,b) => a.localeCompare(b,'he'));
     document.getElementById('cats-dd-list').innerHTML = allCatNames.map(c =>
-      `<a href="category.html?cat=${catSlug(c)}" class="nav-dd-item">${c}</a>`
+      `<a href="category?cat=${catSlug(c)}" class="nav-dd-item">${c}</a>`
     ).join('');
     const allBrandNames = [...new Set(allProducts.map(p => p.brand).filter(Boolean))].sort((a,b) => a.localeCompare(b,'he'));
     document.getElementById('brands-dd-list').innerHTML = allBrandNames.map(b =>
-      `<a href="brand.html?b=${encodeURIComponent(b)}" class="nav-dd-item">${b}</a>`
+      `<a href="brand?b=${encodeURIComponent(b)}" class="nav-dd-item">${b}</a>`
     ).join('');
 
     // Count products per cert
@@ -1312,7 +1312,7 @@
                 <div class="cert-mini-label">מותגים</div>
               </div>
             </div>
-            ${pCount > 0 ? `<a href="cert.html?c=${encodeURIComponent(c.cert)}" class="cert-card-link">כל המוצרים ←</a>` : '<span style="font-size:.75rem;color:var(--text-soft)">אין מוצרים כרגע</span>'}
+            ${pCount > 0 ? `<a href="cert?c=${encodeURIComponent(c.cert)}" class="cert-card-link">כל המוצרים ←</a>` : '<span style="font-size:.75rem;color:var(--text-soft)">אין מוצרים כרגע</span>'}
           </div>
         </div>`;
     }).join('');

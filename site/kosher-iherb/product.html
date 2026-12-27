@@ -1151,17 +1151,17 @@
       // Categories
       const cats = [...new Set(active.flatMap(p => Array.isArray(p.cat) ? p.cat : [p.cat]).filter(Boolean))].sort();
       document.getElementById('cats-dd-list').innerHTML = cats.map(c =>
-        `<a class="nav-dd-item" href="category.html?cat=${catSlug(c)}">${c}</a>`
+        `<a class="nav-dd-item" href="category?cat=${catSlug(c)}">${c}</a>`
       ).join('');
       // Brands
       const brandNames = [...new Set(active.map(p => p.brand).filter(Boolean))].sort();
       document.getElementById('brands-dd-list').innerHTML = brandNames.map(b =>
-        `<a class="nav-dd-item" href="brand.html?b=${encodeURIComponent(b)}">${b}</a>`
+        `<a class="nav-dd-item" href="brand?b=${encodeURIComponent(b)}">${b}</a>`
       ).join('');
       // Certs
       const certNames = [...new Set(active.map(p => p.cert).filter(c => c && c !== 'כלי מטבח' && c !== 'לא מזון'))].sort();
       document.getElementById('certs-dd-list').innerHTML = certNames.map(c =>
-        `<a class="nav-dd-item" href="cert.html?cert=${encodeURIComponent(c)}">${c}</a>`
+        `<a class="nav-dd-item" href="cert?c=${encodeURIComponent(c)}">${c}</a>`
       ).join('');
 
       renderProduct(product, brands, products);
@@ -1183,7 +1183,7 @@
       const catStr = catDisplay(product.cat);
       const catLink = document.getElementById('breadcrumb-cat');
       catLink.textContent = catStr;
-      catLink.href = 'category.html?cat=' + catSlug(product.cat);
+      catLink.href = 'category?cat=' + catSlug(product.cat);
       document.getElementById('breadcrumb-product').textContent = product.nameHe || product.name;
 
       // ── Structured data (Schema.org)
@@ -1366,7 +1366,7 @@
       const backBtn = document.createElement('a');
       backBtn.className = 'btn-secondary';
       backBtn.textContent = 'לקטגוריה';
-      backBtn.href = 'category.html?cat=' + catSlug(product.cat);
+      backBtn.href = 'category?cat=' + catSlug(product.cat);
       btnGroup.appendChild(backBtn);
 
       // ── Share via WhatsApp (לעצמך או לאחרים)
@@ -1410,7 +1410,7 @@
 
           alts.forEach(function(alt) {
             const a = document.createElement('a');
-            a.href = 'product.html?id=' + alt.id;
+            a.href = 'product?id=' + alt.id;
             a.style.cssText = 'display:flex;align-items:center;gap:10px;text-decoration:none;background:white;border:1px solid #C8E4E3;border-radius:9px;padding:9px 12px;margin-bottom:6px;transition:box-shadow .15s;';
             a.onmouseenter = function(){ this.style.boxShadow='0 2px 8px rgba(71,58,94,.15)'; };
             a.onmouseleave = function(){ this.style.boxShadow='none'; };
@@ -1439,15 +1439,15 @@
       // ── Sidebar details
       const sidebarCert = document.getElementById('sidebar-cert');
       sidebarCert.textContent = certText;
-      sidebarCert.href = 'cert.html?c=' + encodeURIComponent(product.cert || '');
+      sidebarCert.href = 'cert?c=' + encodeURIComponent(product.cert || '');
 
       const sidebarCat = document.getElementById('sidebar-cat');
       sidebarCat.textContent = catStr;
-      sidebarCat.href = 'category.html?cat=' + catSlug(product.cat);
+      sidebarCat.href = 'category?cat=' + catSlug(product.cat);
 
       const sidebarBrand = document.getElementById('sidebar-brand');
       sidebarBrand.textContent = product.brand || '';
-      sidebarBrand.href = 'brand.html?b=' + encodeURIComponent(product.brand || '');
+      sidebarBrand.href = 'brand?b=' + encodeURIComponent(product.brand || '');
 
 
       if (product.dairy) {
@@ -1504,9 +1504,9 @@
           }
           const nameLink = document.getElementById('cert-name-link');
           nameLink.textContent = product.cert;
-          nameLink.href = 'cert.html?c=' + encodeURIComponent(product.cert);
+          nameLink.href = 'cert?c=' + encodeURIComponent(product.cert);
           document.getElementById('cert-desc-text').innerHTML =
-            blurb + ' <a href="cert.html?c=' + encodeURIComponent(product.cert) + '">עוד על הגוף נותן ההכשרות ←</a>';
+            blurb + ' <a href="cert?c=' + encodeURIComponent(product.cert) + '">עוד על הגוף נותן ההכשרות ←</a>';
           document.getElementById('cert-col').style.display = 'flex';
         }
       }
@@ -1576,7 +1576,7 @@
 
           const pageLink = document.createElement('a');
           pageLink.className = 'related-link-product';
-          pageLink.href = 'product.html?id=' + rel.id;
+          pageLink.href = 'product?id=' + rel.id;
           pageLink.textContent = 'פרטים';
 
           const iherbLink = document.createElement('a');
