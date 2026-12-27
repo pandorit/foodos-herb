@@ -490,7 +490,7 @@
       <div class="cat-emoji-display">📝</div>
       <h1 class="cat-title"><span class="cat-title-plain">כל ההמלצות מהפוסטים</span><br><span class="cat-title-script">במקום אחד, בלי לחפש</span></h1>
       <p class="cat-subtitle">כל המוצרים מרשימות ההמלצות שלנו, מהחדשה לישנה, עם קישור ישיר לכל אחד מהם. אם הגעתם הנה בעקבות פוסט ספציפי, המוצר שחיפשתם כנראה כאן.</p>
-      <p class="cat-subtitle">המחירים הם המחיר הרגיל באיהרב לפני הנחות, והם משתנים לפי שער הדולר.</p>
+      <p class="cat-subtitle">המחירים לפי איהרב ומשתנים לפי שער הדולר. בזמן מבצע מוצג גם המחיר אחרי ההנחה.</p>
       <div class="cat-stats">
         <div><div class="cat-stat-num" id="stat-products">—</div><div class="cat-stat-label">מוצרים</div></div>
         <div><div class="cat-stat-num" id="stat-brands">—</div><div class="cat-stat-label">מותגים</div></div>
@@ -596,6 +596,12 @@
   // רשימות ההמלצות מהפוסטים, מהחדשה (למעלה) לישנה (למטה). סדר המזהים = סדר ההופעה בפוסט.
   // להוספת מוצר לרשימה: להוסיף את ה-id שלו למערך ids של החלק המתאים.
   // חלק ג' עדיין בעבודה (דצמבר 2026), יתעדכן כשהפוסט יהיה סופי.
+  // מבצע פעיל: כל עוד לא עבר end, הכרטיסים מציגים את המחיר אחרי ההנחה ליד המחיר הרגיל.
+  // אחרי end חוזרים אוטומטית למחיר הרגיל בלבד. למבצע הבא: לעדכן כאן את הקוד, האחוז והתאריך.
+  const SALE = { code: 'LASTSALE26', rate: 0.20, minUSD: 80, end: Date.parse('2026-12-30T20:00:00+02:00') };
+  function saleActive() { return Date.now() < SALE.end; }
+  function fmtILS(n) { return n.toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+
   const POST_PARTS = [
     { key: 'c', title: "📝 רשימה ג': מוצרים קולינריים שלא תמצאו בסופר", note: 'דצמבר 2026', ids: [
       262,461,498,499,                      // Brownie Brittle
@@ -1102,9 +1108,11 @@
           <div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex-shrink:0;">
             <div style="display:flex;align-items:center;gap:5px;">
               ${sizeStr ? `<span class="card-size-tag">${sizeStr}</span>` : ''}
+              ${p.priceILS && saleActive() ? `<span class="card-discount-badge">${Math.round(SALE.rate*100)}% הנחה</span>` : ''}
             </div>
             ${p.priceILS ? `<div style="display:flex;align-items:baseline;gap:5px;">
-              <span class="card-price-final">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</span>
+              <span class="card-price-final">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${fmtILS(saleActive() ? Number(p.priceILS)*(1-SALE.rate) : Number(p.priceILS))} ₪</span>
+              ${saleActive() ? `<span class="card-price-original">${fmtILS(Number(p.priceILS))} ₪</span>` : ''}
             </div>` : ''}
             ${p.perUnitLabel ? `<span style="font-size:0.64rem;color:var(--text-soft)">${p.perUnitLabel}</span>` : ''}
           </div>
@@ -1112,6 +1120,7 @@
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
         ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
         ${p.nameHe ? `<div class="card-name-he">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
+        ${p.priceILS && saleActive() ? `<div class="card-coupon-note">המחיר אחרי ${Math.round(SALE.rate*100)}% עם קוד ${SALE.code}, בסל מעל ${SALE.minUSD}$</div>` : ''}
         ${(() => {
           const raw = (p.desc||'').replace(/\s*—\s*/g, ', ');
           // מגן על נקודה עשרונית (כמו 4.7) לפני פיצול למשפטים, כדי שלא תיחתך/תתהפך חזותית (bidi)
