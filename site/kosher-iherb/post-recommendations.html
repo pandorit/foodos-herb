@@ -633,7 +633,7 @@
       { label: "מיונז שמן אבוקדו של Chosen", ids: [686,685] },
       478,388,                              // דבש חריף, ממרח אנשובי
       172,                                  // שמן אגוזי מלך
-      643,706,                              // מאצ'ה ותערובת ירוקים
+      643,706,1085,                         // מאצ'ה, תערובת ירוקים, ויטמין C לילדים
       227,                                  // FryAway
     ]},
     { key: 'b', title: "📝 רשימה ב': חטיפי חלבון, אבקות ועוד", note: 'בלאק פריידיי, נובמבר 2026', ids: [
@@ -1067,7 +1067,7 @@
 
   // מספר היחידות באריזה מתוך השם (למשל "4 Bars", "10 Bars", "12 Cookies"), כדי להציג מחיר ליחידה
   function unitCount(p) {
-    const m = (p.name || '').match(/\b(\d+)\s*(Bars|Cookies|Count|Packets|Pouches|Bags|Sticks|Bites)\b/i);
+    const m = (p.name || '').match(/\b(\d+)\s*(Bars|Cookies|Count|Packets|Pouches|Bags|Sticks|Bites|Chewable Tablets|Chewables|Tablets|Gummies)\b/i);
     return m && +m[1] > 1 ? +m[1] : 0;
   }
 
