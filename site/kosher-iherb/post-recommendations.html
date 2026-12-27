@@ -608,6 +608,7 @@
   // רשימות ההמלצות מהפוסטים, מהחדשה (למעלה) לישנה (למטה). סדר המזהים = סדר ההופעה בפוסט.
   // להוספת מוצר לרשימה: להוסיף את ה-id שלו למערך ids של החלק המתאים.
   // כמה טעמים של אותו מוצר בכרטיס אחד: לשים את ה-ids שלהם בסוגריים מרובעים, למשל [1096,1097].
+  // עם כותרת לקבוצה: { label: "Chocolove עם אגוזים", ids: [879,880] }
   // חלק ג' עדיין בעבודה (דצמבר 2026), יתעדכן כשהפוסט יהיה סופי.
   // מבצע פעיל: כל עוד לא עבר end, הכרטיסים מציגים את המחיר אחרי ההנחה ליד המחיר הרגיל.
   // אחרי end חוזרים אוטומטית למחיר הרגיל בלבד. למבצע הבא: לעדכן כאן את הקוד, האחוז והתאריך.
@@ -619,7 +620,10 @@
     { key: 'c', title: "📝 רשימה ג': מוצרים קולינריים שלא תמצאו בסופר", note: 'דצמבר 2026', ids: [
       [262,461,498,499],                    // Brownie Brittle (כרטיס אחד, כמה טעמים)
       815,740,822,823,824,531,              // Tru Fru
-      90,879,716,880,717,715,718,1033,1032,1031,1014, // Chocolove
+      90,                                   // Chocolove מריר 88%
+      { label: "Chocolove עם אגוזים", ids: [879,880,1033,1031,1032] },
+      { label: "Chocolove עם מילוי", ids: [716,717] },
+      { label: "Chocolove עם פירות ופריכים", ids: [715,718,1014] },
       96,410,408,507,                       // מלחים
       99,644,                               // אסייתי
       683,686,478,388,                      // רטבים, דבש חריף, ממרח אנשובי
@@ -634,7 +638,7 @@
       432,433,434,435,475,                  // True Citrus + תמצית לימון
       722,                                  // מלבין קפה
       81,724,681,                           // מייפל, גהי, גוצ'וגארו
-      715,716,717,718,                      // Chocolove
+      { label: "השוקולדים של Chocolove", ids: [715,716,717,718] },
       648,                                  // מלטונין
     ]},
     { key: 'a', title: "📝 רשימה א': ההמלצות הראשונות", note: 'בלאק פריידיי, נובמבר 2026', ids: [
@@ -864,10 +868,11 @@
     // בקבוצה נשארים רק הטעמים שקיימים בקטלוג; טעם אזל עובר לסוף הקבוצה.
     const parts = POST_PARTS.map(part => {
       const items = part.ids.map(x => {
-        if (!Array.isArray(x)) return byId[x];
-        const group = x.map(id => byId[id]).filter(Boolean)
+        const label = x && x.label, ids = Array.isArray(x) ? x : (x && x.ids);
+        if (!ids) return byId[x];
+        const group = ids.map(id => byId[id]).filter(Boolean)
           .sort((a, b) => (a.available === false) - (b.available === false));
-        return group.length > 1 ? { group } : group[0];
+        return group.length > 1 ? { group, label } : group[0];
       }).filter(Boolean);
       return Object.assign({}, part, { items, products: items.flatMap(it => it.group || [it]) });
     });
@@ -997,7 +1002,7 @@
       const div = document.createElement('div');
       if (p.group) {
         div.className = 'product-card flavor-card';
-        div.innerHTML = buildGroupCard(p.group, prefix);
+        div.innerHTML = buildGroupCard(p.group, prefix, p.label);
         grid.appendChild(div);
         startFlavorRotation(div);
         return;
@@ -1017,11 +1022,11 @@
 
   // כרטיס אחד לכמה טעמים: כל טעם הוא "חלונית" מלאה (תמונה, מחיר, קישור קנייה), ורק אחת מוצגת.
   // שורת התמונות הקטנות מראה מיד שיש כמה טעמים; לחיצה מחליפה טעם, והתמונה מתחלפת לבד עד שנוגעים.
-  function buildGroupCard(group, prefix) {
+  function buildGroupCard(group, prefix, label) {
     const gid = 'fg-' + (prefix || 'x') + '-' + group[0].id;
     const bar = (active) => `
       <div class="flavor-bar" role="group" aria-label="בחירת טעם">
-        <div class="flavor-bar-label">${group.length} טעמים, לחצו לבחירה:</div>
+        <div class="flavor-bar-label">${label ? label + ": " + group.length + " סוגים" : group.length + " טעמים"}, לחצו לבחירה:</div>
         ${group.map((g, i) => `<button type="button" class="flavor-thumb${i === active ? ' active' : ''}"
             onclick="event.stopPropagation();pickFlavor('${gid}',${i},true)" title="${flavorName(g).replace(/"/g, '')}"
             aria-label="${flavorName(g).replace(/"/g, '')}" aria-pressed="${i === active}">
