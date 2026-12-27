@@ -133,6 +133,9 @@
 
     /* ── PRODUCT GRID ── */
     .product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+    .brand-section-title { grid-column: 1 / -1; margin: 1.6rem 0 0; padding-bottom: .5rem; border-bottom: 2px solid var(--border, #e5e0d8); font-size: 1.25rem; font-weight: 700; color: var(--text, #222); }
+    .brand-section-title:first-child { margin-top: 0; }
+    .brand-section-count { font-weight: 400; font-size: .95rem; color: var(--text-soft, #777); }
     .product-card { background: var(--card-bg); border-radius: var(--radius-lg); overflow: hidden; transition: transform .22s, box-shadow .22s; cursor: pointer; }
     .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
     .card-img-wrap { background: white; height: 170px; display: flex; align-items: center; justify-content: center; position: relative; border-bottom: 1px solid rgba(0,0,0,.04); }
@@ -543,7 +546,39 @@
       return;
     }
 
-    grid.innerHTML = products.map(p => {
+    const sections = BRAND_SECTIONS[brandName];
+    if (sections) {
+      const byId = {}; products.forEach(p => { byId[p.id] = p; });
+      const used = new Set();
+      let html = '';
+      sections.forEach(s => {
+        const items = s.ids.map(id => byId[id]).filter(Boolean);
+        if (!items.length) return;
+        items.forEach(p => used.add(p.id));
+        html += `<h3 class="brand-section-title">${s.title} <span class="brand-section-count">(${items.length})</span></h3>` + items.map(renderCard).join('');
+      });
+      const rest = products.filter(p => !used.has(p.id));
+      if (rest.length) html += `<h3 class="brand-section-title">עוד מוצרים <span class="brand-section-count">(${rest.length})</span></h3>` + rest.map(renderCard).join('');
+      grid.innerHTML = html;
+    } else {
+      grid.innerHTML = products.map(renderCard).join('');
+    }
+  }
+
+  // מותגים עם הרבה מוצרים: חלוקה לפי סוג בעמוד המותג. מוצר שלא מופיע כאן נכנס ל"עוד מוצרים".
+  const BRAND_SECTIONS = {
+    "Bob's Red Mill": [
+      { title: 'קמחים ללא דגנים', ids: [146,631,347,148,630] },
+      { title: 'קמחים מדגנים וקטניות', ids: [143,144,151,218,149,345,500,147] },
+      { title: 'דגנים מלאים ושיבולת שועל', ids: [348,857,343,344,350,651,652,653] },
+      { title: 'סובין, נבט ופשתן', ids: [884,896,349] },
+      { title: 'עמילנים וחומרי אפייה', ids: [145,346,318,393] },
+      { title: 'תערובות מוכנות', ids: [634,635,633] },
+      { title: 'חלבון ושמרים', ids: [1013,501,75] },
+    ],
+  };
+
+  function renderCard(p) {
       const emoji = catEmoji[p.cat] || '📦';
       const cc = certColors[p.cert] || '#2c6360';
       const parts = (p.name||'').split(',');
@@ -572,7 +607,6 @@
             <a href="https://wa.me/972506543718?text=${encodeURIComponent('שלום! דיווח על בעיית כשרות:\nמוצר: ' + (p.nameHe||p.name) + '\nקוד: #' + p.id + '\nכשרות נוכחית: ' + (p.cert||'') + (p.url ? '\nלינק: ' + p.url : ''))}" target="_blank" rel="noopener noreferrer" class="card-report-link" onclick="event.stopPropagation()">🚩 דווח על הסרת כשרות</a>
           </div>
         </div>`;
-    }).join('');
   }
 
   // ── Hamburger ──
