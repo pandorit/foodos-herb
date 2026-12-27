@@ -1028,7 +1028,7 @@
     const gid = 'fg-' + (prefix || 'x') + '-' + group[0].id;
     const bar = (active) => `
       <div class="flavor-bar" role="group" aria-label="בחירת טעם">
-        <div class="flavor-bar-label">${label ? "<bdi>" + label + "</bdi>, " + group.length + " סוגים" : group.length + " טעמים"}, לחצו לבחירה:</div>
+        <div class="flavor-bar-label">${label ? "<bdi>" + label + "</bdi><br>" + group.length + " סוגים" : group.length + " טעמים"}, לחצו לבחירה:</div>
         ${group.map((g, i) => `<button type="button" class="flavor-thumb${i === active ? ' active' : ''}"
             onclick="event.stopPropagation();pickFlavor('${gid}',${i},true)" title="${flavorName(g).replace(/"/g, '')}"
             aria-label="${flavorName(g).replace(/"/g, '')}" aria-pressed="${i === active}">
