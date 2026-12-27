@@ -501,19 +501,19 @@
     // Build brands dropdown
     const allBrandNames = [...new Set(allProducts.map(p => p.brand).filter(Boolean))].sort((a,b) => a.localeCompare(b,'en'));
     document.getElementById('brands-dd-list').innerHTML = allBrandNames.map(b =>
-      `<a href="brand.html?b=${encodeURIComponent(b)}" class="brand-dd-item${b === brandName ? ' active' : ''}">${b}</a>`
+      `<a href="brand?b=${encodeURIComponent(b)}" class="brand-dd-item${b === brandName ? ' active' : ''}">${b}</a>`
     ).join('');
 
     // Build categories dropdown
     const allCatNames = [...new Set(allProducts.flatMap(p => Array.isArray(p.cat) ? p.cat : [p.cat]).filter(Boolean))].sort((a,b) => a.localeCompare(b,'he'));
     document.getElementById('cats-dd-list').innerHTML = allCatNames.map(c =>
-      `<a href="category.html?cat=${catSlug(c)}" class="brand-dd-item">${c}</a>`
+      `<a href="category?cat=${catSlug(c)}" class="brand-dd-item">${c}</a>`
     ).join('');
 
     // Build certs dropdown
     const allCertNames = [...new Set(allProducts.map(p => p.cert).filter(c => c && c !== 'כלי מטבח' && c !== 'לא מזון'))].sort((a,b) => a.localeCompare(b,'en'));
     document.getElementById('certs-dd-list').innerHTML = allCertNames.map(c =>
-      `<a href="cert.html?c=${encodeURIComponent(c)}" class="brand-dd-item">${c}</a>`
+      `<a href="cert?c=${encodeURIComponent(c)}" class="brand-dd-item">${c}</a>`
     ).join('');
 
     // Filter products for this brand
@@ -529,7 +529,7 @@
 
     // Cert chips
     document.getElementById('brand-cert-chips').innerHTML = certs.map(c =>
-      `<a href="cert.html?c=${encodeURIComponent(c)}" class="brand-cert-chip" title="עמוד הכשרות ${c}">${c}</a>`
+      `<a href="cert?c=${encodeURIComponent(c)}" class="brand-cert-chip" title="עמוד הכשרות ${c}">${c}</a>`
     ).join('');
 
     // iHerb search link (עם קוד השותפים rcode=FOODOS, לינק ישיר בלי עטיפת Partnerize)
@@ -550,25 +550,25 @@
       const shortName = parts.length > 1 ? parts.slice(1, parts.length > 2 ? -1 : undefined).join(',').trim() : p.name;
       const cat = Array.isArray(p.cat) ? p.cat[0] : (p.cat||'');
       return `
-        <div class="product-card${p.available === false ? ' card-unavailable' : ''}" onclick="window.location.href='product.html?id=${p.id}'">
+        <div class="product-card${p.available === false ? ' card-unavailable' : ''}" onclick="window.location.href='product?id=${p.id}'">
           <div class="card-img-wrap">
             ${p.img
               ? `<img src="${p.img}" alt="${(p.nameHe||p.name||'').replace(/"/g,'')}" style="width:100%;height:100%;object-fit:contain;padding:12px" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
               : ''}
             <span class="card-emoji" style="${p.img ? 'display:none' : ''}">${emoji}</span>
-            <a href="cert.html?c=${encodeURIComponent(p.cert||'')}" class="cert-badge-abs" style="background:${cc}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-badge-icon')}${p.cert}</a>
+            <a href="cert?c=${encodeURIComponent(p.cert||'')}" class="cert-badge-abs" style="background:${cc}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-badge-icon')}${p.cert}</a>
             ${p.mehadrinAgency ? `<span class="mehadrin-badge-abs" title="${p.mehadrinAgency}">⭐ ${mehadrinShort(p.mehadrinAgency)}</span>` : ''}
             ${p.available === false ? '<span class="badge-unavailable">אזל מהמלאי</span>' : ''}
           </div>
           <div class="card-body">
-            <div class="card-cat-txt"><a href="category.html?cat=${catSlug(cat)}">${cat}</a></div>
+            <div class="card-cat-txt"><a href="category?cat=${catSlug(cat)}">${cat}</a></div>
             ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
             ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
             ${p.nameHe ? `<div class="card-name">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
             ${p.priceILS ? `<div class="card-price">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</div>` : ''}
             <div class="card-desc">${(p.descNew||p.desc||'').replace(/\s*—\s*/g, ', ')}</div>
             <a href="${p.affiliateUrl||p.url||'#'}" target="_blank" rel="noopener noreferrer sponsored" class="card-btn" onclick="event.stopPropagation()">לחצו לרכישה ב-iHerb ←</a>
-            <a href="product.html?id=${p.id}" class="card-link-secondary" onclick="event.stopPropagation()">לדף המוצר המלא ←</a>
+            <a href="product?id=${p.id}" class="card-link-secondary" onclick="event.stopPropagation()">לדף המוצר המלא ←</a>
             <a href="https://wa.me/972506543718?text=${encodeURIComponent('שלום! דיווח על בעיית כשרות:\nמוצר: ' + (p.nameHe||p.name) + '\nקוד: #' + p.id + '\nכשרות נוכחית: ' + (p.cert||'') + (p.url ? '\nלינק: ' + p.url : ''))}" target="_blank" rel="noopener noreferrer" class="card-report-link" onclick="event.stopPropagation()">🚩 דווח על הסרת כשרות</a>
           </div>
         </div>`;

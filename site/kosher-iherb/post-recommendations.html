@@ -210,6 +210,18 @@
     .card-coupon-note { display: block; font-size: 0.68rem; font-weight: 600; color: var(--orange); margin: 2px 0 4px; }
     .card-size-tag { font-size: 0.72rem; font-weight: 600; color: var(--text-soft); background: var(--bg-soft,#F8F9F8); border: 1px solid var(--border,#E5E7E5); border-radius: 20px; padding: 2px 8px; white-space: nowrap; max-width: 90px; overflow: hidden; text-overflow: ellipsis; }
     .card-unavailable .card-img-wrap { filter: grayscale(60%); opacity: .75; }
+    .card-unit-price { font-size: 0.7rem; font-weight: 700; color: var(--teal-dark, #2c6360); white-space: nowrap; }
+    /* כרטיס עם כמה טעמים: שורת תמונות קטנות לבחירת טעם, מתחת לתמונה הראשית */
+    .flavor-pane { display: none; flex-direction: column; height: 100%; }
+    .flavor-pane.active { display: flex; }
+    .flavor-bar { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 8px 10px 0; }
+    .flavor-bar-label { width: 100%; text-align: center; font-size: 0.72rem; font-weight: 700; color: var(--text-soft); }
+    .flavor-thumb { width: 42px; height: 42px; border-radius: 10px; border: 2px solid var(--border, #E5E7E5); background: #fff; padding: 2px; cursor: pointer; transition: border-color .15s, transform .15s; }
+    .flavor-thumb img { width: 100%; height: 100%; object-fit: contain; }
+    .flavor-thumb:hover { transform: translateY(-1px); }
+    .flavor-thumb.active { border-color: var(--orange); }
+    .flavor-thumb:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { .flavor-thumb { transition: none; } }
     .badge-unavailable { position: absolute; bottom: 8px; right: 8px; background: #6B7280; color: white; font-size: 0.6rem; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill); }
     .card-btn-disabled { display: flex; align-items: center; justify-content: center; background: #E5E7EB; color: #9CA3AF; font-size: 0.78rem; font-weight: 600; padding: 8px 16px; border-radius: var(--radius-pill); cursor: default; }
     .cert-badge-abs { position: absolute; top: 10px; left: 10px; font-size: 0.58rem; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill); color: white; text-decoration: none; transition: opacity .15s; display: inline-flex; align-items: center; gap: 4px; }
@@ -422,53 +434,53 @@
   <div class="mega-inner">
     <div class="mega-col">
       <span class="mega-col-title">בישול ותיבול</span>
-      <a href="category.html?cat=spices">תבלינים</a>
-      <a href="category.html?cat=salt">מלח</a>
-      <a href="category.html?cat=soups">מרקים</a>
-      <a href="category.html?cat=oils">שמנים</a>
-      <a href="category.html?cat=sauces">רטבים</a>
-      <a href="category.html?cat=asian">אסייתי</a>
-      <a href="category.html?cat=vinegar">חומץ</a>
+      <a href="category?cat=spices">תבלינים</a>
+      <a href="category?cat=salt">מלח</a>
+      <a href="category?cat=soups">מרקים</a>
+      <a href="category?cat=oils">שמנים</a>
+      <a href="category?cat=sauces">רטבים</a>
+      <a href="category?cat=asian">אסייתי</a>
+      <a href="category?cat=vinegar">חומץ</a>
     </div>
     <div class="mega-col">
       <span class="mega-col-title">אפייה ולחמים</span>
-      <a href="category.html?cat=flours">קמחים</a>
-      <a href="category.html?cat=baking">אפייה</a>
-      <a href="category.html?cat=baking-supplies">תוספי אפייה</a>
-      <a href="category.html?cat=confectionery">קונדיטוריה</a>
-      <a href="category.html?cat=breads">לחמים</a>
+      <a href="category?cat=flours">קמחים</a>
+      <a href="category?cat=baking">אפייה</a>
+      <a href="category?cat=baking-supplies">תוספי אפייה</a>
+      <a href="category?cat=confectionery">קונדיטוריה</a>
+      <a href="category?cat=breads">לחמים</a>
     </div>
     <div class="mega-col">
       <span class="mega-col-title">דגנים וקטניות</span>
-      <a href="category.html?cat=legumes">קטניות</a>
-      <a href="category.html?cat=legumes-rice-pasta">אורז ופסטה</a>
-      <a href="category.html?cat=cereal">דגני בוקר</a>
-      <a href="category.html?cat=kitchen">בית ומטבח</a>
+      <a href="category?cat=legumes">קטניות</a>
+      <a href="category?cat=legumes-rice-pasta">אורז ופסטה</a>
+      <a href="category?cat=cereal">דגני בוקר</a>
+      <a href="category?cat=kitchen">בית ומטבח</a>
     </div>
     <div class="mega-col">
       <span class="mega-col-title">חטיפים ומתוקים</span>
-      <a href="category.html?cat=snacks">חטיפים</a>
-      <a href="category.html?cat=chocolate">שוקולד</a>
-      <a href="category.html?cat=candy">ממתקים</a>
-      <a href="category.html?cat=natural-sweeteners">ממתיקים טבעיים</a>
-      <a href="category.html?cat=sugar-free">ממתיקים ומוצרים ללא סוכר</a>
-      <a href="category.html?cat=honey">דבש</a>
+      <a href="category?cat=snacks">חטיפים</a>
+      <a href="category?cat=chocolate">שוקולד</a>
+      <a href="category?cat=candy">ממתקים</a>
+      <a href="category?cat=natural-sweeteners">ממתיקים טבעיים</a>
+      <a href="category?cat=sugar-free">ממתיקים ומוצרים ללא סוכר</a>
+      <a href="category?cat=honey">דבש</a>
     </div>
     <div class="mega-col">
       <span class="mega-col-title">שתייה</span>
-      <a href="category.html?cat=hot-drinks">שתייה חמה</a>
-      <a href="category.html?cat=drinks">שתייה קרה</a>
+      <a href="category?cat=hot-drinks">שתייה חמה</a>
+      <a href="category?cat=drinks">שתייה קרה</a>
     </div>
     <div class="mega-col">
       <span class="mega-col-title">ממרחים ובריאות</span>
-      <a href="category.html?cat=spreads">ממרחים</a>
-      <a href="category.html?cat=canned-fish">שימורי דגים</a>
-      <a href="category.html?cat=nutritional-yeast">שמרים תזונתיים</a>
-      <a href="category.html?cat=superfood">סופר פוד</a>
-      <a href="category.html?cat=protein-products">מוצרי חלבון</a>
-      <a href="category.html?cat=supplements">תוספי תזונה</a>
-      <a href="category.html?cat=kitchen-tools">כלי מטבח</a>
-      <a href="category.html?cat=baby">לאם ולתינוק</a>
+      <a href="category?cat=spreads">ממרחים</a>
+      <a href="category?cat=canned-fish">שימורי דגים</a>
+      <a href="category?cat=nutritional-yeast">שמרים תזונתיים</a>
+      <a href="category?cat=superfood">סופר פוד</a>
+      <a href="category?cat=protein-products">מוצרי חלבון</a>
+      <a href="category?cat=supplements">תוספי תזונה</a>
+      <a href="category?cat=kitchen-tools">כלי מטבח</a>
+      <a href="category?cat=baby">לאם ולתינוק</a>
       <a href="mehadrin.html" style="color:#A855F7;font-weight:700;">⭐ מהדרין <span style="font-weight:400;opacity:.7">/ Mehadrin</span></a>
     </div>
   </div>
@@ -489,8 +501,8 @@
       </div>
       <div class="cat-emoji-display">📝</div>
       <h1 class="cat-title"><span class="cat-title-plain">כל ההמלצות מהפוסטים</span><br><span class="cat-title-script">במקום אחד, בלי לחפש</span></h1>
-      <p class="cat-subtitle">כל המוצרים שהמלצנו עליהם בפוסטים שלנו, עם קישור ישיר לכל אחד מהם. אם הגעתם הנה בעקבות פוסט ספציפי, המוצר שחיפשתם כנראה כאן.</p>
-      <p class="cat-subtitle">המחירים וההנחות מתעדכנים לפי קוד הקופון NOVEXTRA26 הפעיל כרגע. לרשימה המלאה של מעל 200 מוצרים במבצע, <a href="black-friday.html" style="color:#fff;text-decoration:underline;">לעמוד המבצעים המלא ←</a></p>
+      <p class="cat-subtitle">כל המוצרים מרשימות ההמלצות שלנו, מהחדשה לישנה, עם קישור ישיר לכל אחד מהם. אם הגעתם הנה בעקבות פוסט ספציפי, המוצר שחיפשתם כנראה כאן.</p>
+      <p class="cat-subtitle">המחירים לפי איהרב ומשתנים לפי שער הדולר. בזמן מבצע מוצג גם המחיר אחרי ההנחה.</p>
       <div class="cat-stats">
         <div><div class="cat-stat-num" id="stat-products">—</div><div class="cat-stat-label">מוצרים</div></div>
         <div><div class="cat-stat-num" id="stat-brands">—</div><div class="cat-stat-label">מותגים</div></div>
@@ -507,6 +519,18 @@
     <div class="cat-hero-emoji">🛍️</div>
   </div>
 </section>
+
+<!-- ── SALE BANNER: מבצע סוף שנה, מוסתר אוטומטית אחרי SALE_END (ראו סקריפט למטה) ── -->
+<div id="sale-banner" style="background:var(--orange);color:white;text-align:center;padding:10px 1rem;font-size:0.9rem;font-weight:600;line-height:1.5;">
+  🎉 מבצע סוף שנה ב-<bdi>iHerb</bdi>: 20% הנחה על סל מעל 80$ עם הקוד <bdi>LASTSALE26</bdi>, עד יום רביעי 30.12 ב-20:00.
+  <a href="https://il.iherb.com/?ccode=IL&currcode=ILS&langcode=en-US&fld=1&pcode=LASTSALE26&rcode=FOODOS" target="_blank" rel="noopener noreferrer sponsored" style="color:white;text-decoration:underline;font-weight:700;">למבצע ←</a>
+  <br><span style="font-weight:400;font-size:0.82rem;">⚠️ שימו לב: אחרי ההנחה, אל תעברו 75$ בסל, מעבר לסכום הזה עלול לחייב במס.</span>
+</div>
+<script>
+  // סוף המבצע: רביעי 30.12.2026 בשעה 20:00 שעון ישראל (UTC+2)
+  (function(){ var SALE_END = Date.parse('2026-12-30T20:00:00+02:00');
+    if (Date.now() > SALE_END) { var b = document.getElementById('sale-banner'); if (b) b.style.display = 'none'; } })();
+</script>
 
 <!-- ── IHERB INFO STRIP ── -->
 <section class="iherb-info-strip">
@@ -527,7 +551,7 @@
     </div>
     <div class="dept-select-wrap" id="dept-select-wrap" style="display:none">
       <select class="dept-select" id="dept-select" onchange="jumpToDept(this.value)">
-        <option value="" disabled selected>קפצו למחלקה ←</option>
+        <option value="" disabled selected>קפצו לרשימה ←</option>
       </select>
     </div>
     <div class="product-grid" id="product-grid">
@@ -581,52 +605,57 @@
     btn.textContent = open ? 'קרא עוד ↓' : 'פחות ↑';
   }
 
-  // מוצרים שהומלצו בפוסטים שלנו (חלק א' + חלק ב' + הרחבה), עמוד נפרד לנוחות מי שמחפש
-  // דווקא את המוצר הספציפי מהפוסט - לא כל 200+ מוצרי המבצע
-  const BLACKFRIDAY_IDS = [
-    569,572,573,574,575,576,
-    35,
-    432,433,434,435,
-    475,
-    722,
-    81,
-    724,
-    681,
-    715,716,717,718,
-    648,
-    528,473,
-    183,
-    49,
-    68,
-    505,
-    249,
-    143,144,146,147,148,149,151,343,344,345,347,348,
-    296,
-    190,
-    198,
-    453,673,674,
-    679,406,
-    797];
-  // אחוז הנחת NOVEXTRA26 בפועל (מעבר למחיר המוצג בדף המוצר) - אומת ידנית ב-26/11/2026
-  // על 16 מותגים מהרשימה המקורית (כולל אישור ישיר של המשתמשת בעגלה בפועל על Nutiva
-  // ו-Simply Organic) - כולם 25%. ברשימות שהתווספו אחר כך (קמחים/דגים/חטיפי חלבון/מוצרים
-  // פופולריים/תה/ממתיקים) נמצאו גם יוצאי-דופן ב-15% (Quest Nutrition, Bragg, NOW Foods,
-  // BareOrganics, Crown Prince Natural, Celestial Seasonings, Equal Exchange, Wholesome,
-  // Health Garden, Eden Foods, The Spice Lab) - לכן הדיפולט הוא 25% עם מפת חריגים מפורשת.
-  const NOVEXTRA_TIER = 0.25;
-  const DISCOUNT_OVERRIDES = {
-    593: 0.15, 387: 0.15, 388: 0.15, 389: 0.15, 390: 0.15,
-    438: 0.15, 440: 0.15, 441: 0.15, 50: 0.15, 304: 0.15, 81: 0.15, 732: 0.15,
-    259: 0.15, 264: 0.15, 93: 0.15, 305: 0.15, 306: 0.15, 654: 0.15, 655: 0.15, 208: 0.15,
-    398: 0.15, 637: 0.15, 607: 0.15,
-    614: 0.15, 615: 0.15, 616: 0.15, 620: 0.15, 621: 0.15, 622: 0.15, 623: 0.15,
-    549: 0.15, 550: 0.15, 562: 0.15, 563: 0.15, 540: 0.15,
-    432: 0.15, 433: 0.15, 434: 0.15, 435: 0.15, 795: 0.15,
-    648: 0.20, 797: 0.15,
-    567: 0.15, 568: 0.15, 569: 0.15, 570: 0.15, 571: 0.15, 572: 0.15,
-    573: 0.15, 574: 0.15, 575: 0.15, 576: 0.15, 577: 0.15, 578: 0.15,
-  };
-  function discountFor(id) { return DISCOUNT_OVERRIDES[id] ?? NOVEXTRA_TIER; }
+  // רשימות ההמלצות מהפוסטים, מהחדשה (למעלה) לישנה (למטה). סדר המזהים = סדר ההופעה בפוסט.
+  // להוספת מוצר לרשימה: להוסיף את ה-id שלו למערך ids של החלק המתאים.
+  // כמה טעמים של אותו מוצר בכרטיס אחד: לשים את ה-ids שלהם בסוגריים מרובעים, למשל [1096,1097].
+  // עם כותרת לקבוצה: { label: "Chocolove עם אגוזים", ids: [879,880] }
+  // חלק ג' עדיין בעבודה (דצמבר 2026), יתעדכן כשהפוסט יהיה סופי.
+  // מבצע פעיל: כל עוד לא עבר end, הכרטיסים מציגים את המחיר אחרי ההנחה ליד המחיר הרגיל.
+  // אחרי end חוזרים אוטומטית למחיר הרגיל בלבד. למבצע הבא: לעדכן כאן את הקוד, האחוז והתאריך.
+  const SALE = { code: 'LASTSALE26', rate: 0.20, minUSD: 80, end: Date.parse('2026-12-30T20:00:00+02:00') };
+  function saleActive() { return Date.now() < SALE.end; }
+  function fmtILS(n) { return n.toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+
+  const POST_PARTS = [
+    { key: 'c', title: "📝 רשימה ג': מוצרים קולינריים שלא תמצאו בסופר", note: 'דצמבר 2026', ids: [
+      [1096,1097,1098,1099,1100],           // חטיפי חלבון Quest (כרטיס אחד, כמה טעמים)
+      [262,461,498,499],                    // Brownie Brittle (כרטיס אחד, כמה טעמים)
+      { label: "פטל של Tru Fru", ids: [815,824] },
+      { label: "תות של Tru Fru", ids: [822,823] },
+      740,531,                              // Tru Fru בננות ואוכמניות
+      90,                                   // Chocolove מריר 88%
+      { label: "Chocolove עם אגוזים", ids: [879,880,1033,1031,1032] },
+      { label: "Chocolove עם מילוי", ids: [716,717] },
+      { label: "Chocolove עם פירות ופריכים", ids: [715,718,1014] },
+      96,410,408,507,141,                   // מלחים וצ'יפוטלה
+      99,644,                               // אסייתי
+      683,                                  // צ'ילי מתוק
+      { label: "מיונז שמן אבוקדו של Chosen", ids: [686,685] },
+      478,388,                              // דבש חריף, ממרח אנשובי
+      172,                                  // שמן אגוזי מלך
+      643,706,1085,                         // מאצ'ה, תערובת ירוקים, ויטמין C לילדים
+      227,                                  // FryAway
+    ]},
+    { key: 'b', title: "📝 רשימה ב': חטיפי חלבון, אבקות ועוד", note: 'בלאק פריידיי, נובמבר 2026', ids: [
+      [569,572,573,574,575,576], 797,       // Think! (כרטיס אחד, כמה טעמים)
+      35,                                   // אבקת בצל
+      432,433,434,435,475,                  // True Citrus + תמצית לימון
+      722,                                  // מלבין קפה
+      81,724,681,                           // מייפל, גהי, גוצ'וגארו
+      { label: "השוקולדים של Chocolove", ids: [715,716,717,718] },
+      648,                                  // מלטונין
+    ]},
+    { key: 'a', title: "📝 רשימה א': ההמלצות הראשונות", note: 'בלאק פריידיי, נובמבר 2026', ids: [
+      183,528,473,49,68,505,
+      249,645,646,647,                      // דגים בשקית
+      { label: "קמחים ללא דגנים של Bob's Red Mill", ids: [146,347,148] },
+      { label: "קמחים ללא גלוטן של Bob's Red Mill", ids: [143,144,151,149,345,147] },
+      { label: "דגנים מלאים של Bob's Red Mill", ids: [348,343,344] },
+      296,190,198,
+      453,673,674,                          // פופקורן אמיש
+      679,406,                              // אומאמי
+    ]},
+  ];
   const catEmoji = {
     'תבלינים':'🧂','שמנים':'🫒','תה':'🍵','חטיפים':'🍿','אסייתי':'🍜',
     'שימורי דגים':'🐟','קונדיטוריה':'🎂','סופר פוד':'💚'
@@ -841,13 +870,25 @@
 
     const byId = {};
     rawProducts.forEach(p => { byId[p.id] = p; });
-    const products = BLACKFRIDAY_IDS.map(id => byId[id]).filter(Boolean);
+    // כל פריט ברשימה הוא מוצר בודד, או קבוצת טעמים (מערך ids) שמוצגת ככרטיס אחד.
+    // בקבוצה נשארים רק הטעמים שקיימים בקטלוג; טעם אזל עובר לסוף הקבוצה.
+    const parts = POST_PARTS.map(part => {
+      const items = part.ids.map(x => {
+        const label = x && x.label, ids = Array.isArray(x) ? x : (x && x.ids);
+        if (!ids) return byId[x];
+        const group = ids.map(id => byId[id]).filter(Boolean)
+          .sort((a, b) => (a.available === false) - (b.available === false));
+        return group.length > 1 ? { group, label } : group[0];
+      }).filter(Boolean);
+      return Object.assign({}, part, { items, products: items.flatMap(it => it.group || [it]) });
+    });
+    const unique = [...new Map(parts.flatMap(pt => pt.products).map(p => [p.id, p])).values()];
 
-    document.getElementById('stat-products').textContent = products.length;
-    document.getElementById('stat-brands').textContent = new Set(products.map(p => p.brand).filter(Boolean)).size;
-    document.getElementById('stat-certs').textContent = new Set(products.map(p => p.cert).filter(Boolean)).size;
+    document.getElementById('stat-products').textContent = unique.length;
+    document.getElementById('stat-brands').textContent = new Set(unique.map(p => p.brand).filter(Boolean)).size;
+    document.getElementById('stat-certs').textContent = new Set(unique.map(p => p.cert).filter(Boolean)).size;
 
-    renderAll(products);
+    renderParts(parts, unique.length);
   }
 
   // ── LIKES ──────────────────────────────────────────────────
@@ -863,8 +904,7 @@
   function initLikes() {
     const likes = getLikes();
     likes.forEach(id => {
-      const btn = document.getElementById('like-' + id);
-      if (btn) btn.classList.add('liked');
+      document.querySelectorAll('[id="like-' + id + '"]').forEach(btn => btn.classList.add('liked'));
     });
   }
   // ────────────────────────────────────────────────────────────
@@ -886,8 +926,7 @@
   function initSaved() {
     const saved = getSaved();
     saved.forEach(id => {
-      const btn = document.getElementById('save-' + id);
-      if (btn) btn.classList.add('saved');
+      document.querySelectorAll('[id="save-' + id + '"]').forEach(btn => btn.classList.add('saved'));
     });
   }
   // ────────────────────────────────────────────────────────────
@@ -964,13 +1003,74 @@
     return 'general';
   }
 
-  function appendCards(grid, products) {
+  function appendCards(grid, products, prefix) {
     products.forEach(p => {
       const div = document.createElement('div');
+      if (p.group) {
+        div.className = 'product-card flavor-card';
+        div.innerHTML = buildGroupCard(p.group, prefix, p.label);
+        grid.appendChild(div);
+        startFlavorRotation(div);
+        return;
+      }
       div.className = 'product-card' + (p.available === false ? ' card-unavailable' : '');
-      div.innerHTML = buildCard(p);
+      div.innerHTML = buildCard(p, prefix);
       grid.appendChild(div);
     });
+  }
+
+  // שם הטעם מתוך השם באנגלית, למשל "Quest Nutrition, Protein Bar, Lemon Cake, 4 Bars, ..." -> "Lemon Cake"
+  function flavorName(p) {
+    const parts = (p.name || '').split(',').map(s => s.trim());
+    const f = parts.find((s, i) => i > 0 && !/^(protein|high protein|.*bars?$|.*\d)/i.test(s));
+    return p.flavorHe || f || p.nameHe || p.name;
+  }
+
+  // כרטיס אחד לכמה טעמים: כל טעם הוא "חלונית" מלאה (תמונה, מחיר, קישור קנייה), ורק אחת מוצגת.
+  // שורת התמונות הקטנות מראה מיד שיש כמה טעמים; לחיצה מחליפה טעם, והתמונה מתחלפת לבד עד שנוגעים.
+  function buildGroupCard(group, prefix, label) {
+    const gid = 'fg-' + (prefix || 'x') + '-' + group[0].id;
+    const bar = (active) => `
+      <div class="flavor-bar" role="group" aria-label="בחירת טעם">
+        <div class="flavor-bar-label">${label ? "<bdi>" + label + "</bdi><br>" + group.length + " סוגים" : group.length + " טעמים"}, לחצו לבחירה:</div>
+        ${group.map((g, i) => `<button type="button" class="flavor-thumb${i === active ? ' active' : ''}"
+            onclick="event.stopPropagation();pickFlavor('${gid}',${i},true)" title="${flavorName(g).replace(/"/g, '')}"
+            aria-label="${flavorName(g).replace(/"/g, '')}" aria-pressed="${i === active}">
+            ${g.img ? `<img src="${g.img}" alt="" loading="lazy" referrerpolicy="no-referrer">` : '•'}</button>`).join('')}
+      </div>`;
+    return `<div id="${gid}" style="height:100%">${group.map((g, i) => `
+      <div class="flavor-pane${i === 0 ? ' active' : ''}" data-i="${i}">
+        ${buildCard(g, prefix, bar(i))}
+      </div>`).join('')}</div>`;
+  }
+
+  function pickFlavor(gid, i, byUser) {
+    const root = document.getElementById(gid);
+    if (!root) return;
+    if (byUser) root.dataset.userPicked = '1';
+    root.querySelectorAll('.flavor-pane').forEach(pane => pane.classList.toggle('active', +pane.dataset.i === i));
+  }
+
+  // החלפה אוטומטית של הטעם כל 3 שניות, רק כשהכרטיס על המסך, ועוצרת לתמיד אחרי שבוחרים טעם או מרחפים
+  function startFlavorRotation(card) {
+    const root = card.firstElementChild;
+    if (!root || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const n = root.querySelectorAll('.flavor-pane').length;
+    let i = 0, visible = false, hover = false;
+    card.addEventListener('mouseenter', () => hover = true);
+    card.addEventListener('mouseleave', () => hover = false);
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => visible = e.isIntersecting)).observe(card);
+    setInterval(() => {
+      if (!visible || hover || root.dataset.userPicked) return;
+      i = (i + 1) % n;
+      pickFlavor(root.id, i, false);
+    }, 3000);
+  }
+
+  // מספר היחידות באריזה מתוך השם (למשל "4 Bars", "10 Bars", "12 Cookies"), כדי להציג מחיר ליחידה
+  function unitCount(p) {
+    const m = (p.name || '').match(/\b(\d+)\s*(Bars|Cookies|Count|Packets|Pouches|Bags|Sticks|Bites|Chewable Tablets|Chewables|Tablets|Gummies)\b/i);
+    return m && +m[1] > 1 ? +m[1] : 0;
   }
 
   // קפיצה דרך scrollIntoView ישירות, ולא בהסתמך על ניווט hash טבעי של הדפדפן -
@@ -994,6 +1094,35 @@
     if (bulkCount) html += `<option value="bulk">📦 אריזות חסכון (${bulkCount})</option>`;
     sel.innerHTML = html;
     wrap.style.display = (visible.length > 1 || bulkCount) ? 'block' : 'none';
+  }
+
+  // תצוגה לפי רשימות (ג', ב', א'): כותרת לכל רשימה, ואחריה המוצרים בסדר שבו הופיעו בפוסט
+  function renderParts(parts, uniqueCount) {
+    const grid = document.getElementById('product-grid');
+    grid.innerHTML = '';
+    document.getElementById('results-count').textContent = `${uniqueCount} מוצרים ב-${parts.length} רשימות`;
+
+    const sel = document.getElementById('dept-select');
+    const wrap = document.getElementById('dept-select-wrap');
+    if (sel && wrap) {
+      sel.innerHTML = '<option value="" disabled selected>קפצו לרשימה ←</option>' +
+        parts.filter(pt => pt.products.length).map(pt =>
+          `<option value="${pt.key}">${pt.title} (${pt.products.length})</option>`).join('');
+      wrap.style.display = 'block';
+    }
+
+    parts.forEach(pt => {
+      if (!pt.products.length) return;
+      grid.insertAdjacentHTML('beforeend', `
+        <div class="subsection-header" id="dept-${pt.key}" style="grid-column:1/-1">
+          <span class="subsection-title">${pt.title}</span>
+          <span class="subsection-count">${pt.note} · ${pt.products.length} מוצרים</span>
+        </div>`);
+      appendCards(grid, pt.items, pt.key);
+    });
+
+    initLikes();
+    initSaved();
   }
 
   function renderAll(products) {
@@ -1044,20 +1173,25 @@
     initSaved();
   }
 
-  function buildCard(p) {
+  function buildCard(p, prefix, flavorBar) {
     const emoji = catEmoji[Array.isArray(p.cat) ? p.cat[0] : p.cat] || '📦';
     const cc    = certColors[p.cert] || '#2c6360';
     const parts    = (p.name||'').split(',');
     const lastPart = parts[parts.length - 1].trim();
-    const sizeStr  = (parts.length > 2 && /\d/.test(lastPart)) ? lastPart : '';
+    const units    = unitCount(p);
+    // באריזה של כמה יחידות מציגים "4 יח'" במקום משקל היחידה ("2.12 oz (60 g) Each" נחתך בכרטיס)
+    // אם יש מידה מטרית בסוגריים ("11.25 fl oz (332 ml)") מציגים רק אותה, כדי שלא תיחתך
+    const metric   = (lastPart.match(/\(([\d.,]+\s*(?:g|kg|ml|l))\)/i) || [])[1];
+    const sizeStr  = units ? `${units} יח'` : ((parts.length > 2 && /\d/.test(lastPart)) ? (metric || lastPart) : '');
+    const unitPrice = units && p.priceILS ? Number(p.priceILS) * (saleActive() ? 1 - SALE.rate : 1) / units : 0;
     const shortName = parts.length > 1 ? parts.slice(1, parts.length > 2 ? -1 : undefined).join(',').trim() : p.name;
     return `
-      <div class="card-img-wrap" style="cursor:pointer" onclick="window.location.href='product.html?id=${p.id}'">
+      <div class="card-img-wrap" style="cursor:pointer" onclick="window.location.href='product?id=${p.id}'">
         ${p.img
           ? `<img src="${p.img}" alt="${(p.nameHe||p.name).replace(/"/g,'')}" class="card-product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
           : ''}
         <span class="card-emoji" style="${p.img ? 'display:none' : ''}">${emoji}</span>
-        <a href="cert.html?c=${encodeURIComponent(p.cert||'')}" class="cert-badge-abs" style="background:${cc}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-badge-icon')}${p.cert}</a>
+        <a href="cert?c=${encodeURIComponent(p.cert||'')}" class="cert-badge-abs" style="background:${cc}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-badge-icon')}${p.cert}</a>
         ${p.mehadrinAgency ? `<span class="mehadrin-badge-abs" title="${p.mehadrinAgency}">⭐ ${mehadrinShort(p.mehadrinAgency)}</span>` : ''}
         ${p.available === false ? '<span class="badge-unavailable">אזל מהמלאי</span>' : ''}
         <button class="card-like-btn" id="like-${p.id}" onclick="event.stopPropagation();toggleLike(${p.id},this)" title="אהבנו ומכירים">
@@ -1067,25 +1201,27 @@
           <span class="pin-emoji">📌</span>
         </button>
       </div>
+      ${flavorBar || ''}
       <div class="card-body">
         <div class="card-top-row">
-          <a href="brand.html?b=${encodeURIComponent(p.brand||'')}" class="card-brand-link">${p.brand||''}</a>
+          <a href="brand?b=${encodeURIComponent(p.brand||'')}" class="card-brand-link">${p.brand||''}</a>
           <div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex-shrink:0;">
             <div style="display:flex;align-items:center;gap:5px;">
               ${sizeStr ? `<span class="card-size-tag">${sizeStr}</span>` : ''}
-              ${p.priceILS ? `<span class="card-discount-badge">${Math.round(discountFor(p.id)*100)}% הנחה</span>` : ''}
+              ${p.priceILS && saleActive() ? `<span class="card-discount-badge">${Math.round(SALE.rate*100)}% הנחה</span>` : ''}
             </div>
             ${p.priceILS ? `<div style="display:flex;align-items:baseline;gap:5px;">
-              <span class="card-price-final">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${(Number(p.priceILS)*(1-discountFor(p.id))).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</span>
-              <span class="card-price-original">${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</span>
+              <span class="card-price-final">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${fmtILS(saleActive() ? Number(p.priceILS)*(1-SALE.rate) : Number(p.priceILS))} ₪</span>
+              ${saleActive() ? `<span class="card-price-original">${fmtILS(Number(p.priceILS))} ₪</span>` : ''}
             </div>` : ''}
-            ${p.perUnitLabel ? `<span style="font-size:0.64rem;color:var(--text-soft)">${p.perUnitLabel}</span>` : ''}
+            ${unitPrice ? `<span class="card-unit-price">${fmtILS(unitPrice)} ₪ ליחידה${saleActive() ? ' אחרי ההנחה' : ''}</span>`
+              : (p.perUnitLabel ? `<span style="font-size:0.64rem;color:var(--text-soft)">${p.perUnitLabel}</span>` : '')}
           </div>
         </div>
         ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
         ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
         ${p.nameHe ? `<div class="card-name-he">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
-        ${p.priceILS ? `<div class="card-coupon-note">המחיר הסופי לאחר הפעלת קוד NOVEXTRA26 בעגלה</div>` : ''}
+        ${p.priceILS && saleActive() ? `<div class="card-coupon-note">המחיר אחרי ${Math.round(SALE.rate*100)}% עם קוד ${SALE.code}, בסל מעל ${SALE.minUSD}$</div>` : ''}
         ${(() => {
           const raw = (p.desc||'').replace(/\s*—\s*/g, ', ');
           // מגן על נקודה עשרונית (כמו 4.7) לפני פיצול למשפטים, כדי שלא תיחתך/תתהפך חזותית (bidi)
@@ -1094,7 +1230,7 @@
           const first2 = sentences.slice(0,2).join(' ').trim();
           // רק המשך של desc הקצר - longDesc (עם "כדאי לדעת"/"טיפים לשימוש") שמור לעמוד המוצר בלבד
           const rest = sentences.slice(2).join(' ').trim();
-          const uid = 'desc-' + p.id;
+          const uid = 'desc-' + (prefix ? prefix + '-' : '') + p.id; // ייחודי גם כשאותו מוצר מופיע בשתי רשימות
           if (rest) {
             return `<div class="card-desc">${first2}</div>
                     <div class="card-desc-extra" id="${uid}-extra">${rest}</div>
@@ -1111,7 +1247,7 @@
             : p.available === false
               ? '<span class="card-btn-disabled">לא זמין כרגע</span>'
               : `<a href="${p.affiliateUrl||p.url||'#'}" target="_blank" rel="noopener noreferrer sponsored" class="card-btn">לחצו לרכישה ב-iHerb ←</a>`}
-          <a href="product.html?id=${p.id}" class="card-btn-outline">לדף המוצר המלא ←</a>
+          <a href="product?id=${p.id}" class="card-btn-outline">לדף המוצר המלא ←</a>
         </div>
         <a href="https://wa.me/972506543718?text=${encodeURIComponent('שלום! דיווח על בעיית כשרות:\nמוצר: ' + (p.nameHe||p.name) + '\nקוד: #' + p.id + '\nכשרות נוכחית: ' + (p.cert||'') + (p.url ? '\nלינק: ' + p.url : ''))}" target="_blank" rel="noopener noreferrer" class="card-report-link">🚩 דווח על הסרת כשרות</a>
       </div>`;

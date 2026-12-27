@@ -6,62 +6,62 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=spices</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=spices</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=oils</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=oils</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=flours</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=flours</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=chocolate</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=chocolate</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=spreads</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=spreads</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=sauces</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=sauces</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=asian</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=asian</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=tea</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=tea</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=coffee</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=coffee</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=grains</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=grains</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/category.html?cat=nuts-seeds</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/category?cat=nuts-seeds</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://online.foodos.co.il/kosher-iherb/certs.html</loc>
+    <loc>https://online.foodos.co.il/kosher-iherb/certs</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
