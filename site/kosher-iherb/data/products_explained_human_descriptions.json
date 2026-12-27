@@ -743,7 +743,9 @@
     "nameHe": "פתיתי שמרים תזונתיים",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm02546/d/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-large-flake-nutritional-yeast-gluten-free-5-oz-142-g/89491?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 31.8,
@@ -1387,7 +1389,9 @@
     "nameHe": "קמח אורז לבן",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm02316/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-white-rice-flour-24-oz-680-g/103986?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 29.38,
@@ -1407,7 +1411,9 @@
     "nameHe": "קמח אורז מלא",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm03315/d/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-brown-rice-flour-whole-grain-gluten-free-24-oz-680-g/103982?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 31.33,
@@ -1430,7 +1436,9 @@
     "nameHe": "קמח טפיוקה ללא גלוטן",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm03535/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-tapioca-flour-gluten-free-16-oz-454-g/126948?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 25.32,
@@ -1450,7 +1458,9 @@
     "nameHe": "קמח שקדים",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm05381/d/14.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-super-fine-almond-flour-16-oz-453-g/89504?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 57.11,
@@ -1470,7 +1480,9 @@
     "nameHe": "קמח חומוס ללא גלוטן",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm11332/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-gluten-free-chickpea-flour-1-lb-454-g/126943?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 21.37,
@@ -1490,7 +1502,9 @@
     "nameHe": "קמח קסאווה ללא גרעינים",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm00178/d/11.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-cassava-flour-grain-free-20-oz-567-g/90391?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 50.95,
@@ -1510,7 +1524,9 @@
     "nameHe": "קמח טף מלא ללא גלוטן",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm11539/d/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-teff-flour-whole-grain-gluten-free-20-oz-567-g/103993?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 43.81,
@@ -1530,7 +1546,9 @@
     "nameHe": "קמח שיבולת שועל מלא",
     "_descStatus": "approved",
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm11377/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-oat-flour-whole-grain-gluten-free-18-oz-510-g/103976?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 35.04,
@@ -3509,7 +3527,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm03555/d/18.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-xanthan-gum-8-oz-227-g/89485?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 52.71,
@@ -3904,7 +3924,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm02580/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-buckwheat-whole-grain-16-oz-454-g/97772?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 34.71,
@@ -3926,7 +3948,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm12406/d/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-millet-whole-grain-gluten-free-28-oz-794-g/103991?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 31.68,
@@ -3952,7 +3976,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm11642/d/14.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-sorghum-flour-gluten-free-22-oz-624-g/103983?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 31.18,
@@ -3977,7 +4003,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm02505/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-arrowroot-starch-flour-16-oz-454-g/89499?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 35.58,
@@ -3999,7 +4027,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm01815/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-coconut-flour-gluten-free-16-oz-453-g/89502?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 32.46,
@@ -4021,7 +4051,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm03375/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-old-fashioned-rolled-oats-whole-grain-gluten-free-32-oz-907-g/89516?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 51.26,
@@ -4043,7 +4075,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm03937/d/9.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-flaxseed-meal-whole-ground-16-oz-453-g/77015?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 39.1,
@@ -4065,7 +4099,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm02910/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-amaranth-whole-grain-24-oz-680-g/97762?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 54.87,
@@ -5082,7 +5118,9 @@
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "img": "https://s3.images-iherb.com/brm/brm03392/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-double-acting-baking-powder-14-oz-397-g/89507?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 26.31,
@@ -7580,7 +7618,8 @@
       "סויה",
       "טבעוני",
       "פרווה",
-      "בשר מדומה"
+      "בשר מדומה",
+      "ללא גלוטן"
     ],
     "img": "https://s3.images-iherb.com/brm/brm03542/d/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-tvp-textured-vegetable-protein-12-oz-340-g/103971?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
@@ -11460,7 +11499,9 @@
   },
   {
     "conf": "גבוהה",
-    "tags": [],
+    "tags": [
+      "ללא גלוטן"
+    ],
     "_descStatus": "approved",
     "certVerified": true,
     "_certVerified": true,

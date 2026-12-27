@@ -144,6 +144,7 @@
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
     .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
+    .gf-badge { display: inline-flex; align-items: center; gap: 3px; background: #F0FDF4; color: #166534; border: 1px solid #BBF7D0; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
     .mehadrin-badge-abs { position: absolute; bottom: 8px; left: 8px; display: inline-flex; align-items: center; gap: 2px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.6rem; font-weight: 700; padding: 2px 6px; border-radius: var(--radius-pill); max-width: 70%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; z-index: 2; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-cat-txt { font-size: 0.68rem; font-weight: 600; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
@@ -599,6 +600,7 @@
             <div class="card-cat-txt"><a href="category?cat=${catSlug(cat)}">${cat}</a></div>
             ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
             ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
+            ${(p.tags||[]).includes('ללא גלוטן') ? '<span class="gf-badge">🌾 ללא גלוטן</span>' : ''}
             ${p.nameHe ? `<div class="card-name">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
             ${p.priceILS ? `<div class="card-price">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</div>` : ''}
             <div class="card-desc">${(p.descNew||p.desc||'').replace(/\s*—\s*/g, ', ')}</div>
