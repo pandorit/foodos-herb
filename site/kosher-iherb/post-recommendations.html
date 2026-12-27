@@ -626,7 +626,9 @@
       { label: "Chocolove עם פירות ופריכים", ids: [715,718,1014] },
       96,410,408,507,                       // מלחים
       99,644,                               // אסייתי
-      683,686,478,388,                      // רטבים, דבש חריף, ממרח אנשובי
+      683,                                  // צ'ילי מתוק
+      { label: "מיונז שמן אבוקדו של Chosen", ids: [686,685] },
+      478,388,                              // דבש חריף, ממרח אנשובי
       172,                                  // שמן אגוזי מלך
       227,                                  // FryAway
       [1096,1097,1098,1099,1100],           // חטיפי חלבון Quest (כרטיס אחד, כמה טעמים)
@@ -1026,7 +1028,7 @@
     const gid = 'fg-' + (prefix || 'x') + '-' + group[0].id;
     const bar = (active) => `
       <div class="flavor-bar" role="group" aria-label="בחירת טעם">
-        <div class="flavor-bar-label">${label ? label + ": " + group.length + " סוגים" : group.length + " טעמים"}, לחצו לבחירה:</div>
+        <div class="flavor-bar-label">${label ? "<bdi>" + label + "</bdi>, " + group.length + " סוגים" : group.length + " טעמים"}, לחצו לבחירה:</div>
         ${group.map((g, i) => `<button type="button" class="flavor-thumb${i === active ? ' active' : ''}"
             onclick="event.stopPropagation();pickFlavor('${gid}',${i},true)" title="${flavorName(g).replace(/"/g, '')}"
             aria-label="${flavorName(g).replace(/"/g, '')}" aria-pressed="${i === active}">
@@ -1174,7 +1176,9 @@
     const lastPart = parts[parts.length - 1].trim();
     const units    = unitCount(p);
     // באריזה של כמה יחידות מציגים "4 יח'" במקום משקל היחידה ("2.12 oz (60 g) Each" נחתך בכרטיס)
-    const sizeStr  = units ? `${units} יח'` : ((parts.length > 2 && /\d/.test(lastPart)) ? lastPart : '');
+    // אם יש מידה מטרית בסוגריים ("11.25 fl oz (332 ml)") מציגים רק אותה, כדי שלא תיחתך
+    const metric   = (lastPart.match(/\(([\d.,]+\s*(?:g|kg|ml|l))\)/i) || [])[1];
+    const sizeStr  = units ? `${units} יח'` : ((parts.length > 2 && /\d/.test(lastPart)) ? (metric || lastPart) : '');
     const unitPrice = units && p.priceILS ? Number(p.priceILS) * (saleActive() ? 1 - SALE.rate : 1) / units : 0;
     const shortName = parts.length > 1 ? parts.slice(1, parts.length > 2 ? -1 : undefined).join(',').trim() : p.name;
     return `
