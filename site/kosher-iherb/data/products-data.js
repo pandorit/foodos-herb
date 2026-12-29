@@ -12539,5 +12539,27 @@ window.FOODOS_PRODUCTS = [
     "affiliateUrl": "https://il.iherb.com/pr/4th-heart-ghee-clarified-butter-grass-fed-himalayan-pink-salt-9-oz-255-g/72841?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 52.52,
     "available": true
+  },
+  {
+    "id": 1102,
+    "name": "Clif Bar, Builders Protein Bar, Vanilla Almond, 6 Bars, 2.4 oz (68 g) Each",
+    "url": "https://il.iherb.com/pr/clif-bar-builders-protein-bar-vanilla-almond-6-bars-2-4-oz-68-g-each/157428",
+    "desc": "חטיף חלבון (20 גרם לחטיף) בטעם וניל-שקדים, ללא גלוטן, של Clif Bar Builders. כשרות OU-D (חלבי).",
+    "cert": "OU-D",
+    "cat": "מוצרי חלבון",
+    "conf": "גבוהה",
+    "brand": "Clif Bar",
+    "longDesc": "חטיף חלבון Builders של Clif Bar, 20 גרם חלבון לחטיף (חלבון סויה), בטעם וניל ושקדים. ללא גלוטן, Non-GMO Project Verified. 6 חטיפים באריזה.\n\nכדאי לדעת: מוצר חלבי (OU-D).",
+    "descNew": "חטיף חלבון (20 גרם לחטיף) בטעם וניל-שקדים, ללא גלוטן, של Clif Bar Builders.",
+    "nameHe": "חטיף חלבון וניל-שקדים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": ["ללא גלוטן"],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cbi/cbi16859/l/20.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/clif-bar-builders-protein-bar-vanilla-almond-6-bars-2-4-oz-68-g-each/157428?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 72.10,
+    "available": true
   }
 ];
