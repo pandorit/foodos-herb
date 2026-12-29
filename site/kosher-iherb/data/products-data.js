@@ -12517,5 +12517,27 @@ window.FOODOS_PRODUCTS = [
     "affiliateUrl": "https://il.iherb.com/pr/zahler-childcalm-children-s-relaxation-support-formula-fruit-punch-60-chewable-tablets/104514?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 130.15,
     "available": true
+  },
+  {
+    "id": 1101,
+    "name": "4th & Heart, Ghee Clarified Butter, Grass-Fed, Himalayan Pink Salt, 9 oz (255g)",
+    "url": "https://il.iherb.com/pr/4th-heart-ghee-clarified-butter-grass-fed-himalayan-pink-salt-9-oz-255-g/72841",
+    "desc": "גהי (חמאה מזוקקת) של 4th & Heart מפרות שניזונו מעשב, עם מלח הימלאיה ורוד. כשרות Star-K, חלבי. נקודת עישון גבוהה של כ-485°F, מתאים לטיגון ולאפייה בחום גבוה.",
+    "cert": "Star-K",
+    "cat": "שמנים",
+    "conf": "גבוהה",
+    "brand": "4th & Heart",
+    "longDesc": "גהי הוא חמאה מזוקקת: מבשלים חמאה רגילה עד שהמים מתאדים ומוצקי החלב נפרדים, ומסננים אותם החוצה, כך שנשאר שומן החמאה הטהור בלבד. התהליך הזה נותן לגהי טעם עשיר ואגוזי, ונקודת עישון גבוהה בהרבה מחמאה רגילה (כ-485°F/250°C), כך שאפשר לבשל ולטגן בו בחום גבוה בלי שישרף. בגהי הזה מעורב מלח הימלאיה ורוד, לטעם מלוח עדין.\n\nלמרות שבתהליך הזיקוק מוסרים את רוב מוצקי החלב, המוצר עצמו מיוצר מחלב ונושא חותמת Kosher Dairy מטעם Star-K, ולכן מסומן כחלבי.",
+    "descNew": "גהי (חמאה מזוקקת) של 4th & Heart מפרות שניזונו מעשב, עם מלח הימלאיה ורוד. נקודת עישון גבוהה, מתאים לטיגון ולאפייה בחום גבוה.",
+    "nameHe": "גהי עם מלח הימלאיה ורוד",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": ["ללא גלוטן", "קטו", "פליאו"],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hrt/hrt00012/l/46.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/4th-heart-ghee-clarified-butter-grass-fed-himalayan-pink-salt-9-oz-255-g/72841?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 52.52,
+    "available": true
   }
 ];
