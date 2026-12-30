@@ -520,18 +520,6 @@
   </div>
 </section>
 
-<!-- ── SALE BANNER: מבצע סוף שנה, מוסתר אוטומטית אחרי SALE_END (ראו סקריפט למטה) ── -->
-<div id="sale-banner" style="background:var(--orange);color:white;text-align:center;padding:10px 1rem;font-size:0.9rem;font-weight:600;line-height:1.5;">
-  🎉 מבצע סוף שנה ב-<bdi>iHerb</bdi>: 20% הנחה על סל מעל 80$ עם הקוד <bdi>LASTSALE26</bdi>, עד יום רביעי 30.12 ב-20:00.
-  <a href="https://il.iherb.com/?ccode=IL&currcode=ILS&langcode=en-US&fld=1&pcode=LASTSALE26&rcode=FOODOS" target="_blank" rel="noopener noreferrer sponsored" style="color:white;text-decoration:underline;font-weight:700;">למבצע ←</a>
-  <br><span style="font-weight:400;font-size:0.82rem;">⚠️ שימו לב: אחרי ההנחה, אל תעברו 75$ בסל, מעבר לסכום הזה עלול לחייב במס.</span>
-</div>
-<script>
-  // סוף המבצע: רביעי 30.12.2026 בשעה 20:00 שעון ישראל (UTC+2)
-  (function(){ var SALE_END = Date.parse('2026-12-30T20:00:00+02:00');
-    if (Date.now() > SALE_END) { var b = document.getElementById('sale-banner'); if (b) b.style.display = 'none'; } })();
-</script>
-
 <!-- ── IHERB INFO STRIP ── -->
 <section class="iherb-info-strip">
   <div class="iherb-info-inner">
