@@ -119,7 +119,7 @@
       border-radius: 2px;
     }
     .suggestion {
-      font-size: 0.85rem; color: #9CA3AF;
+      font-size: 0.85rem; color: #6B7280;
     }
     .suggestion a {
       color: var(--teal);
@@ -127,9 +127,13 @@
       font-weight: 600;
     }
     .suggestion a:hover { text-decoration: underline; }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
+  <main id="main-content">
   <div class="card">
     <a href="/kosher-iherb/" class="logo">
       <img src="FOODOS_online2_LOGO.png" alt="FOODOS Online" class="logo-img">
@@ -154,5 +158,6 @@
       <a href="https://il.iherb.com" target="_blank" rel="noopener">לחצי כאן ←</a>
     </p>
   </div>
+  </main>
 </body>
 </html>

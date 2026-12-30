@@ -288,7 +288,7 @@
       margin-top: 1rem; transition: background .18s; text-align: center;
     }
     .sidebar-shop-btn:hover { background: var(--teal-mid); }
-    .sidebar-shop-btn.unavailable { background: #9CA3AF; }
+    .sidebar-shop-btn.unavailable { background: #6B7280; }
     .btn-secondary {
       display: inline-flex; align-items: center; gap: 6px;
       background: transparent; color: var(--teal-dark);
@@ -703,9 +703,13 @@
     @media (max-width: 480px) {
       .related-grid { grid-template-columns: 1fr; }
     }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
 
   <!-- NAV -->
   <nav class="nav" role="navigation" aria-label="ניווט ראשי">
@@ -744,7 +748,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           </button>
           <div class="nav-search-box" id="nav-search-box">
-            <input type="text" id="nav-search-input" class="nav-search-input" placeholder="חפש מוצר, מותג..." autocomplete="off">
+            <input type="text" id="nav-search-input" class="nav-search-input" aria-label="חיפוש מוצרים" placeholder="חפש מוצר, מותג..." autocomplete="off">
             <button type="button" class="nav-search-go" id="nav-search-go" aria-label="חפש">←</button>
           </div>
         </li>
@@ -881,7 +885,7 @@
 
             <div class="detail-row" id="sidebar-availability-row" style="display:none;">
               <span class="detail-label">זמינות</span>
-              <span class="detail-value"><span style="background:#9CA3AF;color:white;font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:999px;">אזל מהמלאי</span></span>
+              <span class="detail-value"><span style="background:#6B7280;color:white;font-size:0.72rem;font-weight:700;padding:3px 10px;border-radius:999px;">אזל מהמלאי</span></span>
             </div>
 
             <a class="sidebar-shop-btn" id="sidebar-shop-btn" href="#" target="_blank" rel="noopener noreferrer sponsored" style="display:none;">לחצו לרכישה ב-iHerb ←</a>
@@ -953,15 +957,15 @@
 
             <div class="comment-stars" id="comment-stars" role="group" aria-label="דירוג">
               <input type="radio" name="rating" id="s5" value="5">
-              <label for="s5" title="5 כוכבים">★</label>
+              <label for="s5" title="5 כוכבים"><span class="sr-only">5 כוכבים</span>★</label>
               <input type="radio" name="rating" id="s4" value="4">
-              <label for="s4" title="4 כוכבים">★</label>
+              <label for="s4" title="4 כוכבים"><span class="sr-only">4 כוכבים</span>★</label>
               <input type="radio" name="rating" id="s3" value="3">
-              <label for="s3" title="3 כוכבים">★</label>
+              <label for="s3" title="3 כוכבים"><span class="sr-only">3 כוכבים</span>★</label>
               <input type="radio" name="rating" id="s2" value="2">
-              <label for="s2" title="2 כוכבים">★</label>
+              <label for="s2" title="2 כוכבים"><span class="sr-only">2 כוכבים</span>★</label>
               <input type="radio" name="rating" id="s1" value="1">
-              <label for="s1" title="כוכב אחד">★</label>
+              <label for="s1" title="כוכב אחד"><span class="sr-only">כוכב אחד</span>★</label>
             </div>
 
             <textarea class="comment-field" id="comment-text" rows="4"
@@ -1777,7 +1781,7 @@
       <li><a href="https://www.instagram.com/foodos.online/" target="_blank" rel="noopener" style="font-size:0.82rem;color:rgba(255,255,255,.6);">אינסטגרם</a></li>
     </ul>
   </div>
-  <div style="font-size:0.72rem;color:rgba(255,255,255,.35);text-align:center;margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.08);max-width:1160px;margin-right:auto;margin-left:auto;padding-right:2rem;padding-left:2rem;">
+  <div style="font-size:0.72rem;color:#A8A0BE;text-align:center;margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.08);max-width:1160px;margin-right:auto;margin-left:auto;padding-right:2rem;padding-left:2rem;">
     © 2026 Foodos Online · online.foodos.co.il · קישורי שותפים עם iHerb Associates
     <br>אתר זה כולל קישורי שותפים, אנו עשויים לקבל עמלה בעת רכישה, ללא תוספת תשלום מצדכם.
     <br>המידע על כשרות ותזונה נבדק בקפידה, אך אינו מחליף בדיקה עצמאית מול iHerb ותווית המוצר בפועל. <a href="terms.html" style="color:rgba(255,255,255,.55);text-decoration:underline;">פרטים בתנאי השימוש</a>
