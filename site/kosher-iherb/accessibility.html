@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- יש לוודא שהצהרת הנגישות נבדקה ואושרה על ידי בודק נגישות מוסמך לפני ההשקה. -->
 <html lang="he" dir="rtl">
 <head>
   <!-- Google Analytics — נטען רק אחרי הסכמת עוגיות -->
@@ -110,7 +109,7 @@
     .footer-links a { font-size: 0.82rem; color: rgba(255,255,255,.6); transition: color .18s; }
     .footer-links a:hover { color: white; text-decoration: none; }
     .footer-links a:focus-visible { outline: 2px solid white; outline-offset: 3px; border-radius: 3px; }
-    .footer-copy { font-size: 0.72rem; color: rgba(255,255,255,.35); text-align: center; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.08); }
+    .footer-copy { font-size: 0.72rem; color: #A8A0BE; text-align: center; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.08); }
 
     @media (max-width: 768px) {
       .footer-inner { flex-direction: column; align-items: flex-start; }
@@ -135,9 +134,12 @@
       .nav-links > li:last-child > * { border-bottom: none !important; }
       .nav-links .nav-cta { margin: 0.6rem 1.4rem !important; width: calc(100% - 2.8rem) !important; text-align: center !important; border-radius: 100px !important; }
     }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
 
 <!-- NAV -->
 <nav class="nav" aria-label="ניווט ראשי">
@@ -199,10 +201,9 @@
         <li>טקסט חלופי (<code>alt</code>) לתמונות משמעותיות</li>
         <li>ניגודיות צבעים של לפחות 4.5:1 לטקסט רגיל</li>
         <li>מצבי פוקוס גלויים לכל האלמנטים האינטראקטיביים</li>
-        <li>ניווט מלא במקלדת עם סדר טאב הגיוני</li>
-        <li>תגי <code>aria-label</code> לאיקונים וכפתורים ללא טקסט גלוי</li>
+        <li>ניווט מלא במקלדת עם סדר טאב הגיוני, כולל קישור "דלג לתוכן" בתחילת כל עמוד</li>
+        <li>תגי <code>aria-label</code> לאיקונים, כפתורים ושדות טופס ללא טקסט גלוי</li>
         <li>אזורי ניווט מוגדרים (<code>nav</code>, <code>main</code>, <code>footer</code>)</li>
-        <li>אזורי <code>aria-live</code> לתוצאות חיפוש דינמיות</li>
       </ul>
     </div>
 
@@ -210,14 +211,13 @@
     <p>האתר נמצא בתהליך הנגשה מתמשך. חלק מהתכנים עשויים עדיין לא לעמוד בכל דרישות התקן.
     אנו עובדים על שיפור מתמיד וממליצים לפנות אלינו אם נתקלתם בקושי כלשהו.</p>
 
-    <!-- הערה: יש לוודא שהצהרה זו נבדקה ואושרה על ידי בודק נגישות מוסמך לפני ההשקה -->
 
     <h2>פניות בנושא נגישות</h2>
     <p>נתקלתם בבעיית נגישות? אנחנו כאן לעזור. ניתן לפנות אלינו בכל ערוץ:</p>
 
     <div class="coordinator-box" role="complementary" aria-label="פרטי רכז הנגישות">
       <div class="label">רכז נגישות</div>
-      <div class="name">זוהרת ניר כהן <!-- [יש להשלים שם רכז נגישות רשמי אם שונה] --></div>
+      <div class="name">זוהרת ניר כהן</div>
       <a href="mailto:foodos.is.online@gmail.com">foodos.is.online@gmail.com</a>
     </div>
 

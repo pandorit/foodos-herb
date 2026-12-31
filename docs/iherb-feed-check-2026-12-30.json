@@ -1,0 +1,1430 @@
+[
+  {
+    "id": 8,
+    "name": "Frontier Co-op, Garam Masala Seasoning, 56g",
+    "iherbId": "35920",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 24,
+    "name": "Frontier Co-op, Fleur de Sel, Sea Salt, 453g",
+    "iherbId": "46433",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 26,
+    "name": "Frontier Co-op, Organic Vanilla Extract, 59ml",
+    "iherbId": "35790",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 58,
+    "name": "San-J, Organic Tamari Brewed Soy Sauce, 296ml",
+    "iherbId": "146949",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 63,
+    "name": "Navitas Organics, Organic Cacao Powder, Unsweetened",
+    "iherbId": "79887",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 66,
+    "name": "Navitas Organics, Organic Cacao Nibs, Unsweetened",
+    "iherbId": "79888",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 75,
+    "name": "Bob's Red Mill, Large Flake Nutritional Yeast, 142g",
+    "iherbId": "89491",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 80,
+    "name": "Organic Traditions, Cacao Butter, 227g",
+    "iherbId": "106033",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 88,
+    "name": "Endangered Species Chocolate, 88% Cocoa, Dark Chocolate, 85g",
+    "iherbId": "32749",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 93,
+    "name": "Wholesome, Organic Fair Trade Coconut Palm Sugar, 454g",
+    "iherbId": "47429",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 95,
+    "name": "Coconut Secret, Coconut Nectar, 355ml",
+    "iherbId": "24095",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 96,
+    "name": "The Spice Lab, Italian Black Truffle Sea Salt, 113g",
+    "iherbId": "102795",
+    "status": "out_of_stock",
+    "note": "In stock January 4, Notify Me"
+  },
+  {
+    "id": 100,
+    "name": "Cholula, Original Hot Sauce, 150ml",
+    "iherbId": "119819",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 114,
+    "name": "Simple Mills, Organic Seed Flour Crackers, Everything, 120g",
+    "iherbId": "105823",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 117,
+    "name": "RXBar, Chocolate Sea Salt, 12 bars",
+    "iherbId": "74967",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 119,
+    "name": "Enjoy Life Foods, Dark Chocolate Mini Chips, 283g",
+    "iherbId": "32772",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 120,
+    "name": "Enjoy Life Foods, Dark Chocolate Mega Chunks, 283g",
+    "iherbId": "61075",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 123,
+    "name": "Nutrex Hawaii, Pure Hawaiian Spirulina Powder, 142g",
+    "iherbId": "10177",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 127,
+    "name": "PopCorners, White Cheddar Popped Corn Chips, 198g",
+    "iherbId": "119845",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 130,
+    "name": "Terra, Real Vegetable Chips, Original With Sea Salt, 141g",
+    "iherbId": "134598",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 134,
+    "name": "Late July, Multigrain Tortilla Chips, Sea Salt, 212g",
+    "iherbId": "133549",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 138,
+    "name": "Frontier Co-op, Herbes de Provence, French Blend with Lavender, 24g",
+    "iherbId": "35902",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 140,
+    "name": "Frontier Co-op, Organic Berbere Seasoning, 64g",
+    "iherbId": "121901",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 147,
+    "name": "Bob's Red Mill, Chickpea Flour, Gluten Free, 454g",
+    "iherbId": "126943",
+    "status": "out_of_stock",
+    "note": "Out of stock, back in stock date unavailable"
+  },
+  {
+    "id": 156,
+    "name": "Wild Planet, Wild Sardines in Extra Virgin Olive Oil, Lightly Smoked, 125g",
+    "iherbId": "34645",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 162,
+    "name": "Banza, Chickpea Pasta, Penne, 227g",
+    "iherbId": "75455",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 163,
+    "name": "Banza, Chickpea Pasta, Rotini, 227g",
+    "iherbId": "75456",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 164,
+    "name": "Lundberg, Organic Black Pearl Gourmet Rice, 454g",
+    "iherbId": "108183",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 165,
+    "name": "Lundberg, Organic Wild Blend Rice, 907g",
+    "iherbId": "108184",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 184,
+    "name": "Frontier Co-op, Organic Caribbean Jerk Seasoning, 453g",
+    "iherbId": "141372",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 189,
+    "name": "Frontier Co-op, Organic Taco Seasoning, 453g",
+    "iherbId": "30991",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 193,
+    "name": "Bonne Maman, Peanut Chocolate Spread, 350g",
+    "iherbId": "149046",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 194,
+    "name": "Taylor & Colledge, Gourmet Almond Extract Paste, 40g",
+    "iherbId": "118781",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 200,
+    "name": "Le Saunier de Camargue, Fleur de Sel, 125g",
+    "iherbId": "21347",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 211,
+    "name": "Carrington Farms, Lupin Flour, 453g",
+    "iherbId": "145082",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 531,
+    "name": "Tru Fru, Freeze-Dried Fresh Blueberries + Crème, 3.4 oz (96 g)",
+    "iherbId": "154702",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 226,
+    "name": "Health Garden, Monk Fruit with Erythritol, Classic, 454g",
+    "iherbId": "106083",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 227,
+    "name": "FryAway, Cooking Oil Solidifier, Pan Fry, 4 packets",
+    "iherbId": "136036",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 230,
+    "name": "Stasher, Reusable Silicone Food Bag, Sandwich, 450ml",
+    "iherbId": "85813",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 231,
+    "name": "Stasher, Reusable Silicone Food Bag, Half Gallon, 1.92L",
+    "iherbId": "85818",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 239,
+    "name": "iHerb Goods, Stainless Steel Tea Infuser",
+    "iherbId": "63968",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 645,
+    "name": "Chicken of the Sea, Wild Caught Mackerel in Oil, 2.5 oz (70 g)",
+    "iherbId": "149053",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 646,
+    "name": "Chicken of the Sea, Wild Caught Albacore Tuna, Spring Water, 2.5 oz (70 g)",
+    "iherbId": "116535",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 647,
+    "name": "Chicken of the Sea, Wild Caught Light Tuna in Spring Water, 2.5 oz (70 g)",
+    "iherbId": "129130",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 648,
+    "name": "Vitacost, Melatonin, Natural Cherry, 2.5 mg, 60 Chewable Tablets",
+    "iherbId": "159018",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 649,
+    "name": "Vitacost, Methyl B12 With Vitamin B6, Folate And Biotin, Natural Cherry, 120 Chewable Tablets",
+    "iherbId": "158757",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 650,
+    "name": "California Gold Nutrition, Foods, Organic Cajun Seasoning, 4.59 oz (130 g)",
+    "iherbId": "112140",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 658,
+    "name": "Health Garden, All-Natural Vanilla Sweetener, 12 oz (340 g)",
+    "iherbId": "132689",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 659,
+    "name": "Health Garden, Organic Date Sugar Sweetener, 16 oz (453 g)",
+    "iherbId": "123593",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 665,
+    "name": "Buddha Teas, Organic Herbal Tea, Mushroom Wellness Blend, Caffeine Free, 18 Tea Bags, 1.27 oz (36 g)",
+    "iherbId": "118839",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 666,
+    "name": "Laird Superfood, Instant Latte, Coffee + Creamer + Adaptogens, Mocha, 8 oz (227 g)",
+    "iherbId": "143679",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 670,
+    "name": "Nestle Hot Cocoa Mix, Rich Milk Chocolate, 8 Envelopes, 0.85 oz (24.2 g) Each",
+    "iherbId": "115208",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 671,
+    "name": "Nestle Hot Cocoa Mix, Hot Chocolate Mix, Rich Milk Chocolate, 8 Envelopes, 0.28 oz (8 g) Each",
+    "iherbId": "108500",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 244,
+    "name": "Simply Organic, Single Origin, California Onion, 81g",
+    "iherbId": "109575",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 248,
+    "name": "Big Tree Farms, Organic Tamarind Teriyaki Sauce, 296ml",
+    "iherbId": "99512",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 249,
+    "name": "Chicken of the Sea, Wild Caught Alaskan Pink Salmon, Lemon Pepper",
+    "iherbId": "104399",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 251,
+    "name": "Genova, Yellowfin Tuna in Extra Virgin Olive Oil, 70g",
+    "iherbId": "148501",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 252,
+    "name": "Kettle Foods, Potato Chips, Honey Dijon, 141g",
+    "iherbId": "33434",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 255,
+    "name": "Nature's Path, EnviroKidz, Panda Puffs, Peanut Butter, 300g",
+    "iherbId": "41146",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 264,
+    "name": "Equal Exchange, Organic Hot Cocoa, 340g",
+    "iherbId": "32783",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 265,
+    "name": "Equal Exchange, Organic Spicy Hot Cocoa, 340g",
+    "iherbId": "90406",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 273,
+    "name": "Organic India, Tulsi Tea, 18 Infusion Bags",
+    "iherbId": "14741",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 275,
+    "name": "Seapoint Farms, Seaweed Crisps, Almond Sesame, 35g",
+    "iherbId": "68231",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 276,
+    "name": "Seapoint Farms, Seaweed Crisps, Pumpkin Sesame, 35g",
+    "iherbId": "68232",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 281,
+    "name": "Edward & Sons, Organic Brown Rice Snaps, Toasted Onion, 100g",
+    "iherbId": "32693",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 284,
+    "name": "Pamela's Products, Pecan Shortbread Cookies, 177g",
+    "iherbId": "111681",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 285,
+    "name": "Nature's Wild Organic, Fitballs, Dates Hazelnuts Coconut, 144g",
+    "iherbId": "87175",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 294,
+    "name": "Pyure, Organic Caramel Flavored Syrup, Sugar-Free, 14 fl oz (414 ml)",
+    "iherbId": "101905",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 299,
+    "name": "Nestle, Nesquik, Chocolate Flavor Powder, 10 oz (285 g)",
+    "iherbId": "108498",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 319,
+    "name": "Carrington Farms, Xanthan Gum, 5 oz (142 g)",
+    "iherbId": "145080",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 320,
+    "name": "Frontier Co-op, Xanthan Gum, 16 oz (453 g)",
+    "iherbId": "141361",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 324,
+    "name": "Chickapea, Organic Penne, 8 oz (227 g)",
+    "iherbId": "104917",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 331,
+    "name": "Endangered Species Chocolate, Extreme Dark Chocolate, 88% Cocoa, 3 oz (85 g)",
+    "iherbId": "32749",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 339,
+    "name": "Frontier Co-op, Nutritional Yeast Mini Flakes, 16 oz (453 g)",
+    "iherbId": "30690",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 342,
+    "name": "King Oscar, Wild Caught Sardines in Extra Virgin Olive Oil, 106g",
+    "iherbId": "143548",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 349,
+    "name": "Bob's Red Mill, Organic Flaxseed Meal, Whole Ground, 453g",
+    "iherbId": "77015",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 351,
+    "name": "Eden Foods, Organic Spaghetti, 100% Whole Grain, 454g",
+    "iherbId": "30528",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 352,
+    "name": "Eden Foods, Organic Brown Rice Pasta, Spaghetti, 170g",
+    "iherbId": "30508",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 358,
+    "name": "Lundberg, Organic Short Grain Brown Rice, 907g",
+    "iherbId": "14411",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 359,
+    "name": "Navitas Organics, Organic Chia Seeds, 454g",
+    "iherbId": "14042",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 360,
+    "name": "Navitas Organics, Organic Hemp Seeds, 227g",
+    "iherbId": "23304",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 364,
+    "name": "Walden Farms, Marshmallow Dessert Dip, 12 oz (340 g)",
+    "iherbId": "39764",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 365,
+    "name": "Walden Farms, Strawberry Fruit Spread, 12 oz (340 g)",
+    "iherbId": "41662",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 366,
+    "name": "Walden Farms, Blueberry Fruit Spread, 12 oz (340 g)",
+    "iherbId": "41663",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 367,
+    "name": "Walden Farms, Apple Butter Fruit Spread, 12 oz (340 g)",
+    "iherbId": "41664",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 368,
+    "name": "Walden Farms, Marmalade Fruit Spread, Orange, 12 oz (340 g)",
+    "iherbId": "120211",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 369,
+    "name": "Walden Farms, Mocha Creamer, 12 fl oz (355 ml)",
+    "iherbId": "102461",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 372,
+    "name": "Walden Farms, Bleu Cheese Dressing, 12 fl oz (355 ml)",
+    "iherbId": "41659",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 375,
+    "name": "Walden Farms, Chicken Dip'N Sauce, Sweet & Tangy, 11.5 fl oz (340 ml)",
+    "iherbId": "122714",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 376,
+    "name": "Walden Farms, Italian Dressing, 12 fl oz (355 ml)",
+    "iherbId": "20088",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 384,
+    "name": "Simple Mills, Almond Flour Crackers, Cracked Black Pepper, 4.25 oz (120 g)",
+    "iherbId": "75287",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 395,
+    "name": "Yes Bar, Snack Bars, Salted Maple Pecan, 6 Bars, 1.4 oz (40 g) Each",
+    "iherbId": "109455",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 399,
+    "name": "Norigami, Egg Wraps with Pea Protein, Sesame Seeds, 10 Thin Wraps, 1.4 oz (40 g)",
+    "iherbId": "119213",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 400,
+    "name": "Norigami, Egg Wraps with Pea Protein, Chia Seeds, 10 Thin Wraps, 1.4 oz (40 g)",
+    "iherbId": "119214",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 401,
+    "name": "Norigami, Egg Wraps with Soy Protein, Sesame Seeds, 10 Thin Wraps, 1.4 oz (40 g)",
+    "iherbId": "119212",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 402,
+    "name": "Norigami, Egg Wraps with Soy Protein, Poppy Seeds, 10 Thin Wraps, 1.4 oz (40 g)",
+    "iherbId": "119215",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 403,
+    "name": "Norigami, Egg Wraps with Soy Protein, Flax Seeds, 10 Thin Wraps, 1.4 oz (40 g)",
+    "iherbId": "119216",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 404,
+    "name": "Norigami, Egg Wraps with Soy Protein, Chili, 10 Thin Wraps, 1.4 oz (40 g)",
+    "iherbId": "119217",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 424,
+    "name": "Sahale Snacks, Almond Trail Mix, Berry Macaroon, 7 oz (198 g)",
+    "iherbId": "59713",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 425,
+    "name": "Sahale Snacks, Almond Trail Mix, Mango Tango, 9 Packs, 1.5 oz (42.5 g) Each",
+    "iherbId": "63891",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 426,
+    "name": "Sahale Snacks, Trail Mix, Classic Fruit + Nut, 9 Packs, 1.5 oz (42.5 g) Each",
+    "iherbId": "63888",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 430,
+    "name": "Big Tree Farms, Organic Golden Coconut Sugar, 1 lb (454 g)",
+    "iherbId": "85089",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 439,
+    "name": "Quest Nutrition, Protein Cookie, Peanut Butter Chocolate Chip, 4 Cookies, 2.04 oz (58 g) Each",
+    "iherbId": "119040",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 443,
+    "name": "JonnyPops, Freeze Dried Minis, Raspberry, Blueberry & Cream, 5 Pops, 10 g Each",
+    "iherbId": "155662",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 447,
+    "name": "Ready, Protein Puffs, Cinnamon Sugar, 6 Bags, 3.17 oz (90 g) Each",
+    "iherbId": "149626",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 448,
+    "name": "Organic Traditions, Instant Herbal Mushroom Beverage, Mind Fuel, Caffeine Free, 5 oz (140 g)",
+    "iherbId": "151001",
+    "status": "discontinued",
+    "note": "HTTP 410, Discontinued Item"
+  },
+  {
+    "id": 451,
+    "name": "Mike's Hot Honey, Infused With Chilies, 12 oz (340 g)",
+    "iherbId": "83676",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 452,
+    "name": "Organic India, Chocolate Moringa Latte, Superfood Mix, 3.52 oz (100 g)",
+    "iherbId": "143033",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 462,
+    "name": "Terra, Real Vegetable Chips, Taro with Sea Salt, 5 oz (141 g)",
+    "iherbId": "134596",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 464,
+    "name": "Terra, Real Vegetable Chips, Sweet Potato with Sea Salt, 6.8 oz (192 g)",
+    "iherbId": "134599",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 467,
+    "name": "Late July, Organic Tortilla Chips, Thin & Crispy, Sea Salt & Lime, 286g",
+    "iherbId": "133557",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 468,
+    "name": "Happy Family Organics, Happy Baby, Organic Yogis, Mixed Berry, 1 oz (28 g)",
+    "iherbId": "25218",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 475,
+    "name": "Simply Organic, Lemon Flavor, 59ml",
+    "iherbId": "31277",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 476,
+    "name": "Simply Organic, Orange Flavor, 59ml",
+    "iherbId": "31278",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 726,
+    "name": "Zollipops, The Clean Teeth Pops, Orange, 3.1 oz (88g)",
+    "iherbId": "83072",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 497,
+    "name": "Nature's Path, Love Crunch, Premium Organic Granola, Apple Chia Crumble, 11.5 oz (325 g)",
+    "iherbId": "61780",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 508,
+    "name": "Nuttzo, Keto, 7 Nut & Seed Butter, Crunchy, 12 oz (340 g)",
+    "iherbId": "102514",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 520,
+    "name": "Bragg, Nutritional Yeast, Roasted Garlic, 3 oz (85 g)",
+    "iherbId": "118833",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 521,
+    "name": "The Spice Lab, Everything & More Seasoning, 4.6 oz (130 g)",
+    "iherbId": "102788",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 523,
+    "name": "California Gold Nutrition, Foods, Organic Onion Powder, 2.5 oz (70 g)",
+    "iherbId": "98290",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 525,
+    "name": "California Gold Nutrition, Foods, Organic Cayenne, 2.75 oz (77 g)",
+    "iherbId": "106900",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 628,
+    "name": "BareOrganics, Organic Energy & Stamina Blend Powder, 8 oz (227 g)",
+    "iherbId": "131819",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 638,
+    "name": "Solgar, Skin, Nails & Hair, Advanced MSM Formula, 60 Tablets",
+    "iherbId": "8866",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 712,
+    "name": "Solgar, Chelated Iron, 25 mg, 100 Tablets",
+    "iherbId": "48553",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 598,
+    "name": "Pyure, Organic Maple Flavored Syrup, Sugar-Free, 14 fl oz (414 ml)",
+    "iherbId": "80009",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 606,
+    "name": "The Spice Lab, Country Style Honey Mustard, 6 oz (170 g)",
+    "iherbId": "108219",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 607,
+    "name": "The Spice Lab, All-Natural Granulated Honey, 9.7 oz (274 g)",
+    "iherbId": "150377",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 608,
+    "name": "The Spice Lab, Sanding Con AA Sugar, 11.4 oz (323 g)",
+    "iherbId": "150374",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 609,
+    "name": "The Spice Lab, Turbinado Sugar, 12.3 oz (348 g)",
+    "iherbId": "150375",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 610,
+    "name": "The Spice Lab, Spicy Italian Sun-Dried Tomato, 4.6 oz (130 g)",
+    "iherbId": "103142",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 611,
+    "name": "The Spice Lab, Pumpkin Spice, 3.2 oz (90 g)",
+    "iherbId": "154435",
+    "status": "out_of_stock",
+    "note": "Out of stock due to supplier delays"
+  },
+  {
+    "id": 613,
+    "name": "The Spice Lab, Rotisserie Chicken Seasoning, 5.6 oz (158 g)",
+    "iherbId": "142203",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 675,
+    "name": "Zahler, Junior Melatonin, Natural Grape, 120 Chewable Tablets (1 mg per Tablet)",
+    "iherbId": "138181",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 676,
+    "name": "VitaWorks, Kids, Melatonin, Berry, 120 Chewables",
+    "iherbId": "150995",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 686,
+    "name": "Chosen Foods, Chipotle Mayo, 11.25 fl oz (332 ml)",
+    "iherbId": "142625",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 692,
+    "name": "Barney Butter, Bare Almond Butter, Smooth, 10 oz (284 g)",
+    "iherbId": "71265",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 701,
+    "name": "Om Mushrooms, Mushroom Powder, Cordyceps, 7.05 oz (200 g)",
+    "iherbId": "112223",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 732,
+    "name": "Le Saunier de Camargue, Fleur de Sel, Finishing Sea Salt & Herbs de Provence, 4.4 oz (125 g)",
+    "iherbId": "159414",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 748,
+    "name": "Catalina Crunch, Chocolate Cookie Bar, Peanut Butter, 4 Bars, 1.16 oz (33 g) Each",
+    "iherbId": "147653",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 757,
+    "name": "Catalina Crunch, Protein Cereal, Apple Turnover, 8 oz (227 g)",
+    "iherbId": "162065",
+    "status": "out_of_stock",
+    "note": "Coming Soon, not yet orderable"
+  },
+  {
+    "id": 761,
+    "name": "Catalina Crunch, Protein Snack Mix, Spicy Kick, 5.25 oz (148 g)",
+    "iherbId": "159671",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 1102,
+    "name": "Clif Bar, Builders Protein Bar, Vanilla Almond, 6 Bars, 2.4 oz (68 g) Each",
+    "iherbId": "157428",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 543,
+    "name": "Maxi Health, Mel-O-Chew, Natural Berry, 5 mg, 100 Chewies",
+    "iherbId": "147201",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 556,
+    "name": "Om Mushrooms, Lion's Mane Mushroom Capsules, 180 Vegetable Capsules (666 mg per Capsule)",
+    "iherbId": "102537",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 566,
+    "name": "Maxi Health, Maxi Cinnacaps Complex With Berberine, 60 Maxicaps",
+    "iherbId": "147199",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 577,
+    "name": "Think!, Plant Based High Protein Bars, Sea Salt Almond Chocolate, 10 Bars, 1.94 oz (55 g) Each",
+    "iherbId": "80328",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 580,
+    "name": "Maxi Health, Maxi Ginkgo Biloba, 90 Maxicaps",
+    "iherbId": "147215",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 788,
+    "name": "Lifeable, Men's Multivitamin Gummies, Berry, 60 Gummies",
+    "iherbId": "124778",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 793,
+    "name": "Lifeable, Kids, Apple Cider Vinegar With the Mother Gummies, Apple, 60 Gummies",
+    "iherbId": "149274",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 804,
+    "name": "YumVs, DeStress Gummies, Melatonin Free, Mixed Berry, 42 Gummies",
+    "iherbId": "153258",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 807,
+    "name": "Made in Nature, Organic Dried Banana, 4 oz (113 g)",
+    "iherbId": "48080",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 813,
+    "name": "Emmy's Organic Cookies, Soft & Chewy Coconut Cookies, Dark Cacao, 4 oz (113 g)",
+    "iherbId": "156009",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 814,
+    "name": "JonnyPops, Organic Freezer Pops, Cherry, Grape, Fruit Punch, 24 Pops, 1.4 fl oz (41 ml) Each",
+    "iherbId": "155660",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 815,
+    "name": "Tru Fru, Freeze-Dried Raspberries, Dark + White Chocolate, 3.4 oz (96 g)",
+    "iherbId": "154699",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 816,
+    "name": "Dr. John's Healthy Sweets, Gummy Squares, Sugar Free, Green Apple, Blue Raspberry, & Strawberry, 1.8 oz (50 g)",
+    "iherbId": "146199",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 817,
+    "name": "Dr. John's Healthy Sweets, Gummy Squares, Sugar Free, Lemon, Mango & Orange, 1.8 oz (50 g)",
+    "iherbId": "146200",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 818,
+    "name": "JUNP Hydration, Electrolyte Powder Mix, 20 Stick Packs, 0.13 oz (3.6 g) Each",
+    "iherbId": "154148",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 821,
+    "name": "Happy Family Organics, Happy Baby, Organic Yogis, Freeze Dried Yogurt & Fruit Snacks, Crawling Baby, Variety Pack, 8 Pouches, 0.25 oz (7 g) Each",
+    "iherbId": "159393",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 822,
+    "name": "Tru Fru, Freeze-Dried Strawberries, Dark + White Chocolate, 3.4 oz (96 g)",
+    "iherbId": "154698",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 823,
+    "name": "Tru Fru, Freeze-Dried Fresh Strawberries + Creme, 3.4 oz (96 g)",
+    "iherbId": "154701",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 824,
+    "name": "Tru Fru, Nature's Raspberries, Hyper-Dried Fresh in Creme, 3.4 oz (96 g)",
+    "iherbId": "154706",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 833,
+    "name": "Catalina Crunch, Protein Snack Mix, Honey Mustard, 5.25 oz (148 g)",
+    "iherbId": "143198",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 834,
+    "name": "Catalina Crunch, Protein Cereal, Strawberry Strudel, 8 oz (227 g)",
+    "iherbId": "162064",
+    "status": "out_of_stock",
+    "note": "Coming Soon, not yet orderable"
+  },
+  {
+    "id": 838,
+    "name": "Vitacost, Shirataki, Fettuccine Style Konjac Pasta, 12.3 oz (350 g)",
+    "iherbId": "159052",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 845,
+    "name": "Cup4Cup, Chocolate Cake Mix, Gluten Free, 1.3 lb (600 g)",
+    "iherbId": "155797",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 847,
+    "name": "La Tourangelle, Infused Black Truffle Oil, 8.45 fl oz (250 ml)",
+    "iherbId": "116085",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 848,
+    "name": "La Tourangelle, Infused White Truffle Oil, 8.45 fl oz (250 ml)",
+    "iherbId": "96586",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 851,
+    "name": "Walden Farms, Pancake Syrup, 12 fl oz (355 ml)",
+    "iherbId": "39774",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 855,
+    "name": "Pukka Herbs, Organic Herbal Tea, Elderberry & Echinacea, Caffeine Free, 20 Sachets, 1.41 oz (40 g)",
+    "iherbId": "63498",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 856,
+    "name": "Tribe Organics, Lion's Mane Extract, 3.5 oz (100 g)",
+    "iherbId": "148818",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 857,
+    "name": "Bob's Red Mill, Organic Oatmeal Cup, Classic, 1.8 oz (51 g)",
+    "iherbId": "79536",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 858,
+    "name": "Burlap & Barrel, Buffalo Ginger, 1.8 oz (51 g)",
+    "iherbId": "156833",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 860,
+    "name": "Burlap & Barrel, Cinnamon Verum, 1.8 oz (51 g)",
+    "iherbId": "156834",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 871,
+    "name": "Clif Bar, Builders Protein Bar, Chocolatey Peanut Butter, 6 Bars, 2.4 oz (68 g) Each",
+    "iherbId": "157425",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 877,
+    "name": "Tribe Organics, Moringa Powder, 7.05 oz (200 g)",
+    "iherbId": "148817",
+    "status": "discontinued",
+    "note": "HTTP 410, Discontinued Item"
+  },
+  {
+    "id": 908,
+    "name": "No Sugar Company, Keto Bar, Chocolate Mint, 12 Bars, 40 g Each",
+    "iherbId": "155747",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 910,
+    "name": "No Sugar Company, Keto Bar, Birthday Cake, 12 Bars, 40 g Each",
+    "iherbId": "149950",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 911,
+    "name": "No Sugar Company, Keto Bars, Chocolate Chip Cookie Dough, 12 Bars, 40 g Each",
+    "iherbId": "155745",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 920,
+    "name": "Maxi Health, Hydrolyzed Fish Collagen Powder, Unflavored, 5.46 oz (155 g)",
+    "iherbId": "147205",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 921,
+    "name": "Maxi Health, Hydrolyzed Fish Collagen Powder, Unflavored, 10.75 oz (305 g)",
+    "iherbId": "147206",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 926,
+    "name": "Maxi Health, Laxative Support Gummies, Natural Berry, 60 Gummies",
+    "iherbId": "147203",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 940,
+    "name": "VitaWorks, Kids, Zinc, Cherry, 120 Chewables",
+    "iherbId": "150999",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 946,
+    "name": "VitaWorks, Kids, Vitamin B6 Chewables, Green Apple, 120 Chewables (10 mg per Chewable)",
+    "iherbId": "161161",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 951,
+    "name": "EcoTeas, Yerba Mate, Green Energy, Unsmoked, 24 Tea Bags, 1.7 oz (48 g)",
+    "iherbId": "28301",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 952,
+    "name": "FryAway, Cooking Oil Solidifier, Deep Fry, 2 Packets, 4.2 oz (120 g)",
+    "iherbId": "136037",
+    "status": "already_unavailable_not_rechecked",
+    "note": "already marked unavailable from a prior audit; not re-verified this round"
+  },
+  {
+    "id": 953,
+    "name": "Nature's Craft, Kids Fiber Gummies, Sugar Free, Mixed Berry, 120 Gummies",
+    "iherbId": "141022",
+    "status": "discontinued",
+    "note": "HTTP 410, Discontinued Item"
+  },
+  {
+    "id": 962,
+    "name": "Tom's of Maine, Antiplaque & Whitening Toothpaste, Fluoride Free, Peppermint, 2 Count, 4.5 oz (127 g) Each",
+    "iherbId": "158473",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 972,
+    "name": "Health Garden, Xylitol Confection Sweetener, 14 oz (397 g)",
+    "iherbId": "106068",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 974,
+    "name": "Health Garden, Date Syrup, 16 oz (453 g)",
+    "iherbId": "146654",
+    "status": "out_of_stock",
+    "note": "In stock January 4, Notify Me"
+  },
+  {
+    "id": 975,
+    "name": "Health Garden, Pure Raw Stevia Sweetener, 4 oz (113 g)",
+    "iherbId": "138804",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 976,
+    "name": "Health Garden, All-Natural Erythritol Sweetener, 1 lb (453 g)",
+    "iherbId": "106075",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 977,
+    "name": "Health Garden, Chocolate Chips, Sugar-Free, 8 oz (227 g)",
+    "iherbId": "132687",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 978,
+    "name": "Health Garden, Allulose, 40 oz (113.4 g)",
+    "iherbId": "162506",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 979,
+    "name": "Health Garden, All Natural Birch Xylitol Sweetener, 50 Packets, 0.21 oz (6 g) Each",
+    "iherbId": "123592",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 980,
+    "name": "Health Garden, Monk Fruit With Erythritol Cubes, 48 Cubes, 7.62 oz (216 g)",
+    "iherbId": "155111",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 982,
+    "name": "Health Garden, Sugarless, Plant Based Sugar Alternative, 16 oz (453 g)",
+    "iherbId": "106076",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 985,
+    "name": "Zahler, Junior Melatonin, Natural Grape, 60 Chewable Tablets (1 mg per Tablet)",
+    "iherbId": "138180",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1000,
+    "name": "Zahler, Chapter One, Sleep, Melatonin Gummies, Flavored, 60 Gummies (2.5 mg Per Gummy)",
+    "iherbId": "104160",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1016,
+    "name": "NuGo Nutrition, Dark, Protein Bars, Chocolate Almond With Sea Salt, 12 Bars, 1.76 oz (50 g) Each",
+    "iherbId": "157161",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1026,
+    "name": "IQBAR, Plant Protein Bar, Toasted Coconut Chip, 12 Bars, 1.6 oz (45 g) Each",
+    "iherbId": "151467",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1064,
+    "name": "Zahler, Melatonin Chewables, Orange, 5 mg, 120 Chewable Tablets",
+    "iherbId": "138179",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1069,
+    "name": "Zahler, Chapter One, Fiber Gummies, Flavored, 60 Gummies",
+    "iherbId": "90042",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1075,
+    "name": "Zahler, B12 Energizer+, Natural Cherry, 120 Lozenges (5,000 mcg per Lozenge)",
+    "iherbId": "120174",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  },
+  {
+    "id": 1086,
+    "name": "Zahler, Melatonin Chewables, Orange, 5 mg, 60 Chewable Tablets",
+    "iherbId": "138178",
+    "status": "active",
+    "note": "verified active on iHerb; absent from affiliate feed (feed coverage gap)"
+  }
+]

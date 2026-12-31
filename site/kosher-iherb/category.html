@@ -262,7 +262,7 @@
     .footer-links { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; }
     .footer-links a { font-size: 0.82rem; color: rgba(255,255,255,.6); }
     .footer-links a:hover { color: white; }
-    .footer-copy { font-size: 0.72rem; color: rgba(255,255,255,.35); text-align: center; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.08); }
+    .footer-copy { font-size: 0.72rem; color: #A8A0BE; text-align: center; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.08); }
 
     /* ── HAMBURGER ── */
     .nav-hamburger { display: none; background: none; border: none; cursor: pointer; padding: 6px 8px; font-size: 1.5rem; color: var(--text-mid); line-height: 1; border-radius: var(--radius-sm); transition: background .15s; }
@@ -332,12 +332,15 @@
       .mega-menu { position: fixed; top: 0; bottom: 0; right: 0; left: 0; overflow-y: auto; padding: 1rem 0; z-index: 300; }
       .mega-inner { grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
     }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
 
 <!-- ── NAV ── -->
-<nav class="nav">
+<nav class="nav" aria-label="ניווט ראשי">
   <div class="nav-inner">
     <a href="./" class="logo">
       <img src="../FOODOS_online2_LOGO_purple_gold.png" alt="FOODOS Online" class="logo-img">
@@ -358,7 +361,7 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
         </button>
         <div class="nav-search-box" id="nav-search-box">
-          <input type="text" id="nav-search-input" class="nav-search-input" placeholder="חפש מוצר, מותג..." autocomplete="off">
+          <input type="text" id="nav-search-input" class="nav-search-input" aria-label="חיפוש מוצרים" placeholder="חפש מוצר, מותג..." autocomplete="off">
           <button type="button" class="nav-search-go" id="nav-search-go" aria-label="חפש">←</button>
         </div>
       </li>
@@ -366,6 +369,7 @@
     <button class="nav-hamburger" id="nav-hamburger" aria-label="תפריט" onclick="toggleNav()">☰</button>
   </div>
 </nav>
+<main id="main-content">
 <script>
 (function(){
   var trigger = document.getElementById('nav-search-trigger');
@@ -537,52 +541,52 @@
 <div class="filter-bar">
   <div class="filter-bar-inner">
     <div class="filter-group" id="cat-search-group">
-      <input type="text" id="cat-search-input" class="cat-search-input" placeholder="🔍 חפשי/חפש..." oninput="setCatSearch(this.value)" style="min-width:200px;">
+      <input type="text" id="cat-search-input" class="cat-search-input" aria-label="חיפוש בקטגוריה" placeholder="🔍 חפשי/חפש..." oninput="setCatSearch(this.value)" style="min-width:200px;">
     </div>
     <div class="filter-divider"></div>
     <div class="filter-group" id="subtype-filter-group" style="display:none;">
       <span class="filter-group-label" id="subtype-filter-label">סוג תוסף:</span>
-      <select class="sort-select" id="subtype-select" onchange="setSubtype(this.value)"></select>
+      <select class="sort-select" id="subtype-select" aria-labelledby="subtype-filter-label" onchange="setSubtype(this.value)"></select>
     </div>
     <div class="filter-divider" id="subtype-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="supptype-filter-group" style="display:none;">
-      <span class="filter-group-label">סוג תוסף:</span>
-      <select class="sort-select" id="supptype-select" onchange="setSuppType(this.value)"></select>
+      <span class="filter-group-label" id="supptype-filter-label">סוג תוסף:</span>
+      <select class="sort-select" id="supptype-select" aria-labelledby="supptype-filter-label" onchange="setSuppType(this.value)"></select>
     </div>
     <div class="filter-divider" id="supptype-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="suppgoal-filter-group" style="display:none;">
-      <span class="filter-group-label">מה ברצונכם לחזק:</span>
-      <select class="sort-select" id="suppgoal-select" onchange="setSuppGoal(this.value)"></select>
+      <span class="filter-group-label" id="suppgoal-filter-label">מה ברצונכם לחזק:</span>
+      <select class="sort-select" id="suppgoal-select" aria-labelledby="suppgoal-filter-label" onchange="setSuppGoal(this.value)"></select>
     </div>
     <div class="filter-divider" id="suppgoal-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="capsule-filter-group" style="display:none;">
-      <span class="filter-group-label">סוג קפסולה:</span>
-      <select class="sort-select" id="capsule-select" onchange="setCapsuleType(this.value)"></select>
+      <span class="filter-group-label" id="capsule-filter-label">סוג קפסולה:</span>
+      <select class="sort-select" id="capsule-select" aria-labelledby="capsule-filter-label" onchange="setCapsuleType(this.value)"></select>
     </div>
     <div class="filter-divider" id="capsule-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="audience-filter-group" style="display:none;">
-      <span class="filter-group-label">קהל יעד:</span>
-      <select class="sort-select" id="audience-select" onchange="setAudience(this.value)"></select>
+      <span class="filter-group-label" id="audience-filter-label">קהל יעד:</span>
+      <select class="sort-select" id="audience-select" aria-labelledby="audience-filter-label" onchange="setAudience(this.value)"></select>
     </div>
     <div class="filter-divider" id="audience-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="cert-filter-group">
-      <span class="filter-group-label">כשרות:</span>
-      <select class="sort-select" id="cert-select" onchange="setCert(this.value)"></select>
+      <span class="filter-group-label" id="cert-filter-label">כשרות:</span>
+      <select class="sort-select" id="cert-select" aria-labelledby="cert-filter-label" onchange="setCert(this.value)"></select>
     </div>
     <div class="filter-divider" id="mehadrin-filter-divider" style="display:none;"></div>
     <div class="filter-group" id="mehadrin-filter-group" style="display:none;">
-      <span class="filter-group-label">סוג מהדרין:</span>
-      <select class="sort-select" id="mehadrin-select" onchange="setMehadrinAgency(this.value)"></select>
+      <span class="filter-group-label" id="mehadrin-filter-label">סוג מהדרין:</span>
+      <select class="sort-select" id="mehadrin-select" aria-labelledby="mehadrin-filter-label" onchange="setMehadrinAgency(this.value)"></select>
     </div>
     <div class="filter-divider" id="brand-filter-divider"></div>
     <div class="filter-group mobile-hide-filter" id="brand-filter-group">
-      <span class="filter-group-label">מותג:</span>
-      <select class="sort-select" id="brand-select" onchange="setBrand(this.value)"></select>
+      <span class="filter-group-label" id="brand-filter-label">מותג:</span>
+      <select class="sort-select" id="brand-select" aria-labelledby="brand-filter-label" onchange="setBrand(this.value)"></select>
     </div>
     <div class="filter-divider mobile-hide-filter" id="sort-filter-divider"></div>
     <div class="filter-group mobile-hide-filter" id="sort-filter-group">
-      <span class="filter-group-label">מיון:</span>
-      <select class="sort-select" id="sort-select" onchange="setSort(this.value)">
+      <span class="filter-group-label" id="sort-filter-label">מיון:</span>
+      <select class="sort-select" id="sort-select" aria-labelledby="sort-filter-label" onchange="setSort(this.value)">
         <option value="default">ברירת מחדל</option>
         <option value="price-asc">מחיר: מהזול ליקר ↑</option>
         <option value="price-desc">מחיר: מהיקר לזול ↓</option>
@@ -620,6 +624,7 @@
 </section>
 
 <!-- ── FOOTER ── -->
+</main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">FOODOS <span>Online</span></div>

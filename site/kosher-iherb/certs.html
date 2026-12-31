@@ -823,7 +823,7 @@
     .footer-links a:hover { color: white; }
     .footer-copy {
       font-size: 0.72rem;
-      color: rgba(255,255,255,.35);
+      color: #A8A0BE;
       text-align: center;
       margin-top: 1.2rem;
       padding-top: 1.2rem;
@@ -877,12 +877,15 @@
       }
       .nav-dropdown-panel.open { display: block; }
     }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
 
 <!-- ── NAV ── -->
-<nav class="nav">
+<nav class="nav" aria-label="ניווט ראשי">
   <div class="nav-inner">
     <a href="./" class="logo">
       <img src="../FOODOS_online2_LOGO_purple_gold.png" alt="FOODOS Online" class="logo-img">
@@ -914,12 +917,13 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
       </button>
       <div class="nav-search-box" id="nav-search-box">
-        <input type="text" id="nav-search-input" class="nav-search-input" placeholder="חפש מוצר, מותג..." autocomplete="off">
+        <input type="text" id="nav-search-input" class="nav-search-input" aria-label="חיפוש מוצרים" placeholder="חפש מוצר, מותג..." autocomplete="off">
         <button type="button" class="nav-search-go" id="nav-search-go" aria-label="חפש">←</button>
       </div>
     </div>
   </div>
 </nav>
+<main id="main-content">
 <script>
 (function(){
   var trigger = document.getElementById('nav-search-trigger');
@@ -1126,6 +1130,7 @@
 </section>
 
 <!-- ── FOOTER ── -->
+</main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">FOODOS <span>Online</span></div>

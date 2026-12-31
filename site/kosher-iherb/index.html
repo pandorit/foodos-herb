@@ -642,7 +642,7 @@
     .footer-links li { margin-bottom: 0.6rem; }
     .footer-links a { font-size: 0.85rem; color: rgba(255,255,255,.6); transition: color .18s; }
     .footer-links a:hover { color: white; }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.5rem; text-align: center; font-size: 0.78rem; color: rgba(255,255,255,.4); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.5rem; text-align: center; font-size: 0.78rem; color: #A8A0BE; }
 
     /* ── NAV DROPDOWNS ─────────────────────── */
     .nav-item { position: relative; }
@@ -671,13 +671,13 @@
       border-radius: var(--radius); box-shadow: var(--shadow-lg);
       min-width: 210px; max-height: 420px; overflow-y: auto;
       padding: .45rem 0; z-index: 500;
-      opacity: 0; transform: translateY(-6px); pointer-events: none;
-      transition: opacity .18s ease, transform .18s ease;
+      opacity: 0; transform: translateY(-6px); pointer-events: none; visibility: hidden;
+      transition: opacity .18s ease, transform .18s ease, visibility 0s linear .18s;
       scrollbar-width: thin; scrollbar-color: var(--border) transparent;
     }
     /* אין גפ — padding-top מטפל במרחק הוויזואלי */
-    .nav-dropdown.open { opacity: 1; transform: translateY(0); pointer-events: auto; }
-    .nav-item:hover .nav-dropdown { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .nav-dropdown.open { opacity: 1; transform: translateY(0); pointer-events: auto; visibility: visible; transition-delay: 0s; }
+    .nav-item:hover .nav-dropdown { opacity: 1; transform: translateY(0); pointer-events: auto; visibility: visible; transition-delay: 0s; }
     .nav-dd-item {
       display: block; padding: .52rem 1.1rem;
       font-size: .83rem; color: var(--text-mid);
@@ -877,7 +877,7 @@
     .card-cat-link:hover { text-decoration: underline; }
     .card-unavailable .card-img-wrap { filter: grayscale(55%); opacity: .8; }
     .card-unavailable .card-name { color: var(--text-soft); }
-    .badge-unavailable { position: absolute; bottom: 8px; right: 8px; background: #9CA3AF; color: white; font-size: 0.6rem; font-weight: 700; padding: 3px 9px; border-radius: 100px; letter-spacing: .3px; }
+    .badge-unavailable { position: absolute; bottom: 8px; right: 8px; background: #6B7280; color: white; font-size: 0.6rem; font-weight: 700; padding: 3px 9px; border-radius: 100px; letter-spacing: .3px; }
     .card-price-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 0.5rem; }
     .card-price { font-size: 0.82rem; font-weight: 700; color: var(--teal-dark); direction: ltr; }
     .card-size-tag { font-size: 0.72rem; font-weight: 600; color: var(--text-soft); background: var(--bg-soft); border: 1px solid var(--border); border-radius: 20px; padding: 2px 8px; white-space: nowrap; }
@@ -999,12 +999,15 @@
       .hero-stats .hstat-label { font-size: 0.6rem; white-space: nowrap; }
       .section-pad { padding: 3rem 0; }
     }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
 
 <!-- ── NAV ──────────────────────────────────────── -->
-<nav class="nav">
+<nav class="nav" aria-label="ניווט ראשי">
   <div class="nav-inner">
     <a href="./" class="logo">
       <img src="../FOODOS_online2_LOGO_purple_gold.png" alt="FOODOS Online" class="logo-img">
@@ -1062,6 +1065,7 @@
     <button class="nav-hamburger" id="nav-hamburger" aria-label="תפריט" onclick="toggleNav()">☰</button>
   </div>
 </nav>
+<main id="main-content">
 
 <!-- ── MEGA MENU ──────────────────────────────────── -->
 <div class="mega-overlay" id="mega-overlay" onclick="closeMega()"></div>
@@ -1292,7 +1296,7 @@
 
     <div class="search-bar-outer">
       <div class="search-bar-inner">
-        <input type="text" id="srch" class="search-bar-input" placeholder="חפש לפי שם מוצר, מותג, קטגוריה...">
+        <input type="text" id="srch" class="search-bar-input" aria-label="חיפוש מוצרים" placeholder="חפש לפי שם מוצר, מותג, קטגוריה...">
         <button class="search-bar-btn" onclick="applyFilters(); scrollToResults();">חיפוש</button>
       </div>
     </div>
@@ -1672,6 +1676,7 @@
 </section>
 
 <!-- ── FOOTER ─────────────────────────────────────── -->
+</main>
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
@@ -2342,11 +2347,11 @@
         <span class="card-emoji" style="${p.img ? 'display:none' : ''}">${emoji}</span>
         <a href="${certUrl}" class="cert-corner-link" title="${p.cert}" style="background:${certColor}" onclick="event.stopPropagation()">${certIconImg(p.cert, 'cert-corner-icon')}${p.cert}</a>
         ${p.mehadrinAgency ? `<span class="mehadrin-badge-abs" title="${p.mehadrinAgency}">⭐ ${mehadrinShort(p.mehadrinAgency)}</span>` : ''}
-        <button class="card-like-btn" id="like-${p.id}" onclick="event.stopPropagation();toggleLike(${p.id}, this)" title="אהבנו ומכירים">
+        <button class="card-like-btn" id="like-${p.id}" onclick="event.stopPropagation();toggleLike(${p.id}, this)" title="אהבנו ומכירים" aria-label="אהבנו ומכירים">
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path class="heart-fill" d="M12 21C12 21 3 14.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.81 13 5.09C14.09 3.81 15.76 3 17.5 3C20.58 3 23 5.42 23 8.5C23 14.5 12 21 12 21Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <span class="card-like-count" id="like-count-${p.id}" style="${heartCounts[p.id] > 0 ? '' : 'display:none'}">${heartCounts[p.id] || ''}</span>
-        <button class="card-save-btn" id="save-${p.id}" style="${SAVED_FEATURE_VISIBLE ? '' : 'display:none'}" onclick="event.stopPropagation();toggleSave(${p.id}, this)" title="שמרתי לעצמי / מתעניינת">
+        <button class="card-save-btn" id="save-${p.id}" style="${SAVED_FEATURE_VISIBLE ? '' : 'display:none'}" onclick="event.stopPropagation();toggleSave(${p.id}, this)" title="שמרתי לעצמי / מתעניינת" aria-label="שמרתי לעצמי">
           <span class="pin-emoji">📌</span>
         </button>
         ${p.available === false ? '<span class="badge-unavailable">אזל מהמלאי</span>' : ''}
@@ -2708,7 +2713,7 @@
       <form id="report-form">
         <input type="hidden" id="report-product-id">
         <div class="report-field">
-          <label class="report-label">סיבת הדיווח *</label>
+          <label class="report-label" for="report-reason">סיבת הדיווח *</label>
           <select id="report-reason" class="report-select" required>
             <option value="">בחרי סיבה...</option>
             <option value="cert-revoked">הכשרות הוסרה / בוטלה</option>
@@ -2719,11 +2724,11 @@
           </select>
         </div>
         <div class="report-field">
-          <label class="report-label">פרטים נוספים</label>
+          <label class="report-label" for="report-details">פרטים נוספים</label>
           <textarea id="report-details" class="report-textarea" rows="3" placeholder="ספרי לנו מה ראית / מאיפה המידע..."></textarea>
         </div>
         <div class="report-field">
-          <label class="report-label">אימייל (אופציונלי)</label>
+          <label class="report-label" for="report-email">אימייל (אופציונלי)</label>
           <input type="email" id="report-email" class="report-input" placeholder="לעדכון בטיפול">
         </div>
         <div class="report-actions">

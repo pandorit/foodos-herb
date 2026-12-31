@@ -133,6 +133,9 @@
 
     /* ── PRODUCT GRID ── */
     .product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+    .brand-section-title { grid-column: 1 / -1; margin: 1.6rem 0 0; padding-bottom: .5rem; border-bottom: 2px solid var(--border, #e5e0d8); font-size: 1.25rem; font-weight: 700; color: var(--text, #222); }
+    .brand-section-title:first-child { margin-top: 0; }
+    .brand-section-count { font-weight: 400; font-size: .95rem; color: var(--text-soft, #777); }
     .product-card { background: var(--card-bg); border-radius: var(--radius-lg); overflow: hidden; transition: transform .22s, box-shadow .22s; cursor: pointer; }
     .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
     .card-img-wrap { background: white; height: 170px; display: flex; align-items: center; justify-content: center; position: relative; border-bottom: 1px solid rgba(0,0,0,.04); }
@@ -141,6 +144,7 @@
     .cert-badge-icon { width: 22px; height: 22px; object-fit: contain; border-radius: 3px; background: white; flex-shrink: 0; }
     .dairy-badge { display: inline-flex; align-items: center; gap: 3px; background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; }
     .mehadrin-badge { display: inline-flex; align-items: center; gap: 3px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
+    .gf-badge { display: inline-flex; align-items: center; gap: 3px; background: #F0FDF4; color: #166534; border: 1px solid #BBF7D0; font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); margin-bottom: 5px; margin-inline-start: 5px; }
     .mehadrin-badge-abs { position: absolute; bottom: 8px; left: 8px; display: inline-flex; align-items: center; gap: 2px; background: #F3E8FF; color: #6B21A8; border: 1px solid #D8B4FE; font-size: 0.6rem; font-weight: 700; padding: 2px 6px; border-radius: var(--radius-pill); max-width: 70%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; z-index: 2; }
     .card-body { padding: 1rem 1.1rem 1.2rem; }
     .card-cat-txt { font-size: 0.68rem; font-weight: 600; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
@@ -156,7 +160,7 @@
     .card-name-en { font-size: 0.67rem; color: var(--text-soft); margin-bottom: 6px; }
     .card-price { font-size: 0.8rem; font-weight: 700; color: var(--teal-dark); margin-bottom: 0.45rem; }
     .card-unavailable .card-img-wrap { filter: grayscale(55%); opacity: .8; }
-    .badge-unavailable { position: absolute; bottom: 8px; right: 8px; background: #9CA3AF; color: white; font-size: 0.6rem; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill); }
+    .badge-unavailable { position: absolute; bottom: 8px; right: 8px; background: #6B7280; color: white; font-size: 0.6rem; font-weight: 700; padding: 3px 9px; border-radius: var(--radius-pill); }
 
     /* ── BRANDS DROPDOWN ── */
     .nav-has-dd { position: relative; }
@@ -180,7 +184,7 @@
     .footer-links { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; }
     .footer-links a { font-size: 0.82rem; color: rgba(255,255,255,.6); transition: color .15s; }
     .footer-links a:hover { color: white; }
-    .footer-copy { font-size: 0.72rem; color: rgba(255,255,255,.35); text-align: center; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.08); }
+    .footer-copy { font-size: 0.72rem; color: #A8A0BE; text-align: center; margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,.08); }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) { .product-grid { grid-template-columns: repeat(2, 1fr); } .brand-stats { gap: 1.5rem; } }
@@ -213,12 +217,15 @@
       }
       .nav-dropdown-panel.open { display: block; }
     }
-  </style>
+  .skip-link{position:absolute;top:-3rem;right:0;background:var(--teal-dark);color:#fff;padding:.7rem 1.3rem;z-index:9999;border-radius:0 0 0 10px;font-size:.88rem;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:0;outline:3px solid #fff;outline-offset:-3px}
+</style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">דלג לתוכן</a>
 
 <!-- ── NAV ── -->
-<nav class="nav">
+<nav class="nav" aria-label="ניווט ראשי">
   <div class="nav-inner">
     <a href="./" class="logo">
       <img src="../FOODOS_online2_LOGO_purple_gold.png" alt="FOODOS Online" class="logo-img">
@@ -255,12 +262,13 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
       </button>
       <div class="nav-search-box" id="nav-search-box">
-        <input type="text" id="nav-search-input" class="nav-search-input" placeholder="חפש מוצר, מותג..." autocomplete="off">
+        <input type="text" id="nav-search-input" class="nav-search-input" aria-label="חיפוש מוצרים" placeholder="חפש מוצר, מותג..." autocomplete="off">
         <button type="button" class="nav-search-go" id="nav-search-go" aria-label="חפש">←</button>
       </div>
     </div>
   </div>
 </nav>
+<main id="main-content">
 <script>
 (function(){
   var trigger = document.getElementById('nav-search-trigger');
@@ -347,6 +355,7 @@
 </div>
 
 <!-- ── FOOTER ── -->
+</main>
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">FOODOS <span>Online</span></div>
@@ -543,7 +552,39 @@
       return;
     }
 
-    grid.innerHTML = products.map(p => {
+    const sections = BRAND_SECTIONS[brandName];
+    if (sections) {
+      const byId = {}; products.forEach(p => { byId[p.id] = p; });
+      const used = new Set();
+      let html = '';
+      sections.forEach(s => {
+        const items = s.ids.map(id => byId[id]).filter(Boolean);
+        if (!items.length) return;
+        items.forEach(p => used.add(p.id));
+        html += `<h3 class="brand-section-title">${s.title} <span class="brand-section-count">(${items.length})</span></h3>` + items.map(renderCard).join('');
+      });
+      const rest = products.filter(p => !used.has(p.id));
+      if (rest.length) html += `<h3 class="brand-section-title">עוד מוצרים <span class="brand-section-count">(${rest.length})</span></h3>` + rest.map(renderCard).join('');
+      grid.innerHTML = html;
+    } else {
+      grid.innerHTML = products.map(renderCard).join('');
+    }
+  }
+
+  // מותגים עם הרבה מוצרים: חלוקה לפי סוג בעמוד המותג. מוצר שלא מופיע כאן נכנס ל"עוד מוצרים".
+  const BRAND_SECTIONS = {
+    "Bob's Red Mill": [
+      { title: 'קמחים ללא דגנים', ids: [146,631,347,148,630] },
+      { title: 'קמחים מדגנים וקטניות', ids: [143,144,151,218,149,345,500,147] },
+      { title: 'דגנים מלאים ושיבולת שועל', ids: [348,857,343,344,350,651,652,653] },
+      { title: 'סובין, נבט ופשתן', ids: [884,896,349] },
+      { title: 'עמילנים וחומרי אפייה', ids: [145,346,318,393] },
+      { title: 'תערובות מוכנות', ids: [634,635,633] },
+      { title: 'חלבון ושמרים', ids: [1013,501,75] },
+    ],
+  };
+
+  function renderCard(p) {
       const emoji = catEmoji[p.cat] || '📦';
       const cc = certColors[p.cert] || '#2c6360';
       const parts = (p.name||'').split(',');
@@ -564,6 +605,7 @@
             <div class="card-cat-txt"><a href="category?cat=${catSlug(cat)}">${cat}</a></div>
             ${(p.dairy === true || /\-D$/i.test(p.cert||'')) ? '<span class="dairy-badge">🥛 חלבי</span>' : ''}
             ${p.mehadrinAgency ? `<span class="mehadrin-badge" title="${p.mehadrinAgency}">⭐ מהדרין</span>` : ''}
+            ${(p.tags||[]).includes('ללא גלוטן') ? '<span class="gf-badge">🌾 ללא גלוטן</span>' : ''}
             ${p.nameHe ? `<div class="card-name">${p.nameHe}</div><div class="card-name-en" dir="auto">${shortName}</div>` : `<div class="card-name" dir="auto">${shortName}</div>`}
             ${p.priceILS ? `<div class="card-price">${p.sizes && p.sizes.length > 1 ? 'החל מ-' : ''}${Number(p.priceILS).toLocaleString('he-IL',{minimumFractionDigits:2,maximumFractionDigits:2})} ₪</div>` : ''}
             <div class="card-desc">${(p.descNew||p.desc||'').replace(/\s*—\s*/g, ', ')}</div>
@@ -572,7 +614,6 @@
             <a href="https://wa.me/972506543718?text=${encodeURIComponent('שלום! דיווח על בעיית כשרות:\nמוצר: ' + (p.nameHe||p.name) + '\nקוד: #' + p.id + '\nכשרות נוכחית: ' + (p.cert||'') + (p.url ? '\nלינק: ' + p.url : ''))}" target="_blank" rel="noopener noreferrer" class="card-report-link" onclick="event.stopPropagation()">🚩 דווח על הסרת כשרות</a>
           </div>
         </div>`;
-    }).join('');
   }
 
   // ── Hamburger ──

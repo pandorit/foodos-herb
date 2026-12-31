@@ -53,10 +53,10 @@ window.FOODOS_PRODUCTS = [
     "certVerified": true,
     "_certVerified": true,
     "dairy": false,
-    "tags": ["טבעוני", "ללא גלוטן"],
+    "tags": ["טבעוני"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro18429/v/36.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-organic-lemon-peel-1-7-oz-47-g/35865?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.38,
+    "priceILS": 29.22,
     "available": true
   },
   {
@@ -949,7 +949,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/spc/spc24223/v/22.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/endangered-species-chocolate-espresso-beans-dark-chocolate-72-cocoa-3-oz-85-g/32741?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 18.95,
+    "priceILS": 18.85,
     "available": true
   },
   {
@@ -995,14 +995,14 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lov/lov00154/v/16.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/chocolove-raspberries-in-dark-chocolate-55-cocoa-3-1-oz-88-g/32398?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.05,
+    "priceILS": 18.95,
     "available": true
   },
   {
     "id": 716,
     "name": "Chocolove, Salted Almond Butter in Dark Chocolate, 55% Cocoa, 3.2 oz (90g)",
     "url": "https://il.iherb.com/pr/chocolove-salted-almond-butter-in-dark-chocolate-55-cocoa-3-2-oz-90-g/70593",
-    "desc": "שוקולד מריר 55% של Chocolove עם מילוי חמאת שקדים מלוחה. שילוב קרמי-מלוח-מתוק. כשרות Kosher Scroll K, פרווה.",
+    "desc": "שוקולד מריר 55% של Chocolove עם מילוי חמאת שקדים מלוחה. שילוב קרמי-מלוח-מתוק. כשרות Kosher Scroll K, חלבי.",
     "cert": "Kosher Scroll K",
     "cat": ["שוקולד", "ממתקים"],
     "conf": "גבוהה",
@@ -1012,11 +1012,11 @@ window.FOODOS_PRODUCTS = [
     "_descStatus": "approved",
     "certVerified": true,
     "_certVerified": true,
-    "dairy": false,
+    "dairy": true,
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lov/lov04001/v/11.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/chocolove-salted-almond-butter-in-dark-chocolate-55-cocoa-3-2-oz-90-g/70593?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.05,
+    "priceILS": 18.95,
     "available": true
   },
   {
@@ -1037,14 +1037,14 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lov/lov04002/v/15.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/chocolove-filled-salted-caramel-in-dark-chocolate-55-cocoa-3-2-oz-90-g/70594?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.39,
+    "priceILS": 19.29,
     "available": true
   },
   {
     "id": 718,
     "name": "Chocolove, Coffee Crunch in Dark Chocolate, 55% Cocoa, 3.2 oz (90g)",
     "url": "https://il.iherb.com/pr/chocolove-coffee-crunch-in-dark-chocolate-55-cocoa-3-2-oz-90-g/32400",
-    "desc": "שוקולד מריר 55% של Chocolove עם פירורי קפה פריכים. כשרות Kosher Scroll K, פרווה.",
+    "desc": "שוקולד מריר 55% של Chocolove עם פירורי קפה פריכים. כשרות Kosher Scroll K, חלבי.",
     "cert": "Kosher Scroll K",
     "cat": ["שוקולד", "ממתקים"],
     "conf": "גבוהה",
@@ -1054,11 +1054,11 @@ window.FOODOS_PRODUCTS = [
     "_descStatus": "approved",
     "certVerified": true,
     "_certVerified": true,
-    "dairy": false,
+    "dairy": true,
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lov/lov00156/v/18.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/chocolove-coffee-crunch-in-dark-chocolate-55-cocoa-3-2-oz-90-g/32400?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.39,
+    "priceILS": 19.29,
     "available": true
   },
   {
@@ -2051,7 +2051,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sog/sog18046/v/32.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/simply-organic-allspice-2-57-oz-73-g/101649?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 34.83,
+    "priceILS": 34.65,
     "available": true
   },
   {
@@ -2545,7 +2545,7 @@ window.FOODOS_PRODUCTS = [
     "dairy": false,
     "tags": [],
     "affiliateUrl": "https://il.iherb.com/pr/kaizen-lupin-flour-32-oz-907-g/139559?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 97.24,
+    "priceILS": 97.8,
     "available": true
   },
   {
@@ -2567,7 +2567,7 @@ window.FOODOS_PRODUCTS = [
     "dairy": false,
     "tags": [],
     "affiliateUrl": "https://il.iherb.com/pr/kaizen-protein-rice-original-8-oz-226-g/135887?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 43.71,
+    "priceILS": 43.49,
     "available": true
   },
   {
@@ -2750,7 +2750,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav02023/v/20.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-maca-powder-4-oz-113-g/62875?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.00,
+    "priceILS": 28.85,
     "available": true
   },
   {
@@ -2771,7 +2771,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav02251/v/9.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-superfood-berry-blend-5-3-oz-150-g/102458?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 55,
+    "priceILS": 55.32,
     "available": true
   },
   {
@@ -2792,7 +2792,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav02250/v/9.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-superfood-greens-blend-6-3-oz-180-g/102456?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 55.62,
+    "priceILS": 55.94,
     "available": true
   },
   {
@@ -2813,7 +2813,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["טבעוני", "ללא גלוטן", "קטוגני"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav02263/v/12.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-cacao-butter-wafers-unsweetened-8-oz-227-g/116938?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 82.2,
+    "priceILS": 82.67,
     "available": true
   },
   {
@@ -2834,7 +2834,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["טבעוני", "ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav00089/v/16.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-organic-golden-berries-8-oz-227-g/39660?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 57.83,
+    "priceILS": 58.17,
     "available": true
   },
   {
@@ -2855,7 +2855,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/nav/nav00010/v/25.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/navitas-organics-superfood-hemp-bites-blueberry-8-oz-227-g/43471?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 43.71,
+    "priceILS": 43.49,
     "available": true
   },
   {
@@ -3110,7 +3110,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/edn/edn30011/d/11.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/eden-foods-organic-kuzu-root-starch-3-5-oz-100-g/10369?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 66.07,
+    "priceILS": 66.45,
     "available": true
   },
   {
@@ -3274,7 +3274,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/brm/brm11941/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-kamut-whole-grain-24-oz-680-g/97761?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 36.23,
+    "priceILS": 36.04,
     "available": true,
     "seeAlso": [652, 343],
     "seeAlsoNote": "עוד דגנים עתיקים של Bob's Red Mill:"
@@ -3298,7 +3298,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/brm/brm11860/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-farro-24-oz-680-g/97749?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 39.91,
+    "priceILS": 39.7,
     "available": true,
     "seeAlso": [651, 343],
     "seeAlsoNote": "עוד דגנים עתיקים של Bob's Red Mill:"
@@ -3322,7 +3322,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/brm/brm11919/d/11.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-yellow-corn-polenta-24-oz-680-g/97771?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 31.78,
+    "priceILS": 31.96,
     "available": true
   },
   {
@@ -3347,7 +3347,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["קטו", "פאלאו"],
     "img": "https://s3.images-iherb.com/hlg/hlg00601/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-xylitol-plant-based-sugar-alternative-16-oz-453-g/106074?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 48.31,
+    "priceILS": 48.59,
     "available": true
   },
   {
@@ -3372,7 +3372,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["קטו", "פאלאו"],
     "img": "https://s3.images-iherb.com/hlg/hlg63826/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-monk-fruit-with-allulose-16-oz-454-g/132685?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.71,
+    "priceILS": 55.02,
     "available": true
   },
   {
@@ -3397,7 +3397,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["קטו"],
     "img": "https://s3.images-iherb.com/hlg/hlg00610/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-stevia-with-erythritol-12-oz-341-g/106070?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 53.19,
+    "priceILS": 53.5,
     "available": true
   },
   {
@@ -3422,7 +3422,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["קטו"],
     "img": "https://s3.images-iherb.com/hlg/hlg00621/d/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/health-garden-monk-fruit-with-erythritol-golden-16-oz-454-g/106071?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 42.34,
+    "priceILS": 42.12,
     "available": true,
     "seeAlso": [655, 226],
     "seeAlsoNote": "עוד ממתיקי פרי הנזירים של Health Garden:"
@@ -3498,7 +3498,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["טבעוני"],
     "img": "https://s3.images-iherb.com/enj/enj00000/d/3.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/enjoy-life-foods-100-real-chocolate-mini-chips-semi-sweet-9-oz-255-g/155390?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.6,
+    "priceILS": 41.38,
     "available": true
   },
   {
@@ -3523,7 +3523,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/chc/chc00374/d/5.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/chuao-chocolatier-milk-chocolate-bar-sprinkle-dreams-2-8-oz-80-g/154609?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 23.9,
+    "priceILS": 23.77,
     "available": true
   },
   {
@@ -3571,7 +3571,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["טבעוני"],
     "img": "https://s3.images-iherb.com/lsf/lsf13009/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/laird-superfood-superfood-instant-latte-matcha-creamer-functional-mushrooms-8-oz-227-g/143676?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 64.16,
+    "priceILS": 64.53,
     "available": true,
     "seeAlso": [664],
     "seeAlsoNote": "עוד לאטה מיידי עם פטריות פונקציונליות של Laird Superfood:"
@@ -3596,7 +3596,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["טבעוני"],
     "img": "https://s3.images-iherb.com/lsf/lsf00630/d/15.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/laird-superfood-instant-latte-coffee-creamer-functional-mushrooms-sweet-creamy-8-oz-227-g/77798?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 60.19,
+    "priceILS": 60.54,
     "available": true,
     "seeAlso": [663, 666],
     "seeAlsoNote": "עוד לאטה מיידי עם פטריות פונקציונליות של Laird Superfood:"
@@ -3794,7 +3794,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://s3.images-iherb.com/lls/lls00389/v/9.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lily-s-sweets-baking-chips-semi-sweet-chocolate-style-9-oz-255-g/118844?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 50.86,
+    "priceILS": 51.15,
     "available": true,
     "seeAlso": [660],
     "seeAlsoNote": "עוד צ'יפס שוקולד לאפייה:"
@@ -3818,7 +3818,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/ayp/ayp22615/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/amish-country-popcorn-unique-blend-rainbow-14-oz-396-g/131061?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.69,
+    "priceILS": 19.59,
     "available": true,
     "seeAlso": [674],
     "seeAlsoNote": "עוד גרגירי פופקורן:"
@@ -3842,7 +3842,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/ayp/ayp23415/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/amish-country-popcorn-mushroom-pops-in-a-ball-14-oz-396-g/131065?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.69,
+    "priceILS": 19.59,
     "available": true,
     "seeAlso": [673],
     "seeAlsoNote": "עוד גרגירי פופקורן:"
@@ -4624,7 +4624,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lak/lak00005/v/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/lakanto-monkfruit-sweetener-with-erythritol-golden-28-22-oz-800-g/105567?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 71.93,
+    "priceILS": 72.34,
     "available": true,
     "seeAlso": [
       305,
@@ -6191,7 +6191,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/koc/koc60051/v/15.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/king-oscar-kipper-snacks-lightly-smoked-herring-fillets-3-54-oz-100-g/104811?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 15.79,
+    "priceILS": 15.71,
     "available": true,
     "longDesc": "King Oscar הוא מותג דגים נורווגי המתמחה בדגי ים צפוניים מזה למעלה 150 שנה. הקיפרס (הרינג מעושן) שלהם קלוש-מעושן בעדינות, עם מרקם עדין יותר מגרסאות המעושנות בעוצמה. מתאים כנשנוש חלבון ישיר מהקופסה, על קרקרים, או כבסיס לממרח דגים ביתי.\n\nכדאי לדעת: לעומת קיפרס Crown Prince, הטעם כאן עדין ופחות מעושן.",
     "seeAlso": [
@@ -6608,7 +6608,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/saltverk-arctic-thyme-salt-2-82-oz-80-g/159300",
     "desc": "מלח ים גבישי של Saltverk מאיסלנד עם טימין ארקטי טבעי. הגבישים הפריכים מוסיפים גם מרקם וגם ניחוח צמחי עדין. מלח גימור יוקרתי שמרומם כל מנה פשוטה לסטנדרט גורמה. OU.",
     "cert": "OU",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "conf": "גבוהה",
     "brand": "Saltverk",
     "longDesc": "מלח בוטיק המיוצר בפיורדים המערביים של איסלנד תוך שימוש באנרגיה גיאותרמית טבעית בלבד. המלח מופק בשיטות מסורתיות היוצרות גבישים מתפצחים, ומעורבב עם קורנית (טימין) ארקטית הגדלה פרא באדמות החצץ האיסלנדיות. לקורנית הארקטית יש ארומה חדה, פרחונית ועצית יותר מטימין ים-תיכוני רגיל. זהו מלח גימור (אינו מיועד לבישול מקדים) – זרייה שלו מעל נתחי טלה צלויים, תפוחי אדמה בתנור או מרקי שורשים, מעניקה חותמת טעם צפונית ומתוחכמת.\n\nכדאי לדעת: לעומת מלח עם תימין ים־תיכוני, הפרופיל כאן עדין, פרחוני ומתוק יותר. הוא מתאים במיוחד למנות שבהן רוצים עשבוניות עדינה בלי תיבול אגרסיבי.",
@@ -6630,7 +6630,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/saltverk-birch-smoked-salt-3-17-oz-90-g/159301",
     "desc": "מלח ים של Saltverk מעושן בעץ ליבנה בשיטה מסורתית איסלנדית. הניחוח מעושן אך לא חזק, ומוסיף עומק ל-BBQ ביתי, לסלט תפוחי אדמה או לגבינות. מלח גימור שונה מהרגיל. OU.",
     "cert": "OU",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "conf": "גבוהה",
     "brand": "Saltverk",
     "longDesc": "יצירת מופת קולינרית מאיסלנד. גבישי המלח הימיים עוברים תהליך עישון איטי וקר מעל בולי עץ ליבנה (Birch) איסלנדיים מקומיים. התהליך מעניק לגבישים גוון ענברי כהה ופרופיל טעמים מעושן, עמוק ואדמתי, שמזכיר מעט ניחוח של וויסקי משובח או מדורה. מדובר בתבלין גימור עוצמתי מאוד – מספיק קורט קטן ממנו מעל קרפצ'יו בקר, פילה סלמון עדין או אפילו קינוחי שוקולד וקרמל מלוח, כדי להוסיף ממד של עישון טבעי ללא צורך במעשנה.\n\nכדאי לדעת: לעומת 'מלח בטעם עשן' שמבוסס על חומרי טעם, כאן מקור הארומה הוא עישון ממשי של המלח. לעומת מלח רגיל הוא דומיננטי בהרבה ומתאים בעיקר כשמחפשים אפקט של גריל או מדורה.",
@@ -6652,7 +6652,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/saltverk-lava-salt-3-17-oz-90-g/159298",
     "desc": "מלח לבה שחור של Saltverk מאיסלנד, מועשר בפחם פעיל מסלע ליבה. הגבישים השחורים יפים ובולטים על כל מנה בהירה. טעם מינרלי ועמוק, מעולה לאבוקדו, ביצים, חומוס או סטייק. OU.",
     "cert": "OU",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "conf": "גבוהה",
     "brand": "Saltverk",
     "longDesc": "מלח ים איסלנדי המיוצר בשיטות גיאותרמיות ומועשר בפחם פעיל מסלעי הלבה הוולקניים של איסלנד. הפחם מעניק לגבישים צבע שחור פחם עמוק, התורם לניגודיות ויזואלית מרהיבה בצלחת. הוא נהדר כמלח גימור מעל מאכלים בהירים כמו ביצים עלומות, סביצ'ה דג לבן, או גבינות טריות. בנוסף, הפחם הפעיל מוכר כרכיב המסייע בניקוי רעלים ותמיכה במערכת העיכול. (כשרות OU).\n\nכדאי לדעת: לעומת מלח מעושן הוא לא נועד לתת טעם של עשן. לעומת מלח שחור הודי (Kala Namak) אין לו ארומה גופריתית של ביצה, אלה שני מוצרים שונים לחלוטין למרות הצבע.",
@@ -6674,7 +6674,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/saltverk-licorice-salt-3-17-oz-90-g/159299",
     "desc": "מלח ים עם ליקוריץ של Saltverk: שילוב מלוח-מתוק-אניסי אייקוני בסקנדינביה. מתאים לקינוחים, לשוקולד מריר, לקרמל ולקפה. מי שמכירה ליקוריץ מלוח תאהב. OU.",
     "cert": "OU",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "conf": "גבוהה",
     "brand": "Saltverk",
     "longDesc": "חוויית טעם סקנדינבית שורשית. המלח האיסלנדי הגיאותרמי מעורבב עם שורש ליקריץ (לקריץ) פרסי אמיתי. הליקריץ מביא איתו מתיקות אדמתית כהה, המזכירה במעט שומר או אניס, שיוצרת הרמוניה מפתיעה עם המליחות של הים. זהו מלח גימור שדורש פתיחות קולינרית – הוא משתלב באופן מופלא עם קינוחי שוקולד מריר, קרמל, או מעל שיבולת שועל חמה, ומספק טוויסט ייחודי למנות ציד או תבשילי בקר עשירים. (כשרות OU).\n\nכדאי לדעת: לעומת מלח רגיל הוא מתפקד כמעט כתבלין בפני עצמו. לעומת אניס או שומר, הליקוריץ עמוק ומתוק־אדמתי יותר ולכן מתאים במיוחד לשוקולד, קינוחים וקוקטיילים ולא לכל מנה מלוחה.",
@@ -6696,7 +6696,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/saltverk-seaweed-salt-3-17-oz-90-g/159302",
     "desc": "מלח ים עם אצות של Saltverk מאיסלנד. האצות מוסיפות עומק אומאמי עדין שמעשיר כל מנה בלי להיות דומיננטי. תוספת מעניינת לארוחות אסייתיות ולבישול דגים. OU.",
     "cert": "OU",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "conf": "גבוהה",
     "brand": "Saltverk",
     "longDesc": "מלח שמביא את תמצית הים הצפוני לצלחת. מלח הים הגיאותרמי המיוצר בפיורדים משולב עם אצות ים ארקטיות מיובשות, העשירות באופן טבעי ביוד ובמינרלים. האצות מעניקות למלח פרופיל אומאמי חזק (הטעם החמישי העמוק). זרייה קלה של מלח האצות מעל פילה דג לפני אפייה, לתוך סלט מלפפונים אסייתי או לחיזוק ציר מרק צח, תוסיף עומק ומורכבות שקשה להשיג בעזרת מלח רגיל בלבד. (כשרות OU).\n\nכדאי לדעת: לעומת מלח רגיל הוא מוסיף גם עומק של אצות ולא רק מליחות. לעומת אבקת אצות או נורי, הטעם עדין יותר ופשוט יותר לפיזור כמלח גימור.",
@@ -6718,7 +6718,7 @@ window.FOODOS_PRODUCTS = [
     "url": "https://www.iherb.com/pr/the-spice-lab-india-black-kala-namak-4-oz-113-g/102784",
     "desc": "מלח וולקני שחור-סגול מהודו שמשנה כללים במטבח הטבעוני. הגופרית הטבעית שבו יוצרת ריח וטעם של ביצה קשה, מה שהופך אותו למרכיב הסודי של טופו מקושקש, חביתות חומוס וסנדוויצ'ים טבעוניים שמרמים את החיך. ⚠️ חשוב: לא מלח ים רגיל. הריח גפריתי ואופייני, זה כוחו וזו מהותו. משתמשים בכמות זעירה בלבד. OU.",
     "cert": "OU",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "conf": "גבוהה",
     "brand": "The Spice Lab",
     "longDesc": "הקאלה נמאק (Kala Namak) הוא מלח סלעים וולקני שמקורו בהימלאיה. למרות שמו, צבעו נע בין סגול כהה לוורוד אפרפר כשהוא נטחן. הערך הקולינרי המרכזי שלו הוא נוכחות תרכובות גופרית טבעיות, המעניקות לו ארומה וטעם מובהקים של ביצה קשה. תכונה זו הופכת אותו ל\"נשק הסודי\" של המטבח הטבעוני – קורט ממנו בתערובת מקושקשת טופו, סלט תפוחי אדמה במיונז, או שקשוקה טבעונית, משחזר מיד את חוויית הטעם הביצתית החסרה. (כשרות OU).\n\nכדאי לדעת: לעומת מלח ים רגיל הוא לא רק מלוח, הארומה הגופריתית היא המאפיין המרכזי. לכן משתמשים בו בכמות קטנה במיוחד, ובעיקר במנות הודיות או טבעוניות שבהן רוצים אפקט של ביצה.\n\nטיפים לשימוש:\n• לטופו מקושקש: להתחיל ב־1/8 כפית ל־300 גרם טופו ולהוסיף רק אחרי טעימה\n• למיונז טבעוני: קורט קטן נותן תחושה של סלט ביצים\n• לצ'אט הודי או סלט פירות מתובל: קורט יחד עם כמון ולימון",
@@ -8439,7 +8439,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "דבש מנוקה ניו זילנדי, עם ריכוז MGO (פעילות אנטי-בקטריאלית) מאומת ברמה UMF 10+/MGO 263+ - זה מה שמייחד אותו מדבש רגיל.",
     "longDesc": "דבש מאנוקה הוא דבש גולמי שמקורו בניו זילנד, המופק מדבורים שאוספות צוף מפרחי שיח המנוקה (Leptospermum scoparium) הייחודי לאזור. בניגוד לדבש רגיל, הוא מכיל באופן טבעי ריכוז גבוה של מתילגליוקסל (MGO), תרכובת שמעניקה לו פעילות אנטי-בקטריאלית ייחודית שלא נמצאת בדבש רגיל.\n\nUMF (Unique Manuka Factor) ו-MGO הם שני תקנים שמודדים את עוצמת הפעילות הזו: UMF הוא מדד עצמאי ניו זילנדי, ו-MGO מודד ישירות את ריכוז המתילגליוקסל במיליגרם לק\"ג. דרגת UMF 10+ (שקולה ל-MGO 263+) מאומתת במעבדה ונחשבת נקודת כניסה אמינה לעולם המנוקה, לא סתם מספר שיווקי אלא רמה שנבדקת בפועל. ככל שהמספר גבוה יותר, כך הפעילות האנטי-בקטריאלית חזקה יותר (והמחיר גבוה יותר). בזכות התכונות האלה דבש מנוקה נחשב יותר \"טיפולי\" מקולינרי, ומשמש ברפואה הטבעית לתמיכה חיסונית, הרגעת גרון ותמיכה בעיכול. Manuka Health היא מותג ותיק המתמחה בדבש מנוקה בלבד; הדבש אינו מפוסטר ועובר בדיקות מקור ואיכות קפדניות. (כשרות Kosher Check).\n\nכדאי לדעת: המרקם קרמי-חמאתי אופייני למאנוקה, והטעם עמוק ומעט אדמתי, שונה מאוד מדבש פרחים רגיל.",
     "_descStatus": "approved",
-    "priceILS": 94.98
+    "priceILS": 95.52
   },
   {
     "id": 724,
@@ -8461,7 +8461,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "גהי (חמאה מזוקקת) מחלב פרות שניזונו מעשב, של 4th & Heart. חלבון החלב והלקטוז הוסרו בתהליך הזיקוק, אך המוצר מסווג חלבי.",
     "longDesc": "גהי הוא חמאה מזוקקת (Clarified Butter) שעברה תהליך בישול איטי המפריד את השומן הטהור ממוצקי החלב והמים. התוצאה היא שומן בישול יציב מאוד בחום גבוה, עם טעם אגוזי-חמאתי עמוק. למרות הסרת חלבון החלב והלקטוז בתהליך, המוצר עדיין מסווג כחלבי מבחינה הלכתית. (כשרות Star D).\n\nכדאי לדעת: מתאים לטיגון בטמפרטורה גבוהה בזכות נקודת העשן הגבוהה, ונפוץ בתזונה קטוגנית ופליאו.",
     "_descStatus": "approved",
-    "priceILS": 51.29
+    "priceILS": 51.59
   },
   {
     "id": 725,
@@ -8483,7 +8483,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "תיבול Old Bay הקלאסי, תערובת אמריקאית אייקונית משנת 1939. מעולה על עוף, דגים וירקות.",
     "longDesc": "Old Bay הוא אחד מתיבולי התבלינים האמריקאים המזוהים ביותר, ומסורתית נחשב לתיבול הקלאסי לבישול פירות ים באזור מפרץ צ'ספיק (מרילנד). התערובת משלבת 18 תבלינים ועשבי תיבול, עם דגש על פפריקה, סלרי, פלפל שחור וחרדל. הקהילה הכשרה גילתה שהוא עובד נהדר גם הרחק מפירות ים: על עוף, דגים כשרים וירקות. (כשרות OU).\n\nרעיונות לשימוש:\n• על דגים כשרים אפויים או מטוגנים (כמו סלמון או דניס)\n• על עוף צלוי או כנפיים\n• לתירס על האש\n• לתפוחי אדמה אפויים או צ'יפס בית",
     "_descStatus": "approved",
-    "priceILS": 18.39
+    "priceILS": 18.3
   },
   {
     "id": 726,
@@ -8529,7 +8529,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "סוכריות על מקל בטעם דובדבן, ממותקות באיזומלט ואריתריטול (ללא סוכר), מבית Zollipops.",
     "longDesc": "Zollipops הן סוכריות על מקל ללא סוכר, ממותקות באיזומלט ואריתריטול (סוכרי אלכוהול) במקום סוכר רגיל, ומשווקות כ'ידידותיות לשיניים'. חלק מרווחי המותג מופנים לחינוך לבריאות הפה בבתי ספר. (כשרות COR, חלבי בשל ציוד משותף - אין רכיב חלבי בפועל).\n\nכדאי לדעת: הסוכרייה ממותקת בשני סוכרי אלכוהול, איזומלט ואריתריטול, במקום סוכר רגיל. שניהם מוכרים כבטוחים לצריכה (GRAS) ואינם משפיעים על רמת הסוכר בדם, ולכן מתאימים גם לתזונה דלת-פחמימות או קטוגנית. בצריכה מוגזמת (כמה סוכריות בבת אחת) סוכרי אלכוהול עלולים לגרום לתופעות עיכול קלות כמו נפיחות, בדומה לאכילת כמות גדולה של פירות עתירי סורביטול.\n\nכדאי לדעת להורים: מומלץ לצרוך בצורה מתונה ולא להגזים (לא יותר מסוכריה עד 2 ליום). כמו כל סוכרייה קשה על מקל, המוצר אינו מתאים לפעוטות מתחת לגיל 3-4 ומחייב השגחת מבוגר. הממתיקים (איזומלט ואריתריטול) הם סוכרי אלכוהול הידועים בהשפעה נמוכה משמעותית על רמת הסוכר בדם בהשוואה לסוכר רגיל, אך ההתאמה למינון הפחמימות היומי של ילד עם סכרת נעורים משתנה מילד לילד, ויש לבדוק זאת מול הצוות הרפואי או הדיאטני המטפל לפני שילוב קבוע בתפריט.",
     "_descStatus": "approved",
-    "priceILS": 29.06,
+    "priceILS": 29.23,
     "seeAlso": [726, 728, 729, 730]
   },
   {
@@ -8553,7 +8553,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "סוכריות על מקל בטעם מנגו ותות, ממותקות באיזומלט ואריתריטול (ללא סוכר), מבית Zollipops.",
     "longDesc": "Zollipops הן סוכריות על מקל ללא סוכר, ממותקות באיזומלט ואריתריטול (סוכרי אלכוהול) במקום סוכר רגיל, ומשווקות כ'ידידותיות לשיניים'. חלק מרווחי המותג מופנים לחינוך לבריאות הפה בבתי ספר. (כשרות COR, חלבי בשל ציוד משותף - אין רכיב חלבי בפועל).\n\nכדאי לדעת: הסוכרייה ממותקת בשני סוכרי אלכוהול, איזומלט ואריתריטול, במקום סוכר רגיל. שניהם מוכרים כבטוחים לצריכה (GRAS) ואינם משפיעים על רמת הסוכר בדם, ולכן מתאימים גם לתזונה דלת-פחמימות או קטוגנית. בצריכה מוגזמת (כמה סוכריות בבת אחת) סוכרי אלכוהול עלולים לגרום לתופעות עיכול קלות כמו נפיחות, בדומה לאכילת כמות גדולה של פירות עתירי סורביטול.\n\nכדאי לדעת להורים: מומלץ לצרוך בצורה מתונה ולא להגזים (לא יותר מסוכריה עד 2 ליום). כמו כל סוכרייה קשה על מקל, המוצר אינו מתאים לפעוטות מתחת לגיל 3-4 ומחייב השגחת מבוגר. הממתיקים (איזומלט ואריתריטול) הם סוכרי אלכוהול הידועים בהשפעה נמוכה משמעותית על רמת הסוכר בדם בהשוואה לסוכר רגיל, אך ההתאמה למינון הפחמימות היומי של ילד עם סכרת נעורים משתנה מילד לילד, ויש לבדוק זאת מול הצוות הרפואי או הדיאטני המטפל לפני שילוב קבוע בתפריט.",
     "_descStatus": "approved",
-    "priceILS": 35.94,
+    "priceILS": 36.15,
     "seeAlso": [726, 727, 729, 730]
   },
   {
@@ -8576,7 +8576,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "סוכריות על מקל בטעם ענבים, ממותקות באיזומלט ואריתריטול (ללא סוכר), מבית Zollipops.",
     "longDesc": "Zollipops הן סוכריות על מקל ללא סוכר, ממותקות באיזומלט ואריתריטול (סוכרי אלכוהול) במקום סוכר רגיל, ומשווקות כ'ידידותיות לשיניים'. חלק מרווחי המותג מופנים לחינוך לבריאות הפה בבתי ספר. (כשרות KOF-K).\n\nכדאי לדעת: הסוכרייה ממותקת בשני סוכרי אלכוהול, איזומלט ואריתריטול, במקום סוכר רגיל. שניהם מוכרים כבטוחים לצריכה (GRAS) ואינם משפיעים על רמת הסוכר בדם, ולכן מתאימים גם לתזונה דלת-פחמימות או קטוגנית. בצריכה מוגזמת (כמה סוכריות בבת אחת) סוכרי אלכוהול עלולים לגרום לתופעות עיכול קלות כמו נפיחות, בדומה לאכילת כמות גדולה של פירות עתירי סורביטול.\n\nכדאי לדעת להורים: מומלץ לצרוך בצורה מתונה ולא להגזים (לא יותר מסוכריה עד 2 ליום). כמו כל סוכרייה קשה על מקל, המוצר אינו מתאים לפעוטות מתחת לגיל 3-4 ומחייב השגחת מבוגר. הממתיקים (איזומלט ואריתריטול) הם סוכרי אלכוהול הידועים בהשפעה נמוכה משמעותית על רמת הסוכר בדם בהשוואה לסוכר רגיל, אך ההתאמה למינון הפחמימות היומי של ילד עם סכרת נעורים משתנה מילד לילד, ויש לבדוק זאת מול הצוות הרפואי או הדיאטני המטפל לפני שילוב קבוע בתפריט.",
     "_descStatus": "approved",
-    "priceILS": 23.21,
+    "priceILS": 23.35,
     "seeAlso": [726, 727, 728, 730]
   },
   {
@@ -8600,7 +8600,7 @@ window.FOODOS_PRODUCTS = [
     "descNew": "סוכריות על מקל בטעמי פירות טרופיים, ממותקות באיזומלט ואריתריטול (ללא סוכר), מבית Zollipops.",
     "longDesc": "Zollipops הן סוכריות על מקל ללא סוכר, ממותקות באיזומלט ואריתריטול (סוכרי אלכוהול) במקום סוכר רגיל, ומשווקות כ'ידידותיות לשיניים'. חלק מרווחי המותג מופנים לחינוך לבריאות הפה בבתי ספר. (כשרות COR, חלבי בשל ציוד משותף - אין רכיב חלבי בפועל).\n\nכדאי לדעת: הסוכרייה ממותקת בשני סוכרי אלכוהול, איזומלט ואריתריטול, במקום סוכר רגיל. שניהם מוכרים כבטוחים לצריכה (GRAS) ואינם משפיעים על רמת הסוכר בדם, ולכן מתאימים גם לתזונה דלת-פחמימות או קטוגנית. בצריכה מוגזמת (כמה סוכריות בבת אחת) סוכרי אלכוהול עלולים לגרום לתופעות עיכול קלות כמו נפיחות, בדומה לאכילת כמות גדולה של פירות עתירי סורביטול.\n\nכדאי לדעת להורים: מומלץ לצרוך בצורה מתונה ולא להגזים (לא יותר מסוכריה עד 2 ליום). כמו כל סוכרייה קשה על מקל, המוצר אינו מתאים לפעוטות מתחת לגיל 3-4 ומחייב השגחת מבוגר. הממתיקים (איזומלט ואריתריטול) הם סוכרי אלכוהול הידועים בהשפעה נמוכה משמעותית על רמת הסוכר בדם בהשוואה לסוכר רגיל, אך ההתאמה למינון הפחמימות היומי של ילד עם סכרת נעורים משתנה מילד לילד, ויש לבדוק זאת מול הצוות הרפואי או הדיאטני המטפל לפני שילוב קבוע בתפריט.",
     "_descStatus": "approved",
-    "priceILS": 35.01,
+    "priceILS": 35.21,
     "seeAlso": [726, 727, 728, 729]
   },
   {
@@ -9188,7 +9188,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra01316/d/25.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-honey-16-fl-oz-473-ml/124282",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-honey-16-fl-oz-473-ml/124282?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.6,
+    "priceILS": 46.87,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9211,7 +9211,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra01716/d/24.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-cranberry-apple-16-fl-oz-473-ml/110953",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-cranberry-apple-16-fl-oz-473-ml/110953?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.46,
+    "priceILS": 46.72,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9234,7 +9234,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra01433/d/8.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-honey-cayenne-16-fl-oz-473-ml/139603",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-honey-cayenne-16-fl-oz-473-ml/139603?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.63,
+    "priceILS": 46.9,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9257,7 +9257,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra05216/d/24.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-refresher-apple-cinnamon-16-fl-oz-473-ml/139599",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-refresher-apple-cinnamon-16-fl-oz-473-ml/139599?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.66,
+    "priceILS": 29.5,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9280,7 +9280,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra05016/d/24.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-refreshers-beverage-honey-green-tea-16-fl-oz-473-ml/139601",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-refreshers-beverage-honey-green-tea-16-fl-oz-473-ml/139601?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.66,
+    "priceILS": 29.5,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9303,7 +9303,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra05316/d/25.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-refreshers-beverage-concord-grape-hibiscus-16-fl-oz-473-ml/139600",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-refreshers-beverage-concord-grape-hibiscus-16-fl-oz-473-ml/139600?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.66,
+    "priceILS": 29.5,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9326,7 +9326,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra05116/d/24.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-refreshers-beverage-ginger-lemon-honey-16-fl-oz-473-ml/139602",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-refreshers-beverage-ginger-lemon-honey-16-fl-oz-473-ml/139602?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.66,
+    "priceILS": 29.5,
     "available": true,
     "dairy": false,
     "conf": "גבוהה",
@@ -9350,7 +9350,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra01616/d/38.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-citrus-ginger-16-fl-oz-473-ml/110954",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-apple-cider-vinegar-with-the-mother-citrus-ginger-16-fl-oz-473-ml/110954?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.6,
+    "priceILS": 46.87,
     "available": true,
     "dairy": false,
     "desc": "חומץ תפוחים אורגני של Bragg בטעם ג'ינג'ר ולימון/ליים. ממותק קלות בדבש, עם חמיצות פירותית ונגיעת חריפות מג'ינג'ר. כשרות KSA.",
@@ -9373,7 +9373,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra03012/d/32.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-dressing-marinade-with-bragg-apple-cider-vinegar-vinaigrette-12-fl-oz-354-ml/110955",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-dressing-marinade-with-bragg-apple-cider-vinegar-vinaigrette-12-fl-oz-354-ml/110955?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.14,
+    "priceILS": 40.93,
     "available": true,
     "dairy": false,
     "desc": "רוטב ויניגרט אורגני של Bragg. שמן זית כתית, חומץ תפוחים של Bragg, קוקוס ליקוויד אמינוס, דבש ושום. מוכן לשימוש כרוטב סלט או מרינדה. כשרות KSA.",
@@ -9394,7 +9394,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra03112/d/24.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-dressing-marinade-with-apple-cider-vinegar-ginger-sesame-12-fl-oz-354-ml/110958",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-dressing-marinade-with-apple-cider-vinegar-ginger-sesame-12-fl-oz-354-ml/110958?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.14,
+    "priceILS": 40.93,
     "available": true,
     "dairy": false,
     "desc": "רוטב ג'ינג'ר ושומשום אורגני של Bragg. שמן שומשום, ג'ינג'ר וקוקוס ליקוויד אמינוס עם חומץ תפוחים. מצוין לסלטים אסייתיים ומרינדות. כשרות KSA.",
@@ -9415,7 +9415,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bra/bra03512/d/24.jpg",
     "url": "https://www.iherb.com/pr/bragg-organic-dressing-marinade-with-apple-cider-vinegar-12-fl-oz-354-ml/110957",
     "affiliateUrl": "https://il.iherb.com/pr/bragg-organic-dressing-marinade-with-apple-cider-vinegar-12-fl-oz-354-ml/110957?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.14,
+    "priceILS": 40.93,
     "available": true,
     "dairy": false,
     "desc": "רוטב ויניגרט ללא שמן, קל בקלוריות (15 קל למנה) של Bragg. מבוסס על חומץ תפוחים אורגני ללא שמן. מתאים לדיאטה ולסלטים קלים. כשרות KSA.",
@@ -9469,7 +9469,7 @@ window.FOODOS_PRODUCTS = [
     "name": "The Spice Lab, Himalayan Pink Salt, Coarse Grain, 1 lb (453 g)",
     "nameHe": "מלח הימליה ורוד, גס",
     "brand": "The Spice Lab",
-    "cat": "תבלינים",
+    "cat": "מלח",
     "cert": "OU",
     "certVerified": true,
     "_certVerified": true,
@@ -9477,7 +9477,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sla/sla01195/d/31.jpg",
     "url": "https://www.iherb.com/pr/the-spice-lab-himalayan-pink-salt-coarse-grain-1-lb-453-g/102785",
     "affiliateUrl": "https://il.iherb.com/pr/the-spice-lab-himalayan-pink-salt-coarse-grain-1-lb-453-g/102785?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 16.32,
+    "priceILS": 16.24,
     "available": true,
     "dairy": false,
     "desc": "מלח הימליה ורוד גס של The Spice Lab. 100% טהור, טבעי ולא מעובד, עם 84 מינרלים טבעיים. OU כשר.",
@@ -9611,7 +9611,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/ogt/ogt00136/d/18.jpg",
     "url": "https://www.iherb.com/pr/organic-traditions-superfoods-chocolate-latte-5-3-oz-150-g/106038",
     "affiliateUrl": "https://il.iherb.com/pr/organic-traditions-superfoods-chocolate-latte-5-3-oz-150-g/106038?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.62,
+    "priceILS": 56.47,
     "available": true,
     "dairy": false,
     "desc": "שוקו חם אינסטנט מבוסס חלב קוקוס, עם אשווגנדה להרגעה וקינמון. מתוק בעדינות מסוכר קוקוס, מיליארד פרוביוטיקה בכל מנה. כשרות OU.",
@@ -9634,7 +9634,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10170/d/9.jpg",
     "url": "https://www.iherb.com/pr/sunfood-superfoods-organic-acai-maqui-bowl-mix-6-oz-170-g/76998",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-superfoods-organic-acai-maqui-bowl-mix-6-oz-170-g/76998?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 61.18,
+    "priceILS": 61.53,
     "available": true,
     "dairy": false,
     "desc": "תערובת אבקות על בסיס אסאי ומאקי להכנת קערות סמודי (acai bowl) בבית, מבית Sunfood. מכילה גם בננה, לוקומה, אוכמניות, מאקה אדומה וצ'יה. כשרות EarthKosher.",
@@ -9655,7 +9655,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd80601/d/11.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-acai-powder-4-oz-113-g/59392",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-acai-powder-4-oz-113-g/59392?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 80.24,
+    "priceILS": 80.7,
     "available": true,
     "dairy": false,
     "desc": "אבקת אסאי אורגנית טהורה של Sunfood, פרי-העל הסגול מברזיל. מתאימה לשייקים, קערות אסאי ואפייה. כשרות EarthKosher.",
@@ -9676,7 +9676,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10171/d/22.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-beet-powder-8-oz-227-g/90003",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-beet-powder-8-oz-227-g/90003?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 56.28,
+    "priceILS": 56.6,
     "available": true,
     "dairy": false,
     "desc": "אבקת סלק אורגנית טהורה של Sunfood. מתאימה לשייקים, לימונדות ואפייה, לצבע אדום טבעי וערך תזונתי. כשרות EarthKosher.",
@@ -9697,7 +9697,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10116/d/8.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-golden-milk-super-blend-6-oz-170-g/90015",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-golden-milk-super-blend-6-oz-170-g/90015?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.27,
+    "priceILS": 54.58,
     "available": true,
     "dairy": false,
     "desc": "תערובת גולדן מילק אדפטוגנית של Sunfood: כורכום, מאקה, גוג'י, קינמון, ג'ינג'ר, בוסוולה, הל ופלפל שחור. כשרות EarthKosher.",
@@ -9718,7 +9718,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10300/d/6.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-red-blend-4-oz-113-g/137023",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-red-blend-4-oz-113-g/137023?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.17,
+    "priceILS": 54.49,
     "available": true,
     "dairy": false,
     "desc": "תערובת אבקות פירות אדומים של Sunfood: תות, קאמו קאמו, חמוציות, סלק, דובדבן חמוץ, רימון וחומץ תפוחים. ויטמין C, בלי תוספת סוכר. כשרות EarthKosher.",
@@ -9739,7 +9739,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10105/d/9.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-moringa-powder-8-oz-227-g/71863",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-moringa-powder-8-oz-227-g/71863?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 65.04,
+    "priceILS": 65.41,
     "available": true,
     "dairy": false,
     "desc": "אבקת מורינגה אורגנית טהורה של Sunfood, עלה-על ירוק עשיר בברזל. מתאימה לשייקים, מרקים וחומוס. כשרות EarthKosher.",
@@ -9760,7 +9760,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10334/d/6.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-cacao-superlatte-6-oz-170-g/137026",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-cacao-superlatte-6-oz-170-g/137026?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 55.89,
+    "priceILS": 56.21,
     "available": true,
     "dairy": false,
     "desc": "לאטה קקאו עם פטריית רעמה (Lion's Mane) לתמיכה בריכוז, מבית Sunfood. גם קינמון, תרד וקייל. 70 קלוריות למנה. כשרות EarthKosher.",
@@ -9781,7 +9781,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sfd/sfd10068/d/9.jpg",
     "url": "https://www.iherb.com/pr/sunfood-organic-superfood-smoothie-mix-original-8-oz-227-g/65169",
     "affiliateUrl": "https://www.iherb.com/pr/sunfood-organic-superfood-smoothie-mix-original-8-oz-227-g/65169?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 66.19,
+    "priceILS": 66.57,
     "available": true,
     "dairy": false,
     "desc": "תערובת סמודי עשירת חלבון (12 גרם למנה) של Sunfood: חלבון אפונה, המפ, שקדים ודלעת, עם 13 סופר-פודים כמו מאקי, מאקה וגוג'י. כשרות EarthKosher.",
@@ -9802,7 +9802,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02853/d/24.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-freeze-dried-raw-organic-acai-berry-powder-4-oz-114-g/131802",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-freeze-dried-raw-organic-acai-berry-powder-4-oz-114-g/131802?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 80.02,
+    "priceILS": 80.48,
     "available": true,
     "dairy": false,
     "desc": "אבקת פרי אסאי גולמית של BareOrganics, מיובשת בהקפאה לשימור הטעם והערכים התזונתיים. מתאימה לשייקים וקערות אסאי, לתזונת קטו ופליאו. כשרות Star-K.",
@@ -9824,7 +9824,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02967/d/24.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-organic-spirulina-powder-8-oz-227-g/131815",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-organic-spirulina-powder-8-oz-227-g/131815?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 95.89,
+    "priceILS": 96.44,
     "available": true,
     "dairy": false,
     "desc": "אבקת ספירולינה אורגנית של BareOrganics, אצת-על ירוקה-כחולה עשירה בחלבון. מתאימה לשייקים ומיצים ירוקים, לתזונת קטו ופליאו. כשרות Star-K.",
@@ -9846,7 +9846,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog03587/d/32.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-organic-tiger-nut-flour-12-oz-340-g/131808",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-organic-tiger-nut-flour-12-oz-340-g/131808?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 81.44,
+    "priceILS": 81.91,
     "available": true,
     "dairy": false,
     "desc": "קמח טבעי מפקעות שקד-אדמה (טייגר נאט) של BareOrganics, ללא גלוטן וללא אגוזים אמיתיים. תחליף טחון להחלפה חלקית של קמח רגיל, מתאים לתזונת פליאו. כשרות Star-K.",
@@ -9868,7 +9868,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02864/d/24.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-organic-chlorella-powder-8-oz-227-g/131813",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-organic-chlorella-powder-8-oz-227-g/131813?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 105.66,
+    "priceILS": 106.27,
     "available": true,
     "dairy": false,
     "desc": "אבקת כלורלה אורגנית של BareOrganics, אצת-על ירוקה בטעם עדין יותר מספירולינה. מתאימה לשייקים ירוקים, לתזונת קטו ופליאו. כשרות Star-K.",
@@ -9890,7 +9890,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02877/d/24.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-raw-organic-wheatgrass-powder-8-oz-227-g/131812",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-raw-organic-wheatgrass-powder-8-oz-227-g/131812?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 96.06,
+    "priceILS": 96.61,
     "available": true,
     "dairy": false,
     "desc": "אבקת עשב חיטה גולמית ואורגנית של BareOrganics. מתאימה לשייקים ירוקים, לתזונת קטו ופליאו. כשרות Star-K. שימו לב: iHerb אינם מסמנים את המוצר הזה כ'ללא גלוטן'.",
@@ -9912,7 +9912,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02997/d/24.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-organic-irish-sea-moss-powder-8-oz-227-g/131806",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-organic-irish-sea-moss-powder-8-oz-227-g/131806?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 105.66,
+    "priceILS": 106.27,
     "available": true,
     "dairy": false,
     "desc": "אבקת אצת ים אירית אורגנית של BareOrganics, נקצרת בפרו. אצה פופולרית לאחרונה לשייקים ולבישול, מתאימה לתזונת קטו ופליאו. כשרות Star-K.",
@@ -9934,7 +9934,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02856/d/32.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-organic-amla-powder-8-oz-227-g/131803",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-organic-amla-powder-8-oz-227-g/131803?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 95.81,
+    "priceILS": 96.36,
     "available": true,
     "dairy": false,
     "desc": "אבקת פרי אמלה (דומדמנית הודית) אורגנית של BareOrganics, מהמוכרות ברפואה האיורוודית. מתאימה לתזונת קטו ופליאו. כשרות Star-K.",
@@ -9956,7 +9956,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/bog/bog02954/d/32.jpg",
     "url": "https://www.iherb.com/pr/bareorganics-raw-organic-milk-thistle-seed-powder-8-oz-227-g/131821",
     "affiliateUrl": "https://www.iherb.com/pr/bareorganics-raw-organic-milk-thistle-seed-powder-8-oz-227-g/131821?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 96.06,
+    "priceILS": 96.61,
     "available": true,
     "dairy": false,
     "desc": "אבקת זרעי גדילן מצוי (Milk Thistle) גולמית ואורגנית של BareOrganics, עשירה בסילימרין, תרכובת נוגדת חמצון שנחקרה רבות בהקשר לבריאות הכבד. מתאימה לתזונה קטוגנית. כשרות Star-K.",
@@ -10022,7 +10022,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm02349/v/10.jpg",
     "url": "https://il.iherb.com/pr/bob-s-red-mill-paleo-baking-flour-grain-free-16-oz-454-g/89494",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-paleo-baking-flour-grain-free-16-oz-454-g/89494?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.24,
+    "priceILS": 54.55,
     "available": true,
     "dairy": false,
     "desc": "תערובת קמח ייעודית לאפייה פליאו של Bob's Red Mill: קמח שקדים, עמילן ארורוט, קמח קוקוס וקמח טפיוקה. 4 מרכיבים בלבד, ללא דגנים וללא גלוטן. מתאימה לתזונת פליאו. כשרות Kehilla Kosher.",
@@ -10044,7 +10044,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm02380/v/12.jpg",
     "url": "https://il.iherb.com/pr/bob-s-red-mill-natural-almond-flour-super-fine-16-oz-453-g/103994",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-natural-almond-flour-super-fine-16-oz-453-g/103994?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 58.22,
+    "priceILS": 58.55,
     "available": true,
     "dairy": false,
     "desc": "קמח שקדים טבעי (עם הקליפה, לא מולבן) טחינה סופר דקה, של Bob's Red Mill. עשוי משקדים שלמים בלבד. מתאים לתזונת פליאו וגלוטן-פרי. כשרות Kehilla Kosher.",
@@ -10066,7 +10066,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/whs/whs40600/v/13.jpg",
     "url": "https://il.iherb.com/pr/wholesome-sweeteners-organic-cane-sugar-2-lb-907-g/34610",
     "affiliateUrl": "https://il.iherb.com/pr/wholesome-sweeteners-organic-cane-sugar-2-lb-907-g/34610?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.02,
+    "priceILS": 46.29,
     "available": true,
     "dairy": false,
     "desc": "סוכר קנים אורגני גולמי של Wholesome, מגיע ישירות מרס הקנה ללא זיקוק לבן. גרגרים בהירים-זהובים וטעם קרמלי עדין. כשרות OU.",
@@ -10088,7 +10088,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm04331/v/10.jpg",
     "url": "https://il.iherb.com/pr/bob-s-red-mill-potato-flakes-instant-mashed-potatoes-16-oz-454-g/97773",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-potato-flakes-instant-mashed-potatoes-16-oz-454-g/97773?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 38.52,
+    "priceILS": 38.74,
     "available": true,
     "dairy": false,
     "desc": "פתיתי תפוחי אדמה יבשים של Bob's Red Mill, להכנת פירה מהיר. עשויים מתפוחי אדמה אמיתיים (זן ראסט) בלבד. טבעוני, לא מעובד גנטית. כשרות Kehilla Kosher.",
@@ -10110,7 +10110,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm00395/v/9.jpg",
     "url": "https://il.iherb.com/pr/bob-s-red-mill-paleo-pancake-waffle-mix-13-oz-368-g/78667",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-paleo-pancake-waffle-mix-13-oz-368-g/78667?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 50.47,
+    "priceILS": 50.76,
     "available": true,
     "dairy": false,
     "desc": "תערובת מוכנה לפנקייק ווופל של Bob's Red Mill, מבוססת קמח שקדים ועמילן ארורוט. מוסיפים רק מים/ביצים/שמן לפי ההוראות. מתאימה לתזונת פליאו. כשרות Kehilla Kosher.",
@@ -10132,7 +10132,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/brm/brm11882/v/16.jpg",
     "url": "https://il.iherb.com/pr/bob-s-red-mill-organic-multi-grain-pancake-waffle-mix-24-oz-680-g/89486",
     "affiliateUrl": "https://il.iherb.com/pr/bob-s-red-mill-organic-multi-grain-pancake-waffle-mix-24-oz-680-g/89486?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 33.93,
+    "priceILS": 33.75,
     "available": true,
     "dairy": false,
     "desc": "תערובת פנקייק ווופל אורגנית רב-דגנים של Bob's Red Mill: חיטה מלאה, שיפון, כוסמין, תירס, קמוט, קינואה ואורז חום מלא. פרווה. כשרות Kehilla Kosher.",
@@ -10154,7 +10154,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/chc/chc00206/v/8.jpg",
     "url": "https://il.iherb.com/pr/chuao-chocolatier-drinking-chocolate-spicy-maya-12-oz-340-g/154616",
     "affiliateUrl": "https://il.iherb.com/pr/chuao-chocolatier-drinking-chocolate-spicy-maya-12-oz-340-g/154616?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 89.94,
+    "priceILS": 90.46,
     "available": true,
     "dairy": true,
     "desc": "שוקו חם גורמה של Chuao Chocolatier, שוקולד מריר איכותי עם קינמון, פלפל צ'ילי פסייה וקאיין. חלבי. כשרות OU-D.",
@@ -10176,7 +10176,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/lak/lak00464/v/2.jpg",
     "url": "https://il.iherb.com/pr/lakanto-date-sugar-with-monk-fruit-16-oz-454-g/159391",
     "affiliateUrl": "https://il.iherb.com/pr/lakanto-date-sugar-with-monk-fruit-16-oz-454-g/159391?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.81,
+    "priceILS": 47.08,
     "available": true,
     "dairy": false,
     "desc": "סוכר תמרים של Lakanto, עם תוספת מונק פרוט להמתקה נוספת. שני מרכיבים בלבד: אבקת תמרים ותמצית מונק פרוט. כשרות Kosher Check.",
@@ -10333,7 +10333,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/suw/suw92339/v/39.jpg",
     "url": "https://il.iherb.com/pr/sunwarrior-harvest-organic-matcha-powdered-drink-mix-10-6-oz-300-g/161738",
     "affiliateUrl": "https://il.iherb.com/pr/sunwarrior-harvest-organic-matcha-powdered-drink-mix-10-6-oz-300-g/161738?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 96.91,
+    "priceILS": 97.47,
     "available": true,
     "dairy": false,
     "desc": "אבקת מאצ'ה אורגנית של Sunwarrior, תערובת של שתי דרגות מאצ'ה (קרמוניאלית ופרימיום). טבעונית, ללא גלוטן, ללא חלב. כשרות OU, פרווה.",
@@ -10388,7 +10388,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["אורגני", "טבעוני", "ללא קפאין"],
     "img": "https://s3.images-iherb.com/tee/tee85020/d/54.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/teeccino-miraculous-mushrooms-coffee-alternative-chaga-ashwagandha-butterscotch-cream-caffeine-free-10-oz-284-g/103250?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 68.53,
+    "priceILS": 68.92,
     "available": true
   },
   {
@@ -10410,7 +10410,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["אורגני", "טבעוני", "ללא קפאין"],
     "img": "https://s3.images-iherb.com/tee/tee85050/d/16.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/teeccino-mushroom-herbal-coffee-turkey-tail-astragalus-toasted-maple-medium-roast-caffeine-free-10-oz-284-g/108052?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 68.44,
+    "priceILS": 68.84,
     "available": true
   },
   {
@@ -10454,7 +10454,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["אורגני", "טבעוני", "ללא קפאין", "אגוזים"],
     "img": "https://s3.images-iherb.com/tee/tee80020/d/49.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/teeccino-organic-chicory-herbal-coffee-chocolate-peppermint-light-roast-caffeine-free-11-oz-312-g/11197?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 55.7,
+    "priceILS": 56.02,
     "available": true
   },
   {
@@ -10653,7 +10653,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/sla/sla07374/d/9.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/the-spice-lab-pumpkin-spice-3-2-oz-90-g/154435?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 21.28,
-    "available": true
+    "available": false
   },
   {
     "id": 612,
@@ -10674,7 +10674,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["Non-GMO"],
     "img": "https://s3.images-iherb.com/sla/sla06269/d/57.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/the-spice-lab-rosemary-roasted-garlic-4-9-oz-138-g/102792?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 20.06,
+    "priceILS": 19.96,
     "available": true
   },
   {
@@ -10718,7 +10718,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/nbc/nbc03001/d/39.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nutribiotic-organic-rice-protein-powder-plain-3-lb-1-36-kg/44487?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 207.29,
+    "priceILS": 208.48,
     "available": true
   },
   {
@@ -10740,7 +10740,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/nbc/nbc03010/d/37.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nutribiotic-organic-rice-protein-powder-chocolate-1-lb-6-93-oz-650-g/70644?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 108.53,
+    "priceILS": 109.15,
     "available": true
   },
   {
@@ -10762,7 +10762,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/nbc/nbc03005/d/50.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nutribiotic-organic-rice-protein-powder-vanilla-1-lb-5-16-oz-600-g/24101?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 107.9,
+    "priceILS": 108.52,
     "available": true
   },
   {
@@ -10784,7 +10784,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/suw/suw92129/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/sunwarrior-organic-active-protein-powder-chocolate-peanut-butter-2-2-lb-1-kg/142567?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 160.47,
+    "priceILS": 161.39,
     "available": true
   },
   {
@@ -10806,7 +10806,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/suw/suw92087/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/sunwarrior-sport-organic-active-protein-cake-batter-2-2-lb-1-kg/138979?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 177.34,
+    "priceILS": 176.43,
     "available": true
   },
   {
@@ -10828,7 +10828,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/suw/suw02983/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/sunwarrior-sport-organic-active-protein-powder-vanilla-2-2-lb-1-kg/117102?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 175.76,
+    "priceILS": 176.77,
     "available": true
   },
   {
@@ -10850,7 +10850,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/oga/oga00662/d/47.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/orgain-organic-protein-powder-plant-based-peanut-butter-2-03-lb-920-g/73256?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 199.95,
+    "priceILS": 201.1,
     "available": true
   },
   {
@@ -10872,7 +10872,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/oga/oga00602/d/34.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/orgain-organic-protein-powder-plant-based-chocolate-peanut-butter-2-03-lb-920-g/82858?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 199.95,
+    "priceILS": 201.1,
     "available": true
   },
   {
@@ -10894,7 +10894,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/oga/oga00317/d/46.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/orgain-organic-protein-powder-creamy-chocolate-fudge-2-03-lb-920-g/69268?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 199.95,
+    "priceILS": 201.1,
     "available": true
   },
   {
@@ -10916,7 +10916,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/oga/oga00782/d/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/orgain-organic-protein-powder-plant-based-strawberries-n-cream-2-03-lbs-920-g/118758?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 199.91,
+    "priceILS": 201.06,
     "available": true
   },
   {
@@ -10938,7 +10938,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/nrb/nrb21375/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nutrabio-clear-protein-powder-whey-protein-isolate-strawberry-lemonade-1-2-lb-518-g/147729?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 164.69,
+    "priceILS": 165.64,
     "available": true
   },
   {
@@ -10960,7 +10960,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/nrb/nrb21385/d/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/nutrabio-clear-protein-powder-whey-protein-isolate-fruit-punch-1-1-lb-511-g/147730?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 164.74,
+    "priceILS": 165.68,
     "available": true
   },
   {
@@ -10982,7 +10982,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/pnb/pnb90007/d/60.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/peanut-butter-co-peanut-protein-powder-pure-peanut-6-5-oz-184-g/79610?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 26.99,
+    "priceILS": 27.15,
     "available": true
   },
   {
@@ -11072,7 +11072,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["פליאו", "ללא גלוטן"],
     "img": "https://s3.images-iherb.com/mci/mci00774/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/mccormick-all-purpose-seasoning-everything-bagel-with-sesame-seed-onion-garlic-salt-and-poppy-seed-4-8-oz-136-g/121842?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 31.21,
+    "priceILS": 31.05,
     "available": true,
     "seeAlso": [679, 680],
     "seeAlsoNote": "עוד תיבולים מהסדרה:"
@@ -11096,7 +11096,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["פליאו", "ללא גלוטן"],
     "img": "https://s3.images-iherb.com/mci/mci05311/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/mccormick-all-purpose-seasoning-umami-seasoning-with-mushrooms-and-onion-4-59-oz-130-g/121841?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 30.79,
+    "priceILS": 30.63,
     "available": true,
     "seeAlso": [678, 680],
     "seeAlsoNote": "עוד תיבולים מהסדרה:"
@@ -11120,7 +11120,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["פליאו", "ללא גלוטן"],
     "img": "https://s3.images-iherb.com/mci/mci04080/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/mccormick-all-purpose-seasoning-garlic-and-onion-black-pepper-and-sea-salt-4-25-oz-120-g/121844?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 30.79,
+    "priceILS": 30.63,
     "available": true,
     "seeAlso": [678, 679],
     "seeAlsoNote": "עוד תיבולים מהסדרה:"
@@ -11144,7 +11144,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/fro/fro18344/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 25.94,
+    "priceILS": 25.81,
     "available": true
   },
   {
@@ -11166,7 +11166,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["אורגני"],
     "img": "https://s3.images-iherb.com/tra/tra00165/v/76.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 26.47,
+    "priceILS": 26.33,
     "available": true
   },
   {
@@ -11188,7 +11188,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["טבעוני", "ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/dtl/dtl00658/v/48.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/date-lady-sweet-chili-sauce-14-5-oz-411-g/98030?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 48.36,
+    "priceILS": 48.64,
     "available": true,
     "seeAlso": [488],
     "seeAlsoNote": "עוד ממרחים מאותו מותג:"
@@ -11212,7 +11212,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/csf/csf02000/v/24.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/chosen-foods-classic-mayo-made-with-100-pure-avocado-oil-12-fl-oz-355-ml/110830?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 49.94,
+    "priceILS": 50.23,
     "available": true,
     "seeAlso": [686],
     "seeAlsoNote": "עוד טעם של אותו מיונז:"
@@ -11260,7 +11260,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe38113/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-vanilla-honey-12-oz-340-g/163066?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.8,
+    "priceILS": 55.11,
     "available": true,
     "seeAlso": [688],
     "seeAlsoNote": "עוד טעם מאותה סדרת דבש:"
@@ -11284,7 +11284,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe38104/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-hot-honey-12-oz-340-g/163065?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 54.8,
+    "priceILS": 55.11,
     "available": true,
     "seeAlso": [687],
     "seeAlsoNote": "עוד טעם מאותה סדרת דבש:"
@@ -11308,7 +11308,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe00644/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-lavender-raw-honey-12-oz-340-g/163068?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 80.54,
+    "priceILS": 81,
     "available": true,
     "seeAlso": [687, 688],
     "seeAlsoNote": "עוד טעם מאותה סדרת דבש:"
@@ -11354,7 +11354,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["אורגני", "טבעוני", "ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/omm/omm00892/v/35.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/om-mushrooms-superfood-mushroom-blend-coffee-latte-10-packets-0-28-oz-8-g-each/101303?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 90.18,
+    "priceILS": 90.7,
     "available": true,
     "seeAlso": [690],
     "seeAlsoNote": "עוד מוצרי פטריות פונקציונליות:"
@@ -11400,7 +11400,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe00607/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-whipped-honey-original-12-oz-340-g/163071?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 68.92,
+    "priceILS": 69.32,
     "available": true,
     "seeAlso": [694, 695, 696],
     "seeAlsoNote": "עוד טעמים של דבש מוקצף:"
@@ -11424,7 +11424,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe00608/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-whipped-honey-with-cinnamon-12-oz-340-g/163073?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 69.26,
+    "priceILS": 69.66,
     "available": true,
     "seeAlso": [693, 695, 696],
     "seeAlsoNote": "עוד טעמים של דבש מוקצף:"
@@ -11448,7 +11448,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe00681/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-whipped-honey-with-chocolate-12-oz-340-g/163072?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 69.01,
+    "priceILS": 69.4,
     "available": true,
     "seeAlso": [693, 694, 696],
     "seeAlsoNote": "עוד טעמים של דבש מוקצף:"
@@ -11472,7 +11472,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/sbe/sbe00610/v/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/savannah-bee-company-inc-whipped-honey-with-lemon-12-oz-340-g/163074?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 69.05,
+    "priceILS": 69.45,
     "available": true,
     "seeAlso": [693, 694, 695],
     "seeAlsoNote": "עוד טעמים של דבש מוקצף:"
@@ -11640,7 +11640,7 @@ window.FOODOS_PRODUCTS = [
     "tags": ["אורגני", "טבעוני", "ללא גלוטן"],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/omm/omm99689/v/56.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/om-mushrooms-superfood-mushroom-blend-hot-chocolate-8-47-oz-240-g/110600?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 166.55,
+    "priceILS": 167.51,
     "available": true,
     "seeAlso": [690, 691, 701, 702],
     "seeAlsoNote": "עוד מוצרי Om Mushrooms:"
@@ -11708,7 +11708,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/sog/sog18039/d/43.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/simply-organic-herbes-de-provence-1-00-oz-28-g/46805?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 22.46,
+    "priceILS": 22.35,
     "available": true
   },
   {
@@ -11730,7 +11730,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cfe/cfe38825/k/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/coffee-mate-powder-coffee-creamer-zero-sugar-french-vanilla-10-2-oz-289-1-g/108221?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.31,
+    "priceILS": 29.16,
     "available": true,
     "seeAlso": [735, 736, 737],
     "seeAlsoNote": "עוד טעמים של אבקת Coffee Mate:"
@@ -11754,7 +11754,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cfe/cfe34934/k/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/coffee-mate-powder-coffee-creamer-zero-sugar-hazelnut-10-2-oz-289-1-g/108230?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.17,
+    "priceILS": 29.02,
     "available": true,
     "seeAlso": [734, 736, 737]
   },
@@ -11777,7 +11777,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cfe/cfe33480/k/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/coffee-mate-powder-coffee-creamer-zero-sugar-vanilla-caramel-10-2-oz-289-1-g/108185?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.31,
+    "priceILS": 29.16,
     "available": true,
     "seeAlso": [734, 735, 737]
   },
@@ -11800,7 +11800,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cfe/cfe45817/k/40.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/coffee-mate-powder-coffee-creamer-sugar-free-chocolate-creme-10-2-oz-289-1-g/108238?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 29.31,
+    "priceILS": 29.16,
     "available": true,
     "seeAlso": [734, 735, 736]
   },
@@ -11823,7 +11823,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/jyp/jyp05179/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/jonnypops-freezer-pops-limeade-cherry-blue-raspberry-20-pops-1-4-fl-oz-41-ml-each/160336?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 77.28,
+    "priceILS": 77.72,
     "available": true,
     "seeAlso": [739]
   },
@@ -11846,7 +11846,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://s3.images-iherb.com/jyp/jyp85422/d/6.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/jonnypops-freezer-pops-cherry-grape-fruit-punch-20-pops-1-4-fl-oz-41-ml-each/160337?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 77.61,
+    "priceILS": 78.06,
     "available": true,
     "seeAlso": [738]
   },
@@ -11892,7 +11892,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/ygt/ygt45043/k/75.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/yogi-tea-raspberry-leaf-caffeine-free-16-tea-bags-1-02-oz-29-g/7764?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 19.59,
+    "priceILS": 19.49,
     "available": true,
     "seeAlso": [506]
   },
@@ -11938,7 +11938,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tra/tra00014/k/79.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/traditional-medicinals-organic-mother-s-milk-original-with-fennel-fenugreek-caffeine-free-16-wrapped-tea-bags-0-99-oz-28-g/6800?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 30.14,
+    "priceILS": 29.98,
     "available": true,
     "seeAlso": [744]
   },
@@ -11961,7 +11961,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tra/tra00235/k/52.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/traditional-medicinals-organic-dandelion-leaf-root-tea-caffeine-free-16-wrapped-tea-bags-0-99-oz-28-g/63384?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 26.47,
+    "priceILS": 26.33,
     "available": true,
     "seeAlso": [743, 682]
   },
@@ -11984,7 +11984,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta11279/k/13.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-chocolate-cookie-bar-sea-salt-caramel-4-bars-1-19-oz-34-g-each/146977?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 36.50,
+    "priceILS": 36.31,
     "available": true,
     "seeAlso": [748, 749, 750, 751]
   },
@@ -12030,7 +12030,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta11278/k/8.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-chocolate-cookie-bar-mint-4-bars-1-16-oz-33-g-each/146979?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 36.43,
+    "priceILS": 36.24,
     "available": true,
     "seeAlso": [747, 748, 750, 751]
   },
@@ -12053,7 +12053,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta11277/k/13.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-chocolate-cookie-bar-raspberry-4-bars-1-16-oz-33-g-each/146978?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 38.37,
+    "priceILS": 38.17,
     "available": true,
     "seeAlso": [747, 748, 749, 751]
   },
@@ -12076,7 +12076,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta20127/k/2.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-snack-mix-parmesan-garlic-5-25-oz-148-g/162692?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 30.63,
+    "priceILS": 30.48,
     "available": true,
     "seeAlso": [747, 748, 749, 750]
   },
@@ -12099,7 +12099,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta46808/k/26.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-fruity-8-oz-227-g/107022?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 43.06,
+    "priceILS": 42.83,
     "available": true,
     "seeAlso": [753, 754, 755, 756, 757, 758, 759, 760]
   },
@@ -12122,7 +12122,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta00155/k/26.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-honey-graham-9-oz-255-g/107040?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 42.82,
+    "priceILS": 42.6,
     "available": true,
     "seeAlso": [752, 754, 755, 756, 757, 758, 759, 760]
   },
@@ -12145,7 +12145,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta00152/k/30.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-cinnamon-toast-9-oz-255-g/107031?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.08,
+    "priceILS": 46.35,
     "available": true,
     "seeAlso": [752, 753, 755, 756, 757, 758, 759, 760]
   },
@@ -12168,7 +12168,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta00154/k/30.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-dark-chocolate-9-oz-255-g/107036?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.32,
+    "priceILS": 41.11,
     "available": true,
     "seeAlso": [752, 753, 754, 756, 757, 758, 759, 760]
   },
@@ -12191,7 +12191,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta20139/k/2.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-peanut-butter-8-oz-227-g/162687?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 40.30,
+    "priceILS": 40.09,
     "available": true,
     "seeAlso": [752, 753, 754, 755, 757, 758, 759, 760]
   },
@@ -12215,7 +12215,7 @@ window.FOODOS_PRODUCTS = [
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta20125/k/2.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-apple-turnover-8-oz-227-g/162065?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 42.28,
-    "available": true,
+    "available": false,
     "seeAlso": [752, 753, 754, 755, 756, 758, 759, 760]
   },
   {
@@ -12237,7 +12237,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta46874/k/10.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-triple-berry-blast-8-oz-227-g/143199?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.82,
+    "priceILS": 41.6,
     "available": true,
     "seeAlso": [752, 753, 754, 755, 756, 757, 759, 760]
   },
@@ -12260,7 +12260,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta12098/k/14.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-blueberry-muffin-8-oz-227-g/137059?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 46.05,
+    "priceILS": 45.82,
     "available": true,
     "seeAlso": [752, 753, 754, 755, 756, 757, 758, 760]
   },
@@ -12283,7 +12283,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cta/cta46818/k/26.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/catalina-crunch-protein-cereal-chocolate-peanut-butter-9-oz-255-g/107021?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 41.32,
+    "priceILS": 41.11,
     "available": true,
     "seeAlso": [752, 753, 754, 755, 756, 757, 758, 759]
   },
@@ -12329,7 +12329,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gol/gol11603/k/57.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-raw-organic-protein-vanilla-1-lb-7-28-oz-660-g/44135?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 161.43,
+    "priceILS": 162.35,
     "available": true,
     "seeAlso": [763, 764, 765]
   },
@@ -12352,7 +12352,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gol/gol11606/k/71.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-raw-organic-protein-vanilla-chai-1-lb-7-98-oz-680-g/50557?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 161.84,
+    "priceILS": 162.77,
     "available": true,
     "seeAlso": [762, 764, 765]
   },
@@ -12375,7 +12375,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gol/gol11415/k/76.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-raw-organic-protein-unflavored-1-lb-3-75-oz-560-g/22343?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 159.76,
+    "priceILS": 160.67,
     "available": true,
     "seeAlso": [762, 763, 765]
   },
@@ -12398,7 +12398,7 @@ window.FOODOS_PRODUCTS = [
     "tags": [],
     "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/gol/gol11594/k/55.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/garden-of-life-raw-organic-protein-chocolate-1-lb-8-69-oz-700-g/44133?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
-    "priceILS": 162.55,
+    "priceILS": 163.49,
     "available": true,
     "seeAlso": [762, 763, 764]
   },
@@ -12516,6 +12516,50 @@ window.FOODOS_PRODUCTS = [
     "img": "https://s3.images-iherb.com/zah/zah08208/d/80.jpg",
     "affiliateUrl": "https://il.iherb.com/pr/zahler-childcalm-children-s-relaxation-support-formula-fruit-punch-60-chewable-tablets/104514?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
     "priceILS": 130.15,
+    "available": true
+  },
+  {
+    "id": 1101,
+    "name": "4th & Heart, Ghee Clarified Butter, Grass-Fed, Himalayan Pink Salt, 9 oz (255g)",
+    "url": "https://il.iherb.com/pr/4th-heart-ghee-clarified-butter-grass-fed-himalayan-pink-salt-9-oz-255-g/72841",
+    "desc": "גהי (חמאה מזוקקת) של 4th & Heart מפרות שניזונו מעשב, עם מלח הימלאיה ורוד. כשרות Star-K, חלבי. נקודת עישון גבוהה של כ-485°F, מתאים לטיגון ולאפייה בחום גבוה.",
+    "cert": "Star-K",
+    "cat": "שמנים",
+    "conf": "גבוהה",
+    "brand": "4th & Heart",
+    "longDesc": "גהי הוא חמאה מזוקקת: מבשלים חמאה רגילה עד שהמים מתאדים ומוצקי החלב נפרדים, ומסננים אותם החוצה, כך שנשאר שומן החמאה הטהור בלבד. התהליך הזה נותן לגהי טעם עשיר ואגוזי, ונקודת עישון גבוהה בהרבה מחמאה רגילה (כ-485°F/250°C), כך שאפשר לבשל ולטגן בו בחום גבוה בלי שישרף. בגהי הזה מעורב מלח הימלאיה ורוד, לטעם מלוח עדין.\n\nלמרות שבתהליך הזיקוק מוסרים את רוב מוצקי החלב, המוצר עצמו מיוצר מחלב ונושא חותמת Kosher Dairy מטעם Star-K, ולכן מסומן כחלבי.",
+    "descNew": "גהי (חמאה מזוקקת) של 4th & Heart מפרות שניזונו מעשב, עם מלח הימלאיה ורוד. נקודת עישון גבוהה, מתאים לטיגון ולאפייה בחום גבוה.",
+    "nameHe": "גהי עם מלח הימלאיה ורוד",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": ["ללא גלוטן", "קטו", "פליאו"],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/hrt/hrt00012/l/46.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/4th-heart-ghee-clarified-butter-grass-fed-himalayan-pink-salt-9-oz-255-g/72841?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 52.61,
+    "available": true
+  },
+  {
+    "id": 1102,
+    "name": "Clif Bar, Builders Protein Bar, Vanilla Almond, 6 Bars, 2.4 oz (68 g) Each",
+    "url": "https://il.iherb.com/pr/clif-bar-builders-protein-bar-vanilla-almond-6-bars-2-4-oz-68-g-each/157428",
+    "desc": "חטיף חלבון (20 גרם לחטיף) בטעם וניל-שקדים, ללא גלוטן, של Clif Bar Builders. כשרות OU-D (חלבי).",
+    "cert": "OU-D",
+    "cat": "מוצרי חלבון",
+    "conf": "גבוהה",
+    "brand": "Clif Bar",
+    "longDesc": "חטיף חלבון Builders של Clif Bar, 20 גרם חלבון לחטיף (חלבון סויה), בטעם וניל ושקדים. ללא גלוטן, Non-GMO Project Verified. 6 חטיפים באריזה.\n\nכדאי לדעת: מוצר חלבי (OU-D).",
+    "descNew": "חטיף חלבון (20 גרם לחטיף) בטעם וניל-שקדים, ללא גלוטן, של Clif Bar Builders.",
+    "nameHe": "חטיף חלבון וניל-שקדים",
+    "_descStatus": "approved",
+    "certVerified": true,
+    "_certVerified": true,
+    "dairy": true,
+    "tags": ["ללא גלוטן"],
+    "img": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cbi/cbi16859/l/20.jpg",
+    "affiliateUrl": "https://il.iherb.com/pr/clif-bar-builders-protein-bar-vanilla-almond-6-bars-2-4-oz-68-g-each/157428?ccode=IL&currcode=ILS&langcode=en-US&fld=1&rcode=FOODOS",
+    "priceILS": 72.10,
     "available": true
   }
 ];
